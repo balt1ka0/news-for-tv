@@ -5,9 +5,81 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:25:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:54:49 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Вышел digiKam 9.2.0</title>
+      <link>https://habr.com/ru/articles/1113592/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113592</link>
+      <description>В конце ноября 2026 года состоялся релиз кроссплатформенной программы для управления коллекцией фотографий digiKam 9.2.0, которую развивают в рамках проекта KDE. Она позволяет импортировать, редактировать и публиковать фотографии, управлять ими, а также работать с изображениями с цифровых камер в формате raw. Исходный код проекта написан на С++ с использованием Qt и библиотек KDE и опубликован на GitHub под лицензией GNU General Public License v2.0. Читать далее</description>
+      <pubDate>Sun, 29 Nov 2026 04:35:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113592/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113592</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Earth’s tectonic engine may have switched on 2.5 billion years ago</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261128193114.htm</link>
+      <description>A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.</description>
+      <pubDate>Sun, 29 Nov 2026 04:15:58 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/11/261128193114.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
+    <item>
+      <title>Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini</title>
+      <link>https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113662</link>
+      <description>20 ноября случилось то, из-за чего я реально отложил все дела: Thinking Machines Lab, компания бывшего технического директора OpenAI Миры Мурати выпустила Inkling 2 Mini . Открытые веса, лицензия Apache 2.0, 26,4 млрд параметров – и всё это помещается в MacBook с 32 ГБ памяти . Работает офлайн. Поэтому я полез в бенчмарки, карточку модели, треды, посмотрел, что нагоняли тестеры на своих видеокартах и даже на iPhone, и собрал всё в один разбор. По факту – первая по-настоящему массовая looped-архи</description>
+      <pubDate>Sun, 29 Nov 2026 03:42:17 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113662</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Мир глазами цыплёнка. Часть вторая, про поле зрения и восприятие пространства</title>
+      <link>https://habr.com/ru/articles/1113660/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113660</link>
+      <description>В прошлой статье про цвет и восприятие я обещал рассказать про восстановление в мозге картины окружающего мира, а так же про углы обзора и бинокулярность, про остроту зрения, фокусировку и показать, как видит мир курица (нетерпеливые могут сразу перейти к интерактивной модели ). Ещё немного поговорим о фокусниках, голубях, а так же о совах и лошадях. Больше о зрении и восприятии</description>
+      <pubDate>Sun, 29 Nov 2026 03:33:26 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113660/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113660</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Выпуск Wine 11.23</title>
+      <link>https://habr.com/ru/articles/1113480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113480</link>
+      <description>28 ноября 2026 года вышла новая экспериментальная версия открытой реализации программного интерфейса Windows Win32 API для ОС на базе Linux, macOS и BSD Wine 11.23 . Выпуск Wine 10.0 состоялся в январе 2025 года. Релиз Wine 11.0 случился 13 января 2026 года. Версия Wine 12.0 ожидается в начале следующего года. Читать далее</description>
+      <pubDate>Sun, 29 Nov 2026 03:21:58 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113480</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Blackbirds may recognize venomous snakes without ever encountering them</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261126063328.htm</link>
+      <description>Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonvenomous gopher snakes but almost never physically struck rattlesnakes.</description>
+      <pubDate>Sun, 29 Nov 2026 03:18:11 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/11/261126063328.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
+    <item>
+      <title>Why damaged nerves struggle to heal may come down to a single protein</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261128005831.htm</link>
+      <description>Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.</description>
+      <pubDate>Sun, 29 Nov 2026 00:58:19 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/11/261128005831.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
+    <item>
+      <title>Almost every great Black Friday deal is still available</title>
+      <link>https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas</link>
+      <description>Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]</description>
+      <pubDate>Sun, 29 Nov 2026 00:29:18 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Brain scans reveal that autistic brains are far more diverse than expected</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261127203622.htm</link>
+      <description>Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.</description>
+      <pubDate>Sat, 28 Nov 2026 23:51:04 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/11/261127203622.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
     <item>
       <title>Iran reportedly used Starlink in military operations against U.S.</title>
       <link>https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/</link>
@@ -15,78 +87,6 @@
       <pubDate>Sat, 28 Nov 2026 22:28:01 +0000</pubDate>
       <guid>https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/</guid>
       <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>[Перевод] Несколько недель сознания: (3) Уильям Джеймс, Существует ли «сознание»? (1904 г.)</title>
-      <link>https://habr.com/ru/articles/1112862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112862</link>
-      <description>@avshkol до 31 декабря 2026 года планирует опубликовать (под общим тегом "Несколько недель сознания") ряд переводов наиболее интересных, классических, фундаментальных, или, наоборот, идущих с ними вразрез, статей о природе сознания. Начали с робкой статьи Итана Сигела о том, могут ли физики сказать нам что-либо о сознании . Далее был смелый заход в "физический мир сознания" (если таковой существует), со вводной частью статьи Макса Тегмарка , шведско-американского астрофизика и космолога. Сейчас </description>
-      <pubDate>Sat, 28 Nov 2026 21:34:30 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1112862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112862</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Govee’s smart outdoor lights are 30 percent off just in time for the holidays</title>
-      <link>https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale</link>
-      <description>If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]</description>
-      <pubDate>Sat, 28 Nov 2026 21:15:00 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Пульсары и космические маяки — сходство или тождество</title>
-      <link>https://habr.com/ru/articles/1113636/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113636</link>
-      <description>Одни из самых причудливых объектов во Вселенной — это пульсары (нейтронные звёзды). Пульсар — это вращающийся компактный остаток сверхновой, испускающий радиоимпульсы с очень высокой частотой. Существование таких объектов было предсказано ещё в начале 1930-х годов Ландау и Оппенгеймером, вскоре после того, как Джеймс Чедвик открыл нейтрон . На Хабре пульсары неоднократно рассматривал уважаемый @SLY_G — так, обратите внимание на этот его перевод о миллисекундных пульсарах. В моём блоге на Хабре я</description>
-      <pubDate>Sat, 28 Nov 2026 20:59:06 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113636/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113636</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз</title>
-      <link>https://habr.com/ru/articles/1113634/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113634</link>
-      <description>Однажды утром Claude Code не ответил на первый же запрос. Вместо ответа пришло вежливое This organization has been disabled , а в почте — письмо от Anthropic’s Safeguards Team: «An internal investigation of suspicious signals associated with your account indicates a violation of our Usage Policy. As a result, we have revoked your access to Claude». Подписку Max за 200 долларов я продлил за шесть дней до этого. Это были самые дорогие шесть дней в моей жизни разработчика. Первым подозреваемым стал</description>
-      <pubDate>Sat, 28 Nov 2026 20:50:55 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113634/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113634</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
-      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-      <description>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</description>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>A tech girlie’s Black Friday guide to fabulous nails</title>
-      <link>https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday</link>
-      <description>You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]</description>
-      <pubDate>Sat, 28 Nov 2026 20:15:00 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>People are pissed about Shrek 5’s new look</title>
-      <link>https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look</link>
-      <description>A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]</description>
-      <pubDate>Sat, 28 Nov 2026 20:04:57 +0000</pubDate>
-      <guid>https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению</title>
-      <link>https://habr.com/ru/articles/1113612/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113612</link>
-      <description>Практически все сегодня понимают как AI-модели обрабатывают информацию, генерируют ответы и взаимодействуют с приложениями через API. Однако возможности AI становятся гораздо интереснее, когда модели могут использовать внешние инструменты, получать данные из других систем и выполнять реальные действия. Представим, что у нас есть AI-ассистент, встроенный в интернет-магазин. Пользователь может задавать ему вопросы: Читать далее</description>
-      <pubDate>Sat, 28 Nov 2026 19:58:46 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113612/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113612</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Стоит ли переписывать критичные узлы сразу на Assembler? Взгляд сквозь призму 400+ бенчмарков</title>
-      <link>https://habr.com/ru/articles/1113620/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113620</link>
-      <description>Главный тренд последних лет - переписывание узких мест с гипотетического «медленного legacy» на Rust или Zig. Однако в инженерной среде эта идея закономерно эволюционирует в более радикальный принцип: «Переписывать сразу на самом быстром стеке» . А что может быть ближе к железу и быстрее Hand-crafted Assembler? Утверждения о превосходстве того или иного языка в изолированных тестах часто разбиваются о реальную практику. Ниже - опыт проверки этой гипотезы не на «ощущениях» или синтетических micro</description>
-      <pubDate>Sat, 28 Nov 2026 19:23:33 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113620/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113620</guid>
-      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
