@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:54:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:11:40 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Вышел digiKam 9.2.0</title>
-      <link>https://habr.com/ru/articles/1113592/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113592</link>
-      <description>В конце ноября 2026 года состоялся релиз кроссплатформенной программы для управления коллекцией фотографий digiKam 9.2.0, которую развивают в рамках проекта KDE. Она позволяет импортировать, редактировать и публиковать фотографии, управлять ими, а также работать с изображениями с цифровых камер в формате raw. Исходный код проекта написан на С++ с использованием Qt и библиотек KDE и опубликован на GitHub под лицензией GNU General Public License v2.0. Читать далее</description>
-      <pubDate>Sun, 29 Nov 2026 04:35:16 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113592/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113592</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>The best gadgets to gift the readers in your life this holiday season</title>
+      <link>https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/</link>
+      <description>When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.</description>
+      <pubDate>Sun, 29 Nov 2026 15:04:15 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/</guid>
+      <category>TechCrunch</category>
     </item>
     <item>
-      <title>Earth’s tectonic engine may have switched on 2.5 billion years ago</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261128193114.htm</link>
-      <description>A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.</description>
-      <pubDate>Sun, 29 Nov 2026 04:15:58 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/11/261128193114.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
-    </item>
-    <item>
-      <title>Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini</title>
-      <link>https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113662</link>
-      <description>20 ноября случилось то, из-за чего я реально отложил все дела: Thinking Machines Lab, компания бывшего технического директора OpenAI Миры Мурати выпустила Inkling 2 Mini . Открытые веса, лицензия Apache 2.0, 26,4 млрд параметров – и всё это помещается в MacBook с 32 ГБ памяти . Работает офлайн. Поэтому я полез в бенчмарки, карточку модели, треды, посмотрел, что нагоняли тестеры на своих видеокартах и даже на iPhone, и собрал всё в один разбор. По факту – первая по-настоящему массовая looped-архи</description>
-      <pubDate>Sun, 29 Nov 2026 03:42:17 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113662</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Мир глазами цыплёнка. Часть вторая, про поле зрения и восприятие пространства</title>
-      <link>https://habr.com/ru/articles/1113660/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113660</link>
-      <description>В прошлой статье про цвет и восприятие я обещал рассказать про восстановление в мозге картины окружающего мира, а так же про углы обзора и бинокулярность, про остроту зрения, фокусировку и показать, как видит мир курица (нетерпеливые могут сразу перейти к интерактивной модели ). Ещё немного поговорим о фокусниках, голубях, а так же о совах и лошадях. Больше о зрении и восприятии</description>
-      <pubDate>Sun, 29 Nov 2026 03:33:26 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113660/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113660</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Выпуск Wine 11.23</title>
-      <link>https://habr.com/ru/articles/1113480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113480</link>
-      <description>28 ноября 2026 года вышла новая экспериментальная версия открытой реализации программного интерфейса Windows Win32 API для ОС на базе Linux, macOS и BSD Wine 11.23 . Выпуск Wine 10.0 состоялся в январе 2025 года. Релиз Wine 11.0 случился 13 января 2026 года. Версия Wine 12.0 ожидается в начале следующего года. Читать далее</description>
-      <pubDate>Sun, 29 Nov 2026 03:21:58 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113480</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Blackbirds may recognize venomous snakes without ever encountering them</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261126063328.htm</link>
-      <description>Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonvenomous gopher snakes but almost never physically struck rattlesnakes.</description>
-      <pubDate>Sun, 29 Nov 2026 03:18:11 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/11/261126063328.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
-    </item>
-    <item>
-      <title>Why damaged nerves struggle to heal may come down to a single protein</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261128005831.htm</link>
-      <description>Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.</description>
-      <pubDate>Sun, 29 Nov 2026 00:58:19 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/11/261128005831.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
-    </item>
-    <item>
-      <title>Almost every great Black Friday deal is still available</title>
-      <link>https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas</link>
-      <description>Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]</description>
-      <pubDate>Sun, 29 Nov 2026 00:29:18 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas</guid>
+      <title>The best Cyber Monday deals on our favorite smart home gear</title>
+      <link>https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday</link>
+      <description>If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]</description>
+      <pubDate>Sun, 29 Nov 2026 14:50:36 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Brain scans reveal that autistic brains are far more diverse than expected</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261127203622.htm</link>
-      <description>Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.</description>
-      <pubDate>Sat, 28 Nov 2026 23:51:04 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/11/261127203622.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
+      <title>Искать ли тимдидов вовне компании или взращивать внутри?</title>
+      <link>https://habr.com/ru/articles/1113756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113756</link>
+      <description>Стоит ли искать линейного руководителя вовне компании, или лучше вовне подразделения (но внутри компании), или все таки взращивать его внутри отдела? «В работе любого руководителя есть три составляющие: - отраслевая (чем занимается отдел); - управленческая (навыки руководителя); - организационные особенности конкретной компании/департамента/отдела. Давайте разбираться, сколько нужно подстраиваться при каждом из вариантов поиска кандидата на роль руководителя отдела... Читать далее</description>
+      <pubDate>Sun, 29 Nov 2026 14:38:22 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113756</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Iran reportedly used Starlink in military operations against U.S.</title>
-      <link>https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/</link>
-      <description>Sounds like SpaceX CEO Elon Musk was not happy when he found out.</description>
-      <pubDate>Sat, 28 Nov 2026 22:28:01 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/</guid>
-      <category>TechCrunch</category>
+      <title>Агент за симулятором: как я дал Claude Code управлять iOS-приложением через XCUITest</title>
+      <link>https://habr.com/ru/articles/1113752/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113752</link>
+      <description>В первой части я считал, какие кнопки наши UI-тесты ни разу не нажали. Отчёт получился, но остался вопрос: что делать с его результатами. В свежем прогоне «ненажатых» кнопок было 149, и проверять каждую руками мне не хотелось. Многие из них живут в состояниях, до которых вручную долго добираться: неверифицированный пользователь, принудительное обновление, ответ бэкенда с ошибкой. Получилась штука, которая оказалась полезнее самой задачи. Агент Claude Code сам управляет приложением на симуляторе.</description>
+      <pubDate>Sun, 29 Nov 2026 14:37:17 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113752/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113752</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Когнитивный симбиот человека и AI</title>
+      <link>https://habr.com/ru/articles/1113684/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113684</link>
+      <description>При работе с AI можно заметить, как меняется процесс мышления. Вы начинаете с идеи. Машина предлагает интерпретацию, вы уточняете мысль, обнаруживаете неожиданные решения. Через полчаса у вас складывается концепция, которой в начале разговора не существовало. Кто её автор? Попробуйте определить, где происходило мышление. В вашей голове? В языковой модели? В пространстве диалога между вами? Я предлагаю рассматривать в качестве единицы интеллектуальной деятельности когнитивного симбиота — персонал</description>
+      <pubDate>Sun, 29 Nov 2026 14:31:15 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113684/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113684</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>MCP-серверы в Claude, Codex и OpenCode: сравниваем подключение</title>
+      <link>https://habr.com/ru/companies/bothub/articles/1113750/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113750</link>
+      <description>Года два назад подключение любого внешнего инструмента к LLM было сложной ручной работой — свой формат, свои костыли, свои обёртки и интеграции. И тогда Anthropic выпустила Model Context Protocol — вещь, не побоюсь этого слова, революционную для ИИ-мира. OpenAI принял его в Codex, Google — в Gemini, Microsoft — в Copilot и VS Code. Протокол переехал под крыло Linux Foundation, и к осени 2026-го насчитывал 50 тысяч серверов в официальном реестре. И по сути — вещь это невероятно полезная, хоть и с</description>
+      <pubDate>Sun, 29 Nov 2026 14:21:51 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/bothub/articles/1113750/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113750</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>The tech blogger’s portable espresso grinder of choice is on sale</title>
+      <link>https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026</link>
+      <description>After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the heart of […]</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:00 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Прогноз клиентской базы, или Туда и обратно: от простых моделей до нейросетей</title>
+      <link>https://habr.com/ru/articles/1104300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1104300</link>
+      <description>«Всё уже работает, нужно просто немного улучшить» – самая подозрительная формулировка задачи. Особенно когда за плечами уже есть рабочий прогноз заказов на нейросетях и кажется, что с уникальными покупателями достаточно повторить тоже самое. Вот только людей нельзя просто сложить за вчера и сегодня, и знакомая дорога к сложным моделям внезапно упирается в тупик, из которого пришлось идти в обратную сторону. Читать далее</description>
+      <pubDate>Sun, 29 Nov 2026 14:11:49 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1104300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1104300</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>GTA VI’s Instagram clone is a time waster that’s worth your time</title>
+      <link>https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests</link>
+      <description>I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]</description>
+      <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Early humans collected strange stones 500,000 years ago. Scientists may know why</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261128014244.htm</link>
+      <description>Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.</description>
+      <pubDate>Sun, 29 Nov 2026 13:37:04 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/11/261128014244.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
     </item>
   </channel>
 </rss>
