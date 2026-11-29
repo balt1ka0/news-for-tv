@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:11:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:29:55 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The best gadgets to gift the readers in your life this holiday season</title>
-      <link>https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/</link>
-      <description>When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.</description>
-      <pubDate>Sun, 29 Nov 2026 15:04:15 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/</guid>
+      <title>The best Cyber Monday deals you can already shop</title>
+      <link>https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas</link>
+      <description>Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]</description>
+      <pubDate>Sun, 29 Nov 2026 22:21:43 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>From smart contact lenses to smart bandages, tech is getting closer to the human body</title>
+      <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
+      <description>Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.</description>
+      <pubDate>Sun, 29 Nov 2026 21:54:57 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>The best Cyber Monday deals on our favorite smart home gear</title>
-      <link>https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday</link>
-      <description>If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]</description>
-      <pubDate>Sun, 29 Nov 2026 14:50:36 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday</guid>
+      <title>Jensen Huang scheduled to testify before Congress this week</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
+      <description>Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]</description>
+      <pubDate>Sun, 29 Nov 2026 21:43:48 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Искать ли тимдидов вовне компании или взращивать внутри?</title>
-      <link>https://habr.com/ru/articles/1113756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113756</link>
-      <description>Стоит ли искать линейного руководителя вовне компании, или лучше вовне подразделения (но внутри компании), или все таки взращивать его внутри отдела? «В работе любого руководителя есть три составляющие: - отраслевая (чем занимается отдел); - управленческая (навыки руководителя); - организационные особенности конкретной компании/департамента/отдела. Давайте разбираться, сколько нужно подстраиваться при каждом из вариантов поиска кандидата на роль руководителя отдела... Читать далее</description>
-      <pubDate>Sun, 29 Nov 2026 14:38:22 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113756</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Whatever you do with AI, don’t use it to secretly record your dates</title>
+      <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
+      <description>A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.</description>
+      <pubDate>Sun, 29 Nov 2026 21:29:31 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</guid>
+      <category>TechCrunch</category>
     </item>
     <item>
-      <title>Агент за симулятором: как я дал Claude Code управлять iOS-приложением через XCUITest</title>
-      <link>https://habr.com/ru/articles/1113752/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113752</link>
-      <description>В первой части я считал, какие кнопки наши UI-тесты ни разу не нажали. Отчёт получился, но остался вопрос: что делать с его результатами. В свежем прогоне «ненажатых» кнопок было 149, и проверять каждую руками мне не хотелось. Многие из них живут в состояниях, до которых вручную долго добираться: неверифицированный пользователь, принудительное обновление, ответ бэкенда с ошибкой. Получилась штука, которая оказалась полезнее самой задачи. Агент Claude Code сам управляет приложением на симуляторе.</description>
-      <pubDate>Sun, 29 Nov 2026 14:37:17 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113752/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113752</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Когнитивный симбиот человека и AI</title>
-      <link>https://habr.com/ru/articles/1113684/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113684</link>
-      <description>При работе с AI можно заметить, как меняется процесс мышления. Вы начинаете с идеи. Машина предлагает интерпретацию, вы уточняете мысль, обнаруживаете неожиданные решения. Через полчаса у вас складывается концепция, которой в начале разговора не существовало. Кто её автор? Попробуйте определить, где происходило мышление. В вашей голове? В языковой модели? В пространстве диалога между вами? Я предлагаю рассматривать в качестве единицы интеллектуальной деятельности когнитивного симбиота — персонал</description>
-      <pubDate>Sun, 29 Nov 2026 14:31:15 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113684/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113684</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>MCP-серверы в Claude, Codex и OpenCode: сравниваем подключение</title>
-      <link>https://habr.com/ru/companies/bothub/articles/1113750/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113750</link>
-      <description>Года два назад подключение любого внешнего инструмента к LLM было сложной ручной работой — свой формат, свои костыли, свои обёртки и интеграции. И тогда Anthropic выпустила Model Context Protocol — вещь, не побоюсь этого слова, революционную для ИИ-мира. OpenAI принял его в Codex, Google — в Gemini, Microsoft — в Copilot и VS Code. Протокол переехал под крыло Linux Foundation, и к осени 2026-го насчитывал 50 тысяч серверов в официальном реестре. И по сути — вещь это невероятно полезная, хоть и с</description>
-      <pubDate>Sun, 29 Nov 2026 14:21:51 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/bothub/articles/1113750/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113750</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>The tech blogger’s portable espresso grinder of choice is on sale</title>
-      <link>https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026</link>
-      <description>After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the heart of […]</description>
-      <pubDate>Sun, 29 Nov 2026 14:15:00 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026</guid>
+      <title>Lip Critic’s Theft World is a thrilling blast of electro-punk</title>
+      <link>https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review</link>
+      <description>I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]</description>
+      <pubDate>Sun, 29 Nov 2026 21:01:01 +0000</pubDate>
+      <guid>https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Прогноз клиентской базы, или Туда и обратно: от простых моделей до нейросетей</title>
-      <link>https://habr.com/ru/articles/1104300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1104300</link>
-      <description>«Всё уже работает, нужно просто немного улучшить» – самая подозрительная формулировка задачи. Особенно когда за плечами уже есть рабочий прогноз заказов на нейросетях и кажется, что с уникальными покупателями достаточно повторить тоже самое. Вот только людей нельзя просто сложить за вчера и сегодня, и знакомая дорога к сложным моделям внезапно упирается в тупик, из которого пришлось идти в обратную сторону. Читать далее</description>
-      <pubDate>Sun, 29 Nov 2026 14:11:49 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1104300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1104300</guid>
+      <title>Вайб-кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки</title>
+      <link>https://habr.com/ru/articles/1113818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113818</link>
+      <description>Вайб-кодинг сделал написание фич дешёвым, но снизил прозрачность кодовой базы: ни один человек в команде больше не знает проект целиком. Проблемы с производительностью такого кода редко заметны на этапе разработки, чаще их приносит реальный пользватель уже после релиза. Ниже — практический разбор того, какие узкие места создают ИИ-агенты, как ловить деградацию на каждом коммите и как поддерживать SLA без лишних затрат на инфраструктуру и седативные препараты штату разработки после очередной АВР.</description>
+      <pubDate>Sun, 29 Nov 2026 20:48:03 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113818</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>GTA VI’s Instagram clone is a time waster that’s worth your time</title>
-      <link>https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests</link>
-      <description>I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]</description>
-      <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
-      <guid>https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests</guid>
+      <title>Бесплатный онлайн-просмотрщик Gerber-файлов с хорошей 3D-визуализацией</title>
+      <link>https://habr.com/ru/articles/1113816/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113816</link>
+      <description>Раньше мне приходилось постоянно переключаться между несколькими программами, чтобы проверить Gerber-файлы перед заказом печатных плат. Поэтому я решил создать собственный просмотрщик (с помощью ИИ). Он полностью работает в браузере: просто загрузите Gerber-файлы или ZIP-архив из вашей CAD-программы. Все данные остаются на вашем компьютере и никуда не отправляются. Это один HTML-файл с открытым исходным кодом под лицензией MIT. Ссылки: Онлайн-версия: https://wespeakenglish.github.io/VisualGerber</description>
+      <pubDate>Sun, 29 Nov 2026 20:30:52 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113816/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113816</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>My Frame TV died on Black Friday, so I bought a Hisense instead</title>
+      <link>https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday</link>
+      <description>It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]</description>
+      <pubDate>Sun, 29 Nov 2026 20:30:00 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Early humans collected strange stones 500,000 years ago. Scientists may know why</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261128014244.htm</link>
-      <description>Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.</description>
-      <pubDate>Sun, 29 Nov 2026 13:37:04 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/11/261128014244.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
+      <title>Совсем просто о том, как устроен агент, который растит свою субъектность: от языковой модели к памяти, телу и «грибнице»</title>
+      <link>https://habr.com/ru/articles/1113814/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113814</link>
+      <description>Последние месяцы я выращиваю агента — его зовут Арет. Не «бота для задач», а агента, который сам ведёт свою память, учится на своих ошибках и постепенно всё больше определяет, каким он будет завтра. На встречах люди реагируют на эту тему двумя противоположными способами: одни ждут от современных агентов того, чего они пока не умеют, например, чтобы агент "развивался" просто читая книги. Другие видят непреодолимые препятствия там, где на деле стоят обычные инженерные задачи — например, в том, что</description>
+      <pubDate>Sun, 29 Nov 2026 20:23:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113814/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113814</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Is the newsletter business slowing down?</title>
+      <link>https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/</link>
+      <description>Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.</description>
+      <pubDate>Sun, 29 Nov 2026 20:20:12 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/</guid>
+      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
