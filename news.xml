@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:57:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:56:38 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Палеонтологи описали второй вид птиц из меловых отложений Австралии</title>
-      <link>https://nplus1.ru/news/2026/11/30/tenuicruris-piscanexum</link>
-      <description>Палеонтологи описали второй вид птиц из меловых отложений Австралии</description>
-      <pubDate>Mon, 30 Nov 2026 03:39:00 +0000</pubDate>
-      <guid>https://nplus1.ru/news/2026/11/30/tenuicruris-piscanexum</guid>
-      <category>N + 1 — главное издание о науке, технике и технологиях</category>
-    </item>
-    <item>
-      <title>Кооперативный текстовый редактор для онлайн-обучения, или тестируем Gemini 4 Neon</title>
-      <link>https://habr.com/ru/articles/1113836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113836</link>
-      <description>Учу немецкий на онлайн-курсах. Занятия проходят в Microsoft Teams, в группе до 16 человек, а для письменных заданий преподаватель обычно открывает Edupad (кооперативный текстовый редактор). Это простой совместный редактор без регистрации, где каждый пишет текстом со своей подсветкой. На одном из уроков Edupad посреди упражнения выдал 502 Bad Gateway. Поскольку все писали прямо там, а не в отдельном редакторе, проверить выполненную работу мы уже не смогли, и урок просто закончился без разбора. Са</description>
-      <pubDate>Mon, 30 Nov 2026 03:31:10 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113836</guid>
+      <title>Что сотрудники загружают во внешние сервисы для работы с PDF: исследование Content AI</title>
+      <link>https://habr.com/ru/companies/contentai/articles/1114110/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114110</link>
+      <description>Мы в Content AI решили узнать, какие рабочие документы в PDF уходят на внешние сайты и в веб-приложения, почему так происходит и как это контролируют. Для этого опросили 1227 сотрудников из 16 российских городов, из компаний численностью от 150 до 800 человек. В статье поделимся результатами исследования и поговорим о потенциальных рисках. Читать далее</description>
+      <pubDate>Mon, 30 Nov 2026 14:54:00 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/contentai/articles/1114110/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114110</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Представлен проект Windows Launcher for Android — лаунчер для Android 11+ в стиле Windows</title>
-      <link>https://habr.com/ru/articles/1113722/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113722</link>
-      <description>Разработчик Горьян Йовановски с помощью Claude представил проект Windows Launcher for Android . Это лаунчер для Android 11+ в стиле Windows, цель которого — максимально точно воссоздать атмосферу классических версий Windows на современных смартфонах. Решение написано на Kotlin. Читать далее</description>
-      <pubDate>Mon, 30 Nov 2026 02:09:22 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113722/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113722</guid>
+      <title>Security Week 2649: борьба с предустановленным вредоносным ПО на Android-устройствах</title>
+      <link>https://habr.com/ru/companies/kaspersky/articles/1114026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114026</link>
+      <description>Свежая публикация экспертов «Лаборатории Касперского» вновь посвящена теме предустановленного вредоносного ПО на Android-устройствах. Это далеко не новое явление: по данным из свежего отчета, за последний год количество зараженных смартфонов выросло более чем в два раза. Но если раньше речь шла в основном о дешевых ноунейм-смартфонах и подделках под известные бренды, то теперь предустановленные бэкдоры обнаруживаются в устройствах, централизованно закупаемых организациями для своих сотрудников. </description>
+      <pubDate>Mon, 30 Nov 2026 14:45:24 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/kaspersky/articles/1114026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114026</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261128014301.htm</link>
-      <description>A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.</description>
-      <pubDate>Mon, 30 Nov 2026 02:03:01 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/11/261128014301.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
-    </item>
-    <item>
-      <title>Scientists discover something unexpected in 1,000-year-old melon seeds</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261128014306.htm</link>
-      <description>Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.</description>
-      <pubDate>Mon, 30 Nov 2026 01:02:24 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/11/261128014306.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
-    </item>
-    <item>
-      <title>India’s Astrobase raises $75M to build SpaceX-style reusable rockets</title>
-      <link>https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/</link>
-      <description>The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>История динамического моделирования АЭС. Часть 2. Куда исчезли программисты АСУ ТП за 20 лет до ИИ?</title>
-      <link>https://habr.com/ru/articles/1113832/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113832</link>
-      <description>Продолжаем историю динамического моделирования в атомной отрасли. В первой части рассказано, до чего техника дошла — или до чего докатились разработчики алгоритмов управления АЭС. В этой части расскажем, как это всё связано с аппаратурой АСУ ТП. И, как всегда, не только расскажем, но и покажем и дадим попробовать. Читать далее</description>
-      <pubDate>Sun, 29 Nov 2026 23:55:21 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113832/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113832</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>The best Cyber Monday deals you can already shop</title>
-      <link>https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas</link>
-      <description>Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]</description>
-      <pubDate>Sun, 29 Nov 2026 22:21:43 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas</guid>
+      <title>The best Cyber Monday deals we’ve found so far</title>
+      <link>https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas</link>
+      <description>Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still […]</description>
+      <pubDate>Mon, 30 Nov 2026 14:38:57 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>From smart contact lenses to smart bandages, tech is getting closer to the human body</title>
-      <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
-      <description>Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.</description>
-      <pubDate>Sun, 29 Nov 2026 21:54:57 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</guid>
+      <title>Six questions Jensen Huang will be grilled on by Congress tomorrow</title>
+      <link>https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill</link>
+      <description>President Donald Trump may still be celebrating Jensen Huang's return to Nvidia as CEO after his direct intervention, but the vibe on Capitol Hill remains tense. Even several of the president's allies are hesitant about Huang's reinstatement after just 11 days, where the company's board flipped from unanimously accepting his resignation to welcoming him back […]</description>
+      <pubDate>Mon, 30 Nov 2026 14:36:43 +0000</pubDate>
+      <guid>https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>This startup uses AI to predict building and bridge collapses from space</title>
+      <link>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</link>
+      <description>Caelus Space uses AI and satellite images to detect tiny structural shifts</description>
+      <pubDate>Mon, 30 Nov 2026 14:23:06 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Jensen Huang scheduled to testify before Congress this week</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
-      <description>Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]</description>
-      <pubDate>Sun, 29 Nov 2026 21:43:48 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</guid>
+      <title>The Project Hail Mary Lego set is $30 off and I can’t wait to build it with my son</title>
+      <link>https://www.theverge.com/gadgets/1045985/project-hail-mary-lego-set-cyber-monday-deal-sale</link>
+      <description>Every Cyber Monday, I’m on the lookout for Lego set deals. I end up buying them because I either want to try and get them before a set is retired, or because of some personal connection I have to them. The Project Hail Mary set — which comes with the Hail Mary ship, plus Ryland […]</description>
+      <pubDate>Mon, 30 Nov 2026 14:15:00 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1045985/project-hail-mary-lego-set-cyber-monday-deal-sale</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Next-gen CPU startup Nuvacore hits $2.2B valuation</title>
+      <link>https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/</link>
+      <description>The eight-months-old startup raised a $200 million Series A led by Coatue.</description>
+      <pubDate>Mon, 30 Nov 2026 14:11:43 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Google to roll out SMS verification to resolve automated account locks</title>
+      <link>https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/</link>
+      <description>Google said it is expanding SMS-based verification to resolve automated account suspensions.</description>
+      <pubDate>Mon, 30 Nov 2026 14:07:49 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>JavaScript отправил сообщение, а Swift его не получил: разбираемся с Safari Web Extension на iOS</title>
+      <link>https://habr.com/ru/articles/1114106/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114106</link>
+      <description>В конце 2024 года я работал с расширением Safari на iOS. До этого, когда речь заходила про взаимодействие JavaScript и Swift, я в первую очередь думал про WKWebView . Ну и здесь ожидал примерно того же: отправляем сообщение, ставим брейкпоинт в обработчике, смотрим, что прилетело. Сообщение отправляется. Брейкпоинт молчит. Приложение запущено, отладчик подключён. Только подключён он не к тому процессу: код расширения выполняется отдельно от приложения. С отладкой разобрались, но в проекте были е</description>
+      <pubDate>Mon, 30 Nov 2026 14:06:44 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1114106/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114106</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros</title>
+      <link>https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi</link>
+      <description>On a rainy November morning, I find myself back in the New York area for yet another Amazon launch event. But instead of dropping me off at a Tribeca showroom, my Uber pulls up to a vast expanse of gray buildings. "Is it a mall?" the driver asks. "No," I reply. "It's an Amazon warehouse. […]</description>
+      <pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi</guid>
       <category>The Verge</category>
     </item>
   </channel>
