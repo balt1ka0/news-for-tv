@@ -5,9 +5,65 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:29:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:57:58 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Палеонтологи описали второй вид птиц из меловых отложений Австралии</title>
+      <link>https://nplus1.ru/news/2026/11/30/tenuicruris-piscanexum</link>
+      <description>Палеонтологи описали второй вид птиц из меловых отложений Австралии</description>
+      <pubDate>Mon, 30 Nov 2026 03:39:00 +0000</pubDate>
+      <guid>https://nplus1.ru/news/2026/11/30/tenuicruris-piscanexum</guid>
+      <category>N + 1 — главное издание о науке, технике и технологиях</category>
+    </item>
+    <item>
+      <title>Кооперативный текстовый редактор для онлайн-обучения, или тестируем Gemini 4 Neon</title>
+      <link>https://habr.com/ru/articles/1113836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113836</link>
+      <description>Учу немецкий на онлайн-курсах. Занятия проходят в Microsoft Teams, в группе до 16 человек, а для письменных заданий преподаватель обычно открывает Edupad (кооперативный текстовый редактор). Это простой совместный редактор без регистрации, где каждый пишет текстом со своей подсветкой. На одном из уроков Edupad посреди упражнения выдал 502 Bad Gateway. Поскольку все писали прямо там, а не в отдельном редакторе, проверить выполненную работу мы уже не смогли, и урок просто закончился без разбора. Са</description>
+      <pubDate>Mon, 30 Nov 2026 03:31:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113836</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Представлен проект Windows Launcher for Android — лаунчер для Android 11+ в стиле Windows</title>
+      <link>https://habr.com/ru/articles/1113722/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113722</link>
+      <description>Разработчик Горьян Йовановски с помощью Claude представил проект Windows Launcher for Android . Это лаунчер для Android 11+ в стиле Windows, цель которого — максимально точно воссоздать атмосферу классических версий Windows на современных смартфонах. Решение написано на Kotlin. Читать далее</description>
+      <pubDate>Mon, 30 Nov 2026 02:09:22 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113722/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113722</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261128014301.htm</link>
+      <description>A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.</description>
+      <pubDate>Mon, 30 Nov 2026 02:03:01 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/11/261128014301.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
+    <item>
+      <title>Scientists discover something unexpected in 1,000-year-old melon seeds</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261128014306.htm</link>
+      <description>Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.</description>
+      <pubDate>Mon, 30 Nov 2026 01:02:24 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/11/261128014306.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
+    <item>
+      <title>India’s Astrobase raises $75M to build SpaceX-style reusable rockets</title>
+      <link>https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/</link>
+      <description>The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>История динамического моделирования АЭС. Часть 2. Куда исчезли программисты АСУ ТП за 20 лет до ИИ?</title>
+      <link>https://habr.com/ru/articles/1113832/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113832</link>
+      <description>Продолжаем историю динамического моделирования в атомной отрасли. В первой части рассказано, до чего техника дошла — или до чего докатились разработчики алгоритмов управления АЭС. В этой части расскажем, как это всё связано с аппаратурой АСУ ТП. И, как всегда, не только расскажем, но и покажем и дадим попробовать. Читать далее</description>
+      <pubDate>Sun, 29 Nov 2026 23:55:21 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113832/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113832</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
     <item>
       <title>The best Cyber Monday deals you can already shop</title>
       <link>https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas</link>
@@ -31,62 +87,6 @@
       <pubDate>Sun, 29 Nov 2026 21:43:48 +0000</pubDate>
       <guid>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</guid>
       <category>The Verge</category>
-    </item>
-    <item>
-      <title>Whatever you do with AI, don’t use it to secretly record your dates</title>
-      <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
-      <description>A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.</description>
-      <pubDate>Sun, 29 Nov 2026 21:29:31 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Lip Critic’s Theft World is a thrilling blast of electro-punk</title>
-      <link>https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review</link>
-      <description>I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]</description>
-      <pubDate>Sun, 29 Nov 2026 21:01:01 +0000</pubDate>
-      <guid>https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Вайб-кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки</title>
-      <link>https://habr.com/ru/articles/1113818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113818</link>
-      <description>Вайб-кодинг сделал написание фич дешёвым, но снизил прозрачность кодовой базы: ни один человек в команде больше не знает проект целиком. Проблемы с производительностью такого кода редко заметны на этапе разработки, чаще их приносит реальный пользватель уже после релиза. Ниже — практический разбор того, какие узкие места создают ИИ-агенты, как ловить деградацию на каждом коммите и как поддерживать SLA без лишних затрат на инфраструктуру и седативные препараты штату разработки после очередной АВР.</description>
-      <pubDate>Sun, 29 Nov 2026 20:48:03 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113818</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Бесплатный онлайн-просмотрщик Gerber-файлов с хорошей 3D-визуализацией</title>
-      <link>https://habr.com/ru/articles/1113816/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113816</link>
-      <description>Раньше мне приходилось постоянно переключаться между несколькими программами, чтобы проверить Gerber-файлы перед заказом печатных плат. Поэтому я решил создать собственный просмотрщик (с помощью ИИ). Он полностью работает в браузере: просто загрузите Gerber-файлы или ZIP-архив из вашей CAD-программы. Все данные остаются на вашем компьютере и никуда не отправляются. Это один HTML-файл с открытым исходным кодом под лицензией MIT. Ссылки: Онлайн-версия: https://wespeakenglish.github.io/VisualGerber</description>
-      <pubDate>Sun, 29 Nov 2026 20:30:52 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113816/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113816</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>My Frame TV died on Black Friday, so I bought a Hisense instead</title>
-      <link>https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday</link>
-      <description>It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]</description>
-      <pubDate>Sun, 29 Nov 2026 20:30:00 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Совсем просто о том, как устроен агент, который растит свою субъектность: от языковой модели к памяти, телу и «грибнице»</title>
-      <link>https://habr.com/ru/articles/1113814/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113814</link>
-      <description>Последние месяцы я выращиваю агента — его зовут Арет. Не «бота для задач», а агента, который сам ведёт свою память, учится на своих ошибках и постепенно всё больше определяет, каким он будет завтра. На встречах люди реагируют на эту тему двумя противоположными способами: одни ждут от современных агентов того, чего они пока не умеют, например, чтобы агент "развивался" просто читая книги. Другие видят непреодолимые препятствия там, где на деле стоят обычные инженерные задачи — например, в том, что</description>
-      <pubDate>Sun, 29 Nov 2026 20:23:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1113814/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113814</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Is the newsletter business slowing down?</title>
-      <link>https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/</link>
-      <description>Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.</description>
-      <pubDate>Sun, 29 Nov 2026 20:20:12 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/</guid>
-      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
