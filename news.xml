@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:56:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:33:25 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Что сотрудники загружают во внешние сервисы для работы с PDF: исследование Content AI</title>
-      <link>https://habr.com/ru/companies/contentai/articles/1114110/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114110</link>
-      <description>Мы в Content AI решили узнать, какие рабочие документы в PDF уходят на внешние сайты и в веб-приложения, почему так происходит и как это контролируют. Для этого опросили 1227 сотрудников из 16 российских городов, из компаний численностью от 150 до 800 человек. В статье поделимся результатами исследования и поговорим о потенциальных рисках. Читать далее</description>
-      <pubDate>Mon, 30 Nov 2026 14:54:00 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/contentai/articles/1114110/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114110</guid>
+      <title>[Перевод] Как ведущие ИИ‑лаборатории объединяют знания RL‑экспертов в одной модели: разбираем MOPD</title>
+      <link>https://habr.com/ru/companies/otus/articles/1110884/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1110884</link>
+      <description>Когда одну языковую модель обучают сразу для нескольких областей задач, прогресс в математике или программировании может сопровождаться просадкой в других навыках. MOPD решает эту проблему через объединение знаний специализированных моделей‑экспертов. В статье разбираем, как устроен этот подход, почему его используют ведущие ИИ‑лаборатории и как запустить асинхронную дистилляцию на практике с помощью TRL и Hugging Face. Пробуем дистилляцию</description>
+      <pubDate>Tue, 01 Dec 2026 05:20:48 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/otus/articles/1110884/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1110884</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Security Week 2649: борьба с предустановленным вредоносным ПО на Android-устройствах</title>
-      <link>https://habr.com/ru/companies/kaspersky/articles/1114026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114026</link>
-      <description>Свежая публикация экспертов «Лаборатории Касперского» вновь посвящена теме предустановленного вредоносного ПО на Android-устройствах. Это далеко не новое явление: по данным из свежего отчета, за последний год количество зараженных смартфонов выросло более чем в два раза. Но если раньше речь шла в основном о дешевых ноунейм-смартфонах и подделках под известные бренды, то теперь предустановленные бэкдоры обнаруживаются в устройствах, централизованно закупаемых организациями для своих сотрудников. </description>
-      <pubDate>Mon, 30 Nov 2026 14:45:24 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/kaspersky/articles/1114026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114026</guid>
+      <title>Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ-агента следовать правилам</title>
+      <link>https://habr.com/ru/articles/1113968/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113968</link>
+      <description>Как сделать так, чтобы ИИ-агент следовал требованиям, не забывал о договорённостях и не терял контекст в процессе разработки? В этой статье разберём Spec-Driven Development (SDD), посмотрим, как устроены GitHub Spec Kit и OpenSpec, и на попробуем разработку по спецификациям. Читать далее</description>
+      <pubDate>Tue, 01 Dec 2026 05:00:47 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113968/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113968</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>The best Cyber Monday deals we’ve found so far</title>
-      <link>https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas</link>
-      <description>Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still […]</description>
-      <pubDate>Mon, 30 Nov 2026 14:38:57 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas</guid>
-      <category>The Verge</category>
+      <title>Toward Social World Models: Emergent Stories and Playable Cinematic Worlds</title>
+      <link>https://arxiv.org/abs/2611.35062</link>
+      <description>arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: lon</description>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2611.35062</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>Six questions Jensen Huang will be grilled on by Congress tomorrow</title>
-      <link>https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill</link>
-      <description>President Donald Trump may still be celebrating Jensen Huang's return to Nvidia as CEO after his direct intervention, but the vibe on Capitol Hill remains tense. Even several of the president's allies are hesitant about Huang's reinstatement after just 11 days, where the company's board flipped from unanimously accepting his resignation to welcoming him back […]</description>
-      <pubDate>Mon, 30 Nov 2026 14:36:43 +0000</pubDate>
-      <guid>https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill</guid>
-      <category>The Verge</category>
+      <title>After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner</title>
+      <link>https://arxiv.org/abs/2611.35069</link>
+      <description>arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the origina</description>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2611.35069</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>This startup uses AI to predict building and bridge collapses from space</title>
-      <link>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</link>
-      <description>Caelus Space uses AI and satellite images to detect tiny structural shifts</description>
-      <pubDate>Mon, 30 Nov 2026 14:23:06 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</guid>
-      <category>TechCrunch</category>
+      <title>Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems</title>
+      <link>https://arxiv.org/abs/2611.35150</link>
+      <description>arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In th</description>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2611.35150</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>The Project Hail Mary Lego set is $30 off and I can’t wait to build it with my son</title>
-      <link>https://www.theverge.com/gadgets/1045985/project-hail-mary-lego-set-cyber-monday-deal-sale</link>
-      <description>Every Cyber Monday, I’m on the lookout for Lego set deals. I end up buying them because I either want to try and get them before a set is retired, or because of some personal connection I have to them. The Project Hail Mary set — which comes with the Hail Mary ship, plus Ryland […]</description>
-      <pubDate>Mon, 30 Nov 2026 14:15:00 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1045985/project-hail-mary-lego-set-cyber-monday-deal-sale</guid>
-      <category>The Verge</category>
+      <title>A Preregistered Replication of TreeOPSD on Qwen3-4B</title>
+      <link>https://arxiv.org/abs/2611.35156</link>
+      <description>arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pa</description>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2611.35156</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>Next-gen CPU startup Nuvacore hits $2.2B valuation</title>
-      <link>https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/</link>
-      <description>The eight-months-old startup raised a $200 million Series A led by Coatue.</description>
-      <pubDate>Mon, 30 Nov 2026 14:11:43 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/</guid>
-      <category>TechCrunch</category>
+      <title>Alphabet-Sequence Analogical Reasoning Across Large Language Models</title>
+      <link>https://arxiv.org/abs/2611.35158</link>
+      <description>arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfactual letter-string analogies in a scrambled alphabet that covers six transformation tasks at two interval sizes, with 1,200 problems per model configuration. Under the evaluated settings, GPT-5.4 at hi</description>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2611.35158</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>Google to roll out SMS verification to resolve automated account locks</title>
-      <link>https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/</link>
-      <description>Google said it is expanding SMS-based verification to resolve automated account suspensions.</description>
-      <pubDate>Mon, 30 Nov 2026 14:07:49 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/</guid>
-      <category>TechCrunch</category>
+      <title>ForecastBench-Sim: Forecasting Simulated Worlds</title>
+      <link>https://arxiv.org/abs/2611.35160</link>
+      <description>arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in forecasting rare or counterfactual events. We introduce ForecastBench-Sim, a forecasting benchmark that asks models to forecast the outcomes of simulated worlds. We generate questions about rare events, conditi</description>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2611.35160</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>JavaScript отправил сообщение, а Swift его не получил: разбираемся с Safari Web Extension на iOS</title>
-      <link>https://habr.com/ru/articles/1114106/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114106</link>
-      <description>В конце 2024 года я работал с расширением Safari на iOS. До этого, когда речь заходила про взаимодействие JavaScript и Swift, я в первую очередь думал про WKWebView . Ну и здесь ожидал примерно того же: отправляем сообщение, ставим брейкпоинт в обработчике, смотрим, что прилетело. Сообщение отправляется. Брейкпоинт молчит. Приложение запущено, отладчик подключён. Только подключён он не к тому процессу: код расширения выполняется отдельно от приложения. С отладкой разобрались, но в проекте были е</description>
-      <pubDate>Mon, 30 Nov 2026 14:06:44 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1114106/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114106</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Silicon Formalism: Rules, Standards, and Judge AI</title>
+      <link>https://arxiv.org/abs/2611.35183</link>
+      <description>arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables are manipulated: (1) whether the applicable doctrine is a rule or a standard, (2) whether the plaintiff or defendant is portrayed more sympathetically, and (3) the location of the accident, which affect</description>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2611.35183</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros</title>
-      <link>https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi</link>
-      <description>On a rainy November morning, I find myself back in the New York area for yet another Amazon launch event. But instead of dropping me off at a Tribeca showroom, my Uber pulls up to a vast expanse of gray buildings. "Is it a mall?" the driver asks. "No," I reply. "It's an Amazon warehouse. […]</description>
-      <pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
-      <guid>https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi</guid>
-      <category>The Verge</category>
+      <title>Judge AI: A Case-Study of Large Language Models as Judges</title>
+      <link>https://arxiv.org/abs/2611.35187</link>
+      <description>arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o </description>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2611.35187</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
   </channel>
 </rss>
