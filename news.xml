@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:24:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:56:17 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Тяжелое детство, терминальные игрушки</title>
-      <link>https://habr.com/ru/articles/1114786/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114786</link>
-      <description>Помните ли вы первую компьютерную игру, в которую вам довелось играть? Я не могу с точностью сказать, какая была у меня первой, но совершенно определенно знаю, что в начале моего знакомства с компьютерами много играл на СМ-4 под RSX-11M. Игр было немного: startrek, pacman, breakout, centipede, missile command. Потом к этому списку добавился xonix. Все игры были адаптированы для алфавитно-цифровых терминалов 80 на 25, так что ни о какой графике никто даже не заикался. Тем не менее это было ужасно</description>
-      <pubDate>Wed, 02 Dec 2026 00:58:54 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1114786/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114786</guid>
+      <title>Как я с помощью ИИ добавил в grub4dos 0.46 поддержку разделов NT 3.1 и заодно починил другие баги NTFS</title>
+      <link>https://habr.com/ru/articles/1115286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115286</link>
+      <description>В мире ретрокомпьютинга Grub4DOS — главный швейцарский нож для мультизагрузки на старом железе. Но в его драйвере файловых систем годами оставалось одно обидное слепое пятно. Классический Grub4DOS 0.4.4 / 0.4.5c без проблем грузил Windows NT 3.50 (NTFS 1.1) и выше, а вот самую первую Windows NT 3.1 (1993 год) с её оригинальной NTFS 1.0 не брала ни одна версия загрузчика. Раньше система с такого раздела уже спокойно грузилась, но не напрямую — а через штатную схему с подменой NTLDR и обёрткой пов</description>
+      <pubDate>Wed, 02 Dec 2026 23:41:12 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1115286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115286</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Tariffs and taxes push battery prices up, but maybe not for long</title>
-      <link>https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/</link>
-      <description>Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.</description>
-      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/</guid>
+      <title>The iPhone Duo might have more hinge issues</title>
+      <link>https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs</link>
+      <description>Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an "issue" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the […]</description>
+      <pubDate>Wed, 02 Dec 2026 23:04:30 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores</title>
+      <link>https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/</link>
+      <description>The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.</description>
+      <pubDate>Wed, 02 Dec 2026 22:44:41 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Congress passed a giant infrastructure bill</title>
-      <link>https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers</link>
-      <description>A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]</description>
-      <pubDate>Tue, 01 Dec 2026 22:59:01 +0000</pubDate>
-      <guid>https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Jensen Huang’s congressional gauntlet is just getting started</title>
-      <link>https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill</link>
-      <description>Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his […]</description>
-      <pubDate>Tue, 01 Dec 2026 22:53:54 +0000</pubDate>
-      <guid>https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Написал свой агентский харнесс на Swift и пользуюсь им везде</title>
-      <link>https://habr.com/ru/articles/1114784/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114784</link>
-      <description>Всем привет! Я понимаю, что тема ИИ везде и от нее не скрыться, но как и любой творец, я хочу вашего внимания, поэтому написал краткую статью о том, чем я занимаюсь с начала года. Надеюсь, вас немного заинтересует данное решение :) Заслоппимся далее</description>
-      <pubDate>Tue, 01 Dec 2026 22:44:57 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1114784/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114784</guid>
+      <title>Как я трое суток вытаскивал RAID5 на QNAP: виртуальный массив в RAM, правка суперблоков руками и XOR на Python</title>
+      <link>https://habr.com/ru/articles/1115284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115284</link>
+      <description>Расскажу вам длинную историю как наступить на все грабли, забить на все предостережения, получив черенком граблей по лбу множество раз, всё равно выйти сухим из воды. Привет! Меня зовут Александр и я в IT уже порядка 15 лет. И в этой истории я на удивление максимально халатно забил на все предостережения и красные флаги, и вот ровно настолько ты ответственно относишься к инфраструктуре на работе, настолько диаметрально плохо я отнёсся к домашней инфраструктуре. История эта про замену 4 дисков в </description>
+      <pubDate>Wed, 02 Dec 2026 22:22:17 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1115284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115284</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Когда инженеры играют в инженеров</title>
-      <link>https://habr.com/ru/articles/1114602/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114602</link>
-      <description>Одна из самых успешных игр про программирование предлагала игроку писать код на ассемблере для несуществующего процессора, другая комплектовалась документацией на тридцати с лишним страницах, которую разработчики совершенно серьёзно рекомендовали распечатать и подшить в папку, а третья при бюджете в несколько тысяч продалась почти миллионным тиражом, хотя до конца игры добрались всего 2% покупателей. Все три игры сделала одна студия из пяти человек (под конец, а начиналась с одного), но потом он</description>
-      <pubDate>Tue, 01 Dec 2026 22:37:47 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1114602/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114602</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Itch.io announces indie game festival after Steam cancellation</title>
-      <link>https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest</link>
-      <description>Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get […]</description>
-      <pubDate>Tue, 01 Dec 2026 22:30:58 +0000</pubDate>
-      <guid>https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest</guid>
+      <title>Google Meet’s new ‘Capturing’ badge shows a call is being recorded</title>
+      <link>https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed</link>
+      <description>Google is adding a big new "Capturing" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]</description>
+      <pubDate>Wed, 02 Dec 2026 22:02:39 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Google will allow you to opt out of AI training without losing your search history</title>
-      <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
-      <description>Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the "Search Services History" option to block AI […]</description>
-      <pubDate>Tue, 01 Dec 2026 22:15:33 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Bolt moves in as Bird pulls scooters from dozens of cities</title>
-      <link>https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/</link>
-      <description>Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.</description>
-      <pubDate>Tue, 01 Dec 2026 21:34:28 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/</guid>
+      <title>Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed</title>
+      <link>https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/</link>
+      <description>The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.</description>
+      <pubDate>Wed, 02 Dec 2026 21:42:03 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Best Buy is selling physical movies in stores again</title>
-      <link>https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores</link>
-      <description>After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CEO Jason Bonfig […]</description>
-      <pubDate>Tue, 01 Dec 2026 21:33:49 +0000</pubDate>
-      <guid>https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores</guid>
+      <title>Waymo is opening its robotaxi services to teens in six more cities</title>
+      <link>https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/</link>
+      <description>Teens can now hail Waymo robotaxis in eight cities total.</description>
+      <pubDate>Wed, 02 Dec 2026 21:41:32 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Микросервисы или монолит: почему этот выбор не должен жить в коде</title>
+      <link>https://habr.com/ru/articles/1115272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115272</link>
+      <description>Спор о микросервисах и монолите, истории Amazon, Segment и Shopify, и как в redb.Tsak форму развёртывания меняют конфигурацией, а не переписыванием. «микросервисы или монолит» вот в чем вопрос, модно микросервисом но есть нюанс, и каждая сторона приносит свои истории. Одни распилили монолит на сотню сервисов и потом собирали обратно. Другие годами держат один процесс и не понимают, зачем им Kubernetes. Мне кажется, что половина этого спора про другое: мы решаем вопрос развёртывания на уровне код</description>
+      <pubDate>Wed, 02 Dec 2026 21:13:03 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1115272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115272</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects</title>
+      <link>https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale</link>
+      <description>Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly creative. Right now, you can buy […]</description>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale</guid>
       <category>The Verge</category>
+    </item>
+    <item>
+      <title>Someone made a website to help you find your Spotify Wrapped Audio Twin</title>
+      <link>https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/</link>
+      <description>Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.</description>
+      <pubDate>Wed, 02 Dec 2026 20:53:33 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/</guid>
+      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
