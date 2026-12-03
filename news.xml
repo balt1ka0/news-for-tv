@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:56:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:59:05 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Как я с помощью ИИ добавил в grub4dos 0.46 поддержку разделов NT 3.1 и заодно починил другие баги NTFS</title>
-      <link>https://habr.com/ru/articles/1115286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115286</link>
-      <description>В мире ретрокомпьютинга Grub4DOS — главный швейцарский нож для мультизагрузки на старом железе. Но в его драйвере файловых систем годами оставалось одно обидное слепое пятно. Классический Grub4DOS 0.4.4 / 0.4.5c без проблем грузил Windows NT 3.50 (NTFS 1.1) и выше, а вот самую первую Windows NT 3.1 (1993 год) с её оригинальной NTFS 1.0 не брала ни одна версия загрузчика. Раньше система с такого раздела уже спокойно грузилась, но не напрямую — а через штатную схему с подменой NTLDR и обёрткой пов</description>
-      <pubDate>Wed, 02 Dec 2026 23:41:12 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1115286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115286</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Inference startup Baseten raises $3B at $30B valuation</title>
+      <link>https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/</link>
+      <description>This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.</description>
+      <pubDate>Thu, 03 Dec 2026 23:49:46 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/</guid>
+      <category>TechCrunch</category>
     </item>
     <item>
-      <title>The iPhone Duo might have more hinge issues</title>
-      <link>https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs</link>
-      <description>Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an "issue" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the […]</description>
-      <pubDate>Wed, 02 Dec 2026 23:04:30 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs</guid>
+      <title>Silicon Valley, is this your king?</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</link>
+      <description>You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]</description>
+      <pubDate>Thu, 03 Dec 2026 23:15:00 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores</title>
-      <link>https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/</link>
-      <description>The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.</description>
-      <pubDate>Wed, 02 Dec 2026 22:44:41 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Как я трое суток вытаскивал RAID5 на QNAP: виртуальный массив в RAM, правка суперблоков руками и XOR на Python</title>
-      <link>https://habr.com/ru/articles/1115284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115284</link>
-      <description>Расскажу вам длинную историю как наступить на все грабли, забить на все предостережения, получив черенком граблей по лбу множество раз, всё равно выйти сухим из воды. Привет! Меня зовут Александр и я в IT уже порядка 15 лет. И в этой истории я на удивление максимально халатно забил на все предостережения и красные флаги, и вот ровно настолько ты ответственно относишься к инфраструктуре на работе, настолько диаметрально плохо я отнёсся к домашней инфраструктуре. История эта про замену 4 дисков в </description>
-      <pubDate>Wed, 02 Dec 2026 22:22:17 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1115284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115284</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Google Meet’s new ‘Capturing’ badge shows a call is being recorded</title>
-      <link>https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed</link>
-      <description>Google is adding a big new "Capturing" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]</description>
-      <pubDate>Wed, 02 Dec 2026 22:02:39 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed</guid>
+      <title>Rumors of the encryption AI apocalypse keep coming</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</link>
+      <description>The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More advanced encryption standards are needed "as soon as possible," declared a group of some of the world's most powerful tech companies. Rumors […]</description>
+      <pubDate>Thu, 03 Dec 2026 22:59:14 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed</title>
-      <link>https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/</link>
-      <description>The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.</description>
-      <pubDate>Wed, 02 Dec 2026 21:42:03 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Waymo is opening its robotaxi services to teens in six more cities</title>
-      <link>https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/</link>
-      <description>Teens can now hail Waymo robotaxis in eight cities total.</description>
-      <pubDate>Wed, 02 Dec 2026 21:41:32 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Микросервисы или монолит: почему этот выбор не должен жить в коде</title>
-      <link>https://habr.com/ru/articles/1115272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115272</link>
-      <description>Спор о микросервисах и монолите, истории Amazon, Segment и Shopify, и как в redb.Tsak форму развёртывания меняют конфигурацией, а не переписыванием. «микросервисы или монолит» вот в чем вопрос, модно микросервисом но есть нюанс, и каждая сторона приносит свои истории. Одни распилили монолит на сотню сервисов и потом собирали обратно. Другие годами держат один процесс и не понимают, зачем им Kubernetes. Мне кажется, что половина этого спора про другое: мы решаем вопрос развёртывания на уровне код</description>
-      <pubDate>Wed, 02 Dec 2026 21:13:03 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1115272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115272</guid>
+      <title>Автотест упал. Что дальше? Как TMS помогает разобраться с падениями и оценить риски релиза</title>
+      <link>https://habr.com/ru/articles/1115716/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115716</link>
+      <description>Перед релизом команда получила результаты условного прогона: за ночь в CI выполнилось 1500 автотестов, 87 из них упали при первой попытке. Утром QA открывает отчёт: часть тестов завершилась ошибкой авторизации, часть по таймауту, несколько прошли только после повтора. До запланированного релиза осталось несколько часов. Сам по себе процент успешных тестов не показывает, можно ли выпускать сборку. Команде нужно выяснить причины падений, оценить влияние на критичные пользовательские сценарии и пон</description>
+      <pubDate>Thu, 03 Dec 2026 22:27:06 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1115716/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115716</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects</title>
-      <link>https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale</link>
-      <description>Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly creative. Right now, you can buy […]</description>
-      <pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale</guid>
+      <title>Vibe-coding startups look to advertising for growth, but spam risks loom</title>
+      <link>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</link>
+      <description>Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.</description>
+      <pubDate>Thu, 03 Dec 2026 22:22:38 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>US banks are sharing Social Security numbers with advertising giants Reddit and X</title>
+      <link>https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/</link>
+      <description>One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.</description>
+      <pubDate>Thu, 03 Dec 2026 22:10:01 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’</title>
+      <link>https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/</link>
+      <description>Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.</description>
+      <pubDate>Thu, 03 Dec 2026 21:58:21 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>9 big moments from Jensen Huang’s hearing</title>
+      <link>https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments</link>
+      <description>Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was […]</description>
+      <pubDate>Thu, 03 Dec 2026 21:47:18 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Someone made a website to help you find your Spotify Wrapped Audio Twin</title>
-      <link>https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/</link>
-      <description>Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.</description>
-      <pubDate>Wed, 02 Dec 2026 20:53:33 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/</guid>
+      <title>Cognition reaches $78B valuation just 3 months after hitting $48B</title>
+      <link>https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/</link>
+      <description>Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.</description>
+      <pubDate>Thu, 03 Dec 2026 21:43:28 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/</guid>
       <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Ни строчки кода без правила, или Как держать ИИ‑агентов в рамках спецификации</title>
+      <link>https://habr.com/ru/articles/1115708/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115708</link>
+      <description>Вайб-кодинг быстрый, но подходит главным образом для разовых задач , не требующих долгосрочной поддержки и понимания технической реализации. Традиционный подход часто сфокусирован на коде и технологии. Это значит отсутствие качественной спецификации на проекте. Как говорится, документация — на уровне кода. Впрочем, даже те, кто мог похвастаться наличием документации, не могут гарантировать , что код ей соответствует в полной мере. А когда значительную часть кода пишут агенты, в полный рост встаё</description>
+      <pubDate>Thu, 03 Dec 2026 21:38:35 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1115708/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115708</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
