@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 03 Dec 2026 23:59:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:07:08 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Inference startup Baseten raises $3B at $30B valuation</title>
-      <link>https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/</link>
-      <description>This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.</description>
-      <pubDate>Thu, 03 Dec 2026 23:49:46 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Silicon Valley, is this your king?</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</link>
-      <description>You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]</description>
-      <pubDate>Thu, 03 Dec 2026 23:15:00 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Rumors of the encryption AI apocalypse keep coming</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</link>
-      <description>The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More advanced encryption standards are needed "as soon as possible," declared a group of some of the world's most powerful tech companies. Rumors […]</description>
-      <pubDate>Thu, 03 Dec 2026 22:59:14 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Автотест упал. Что дальше? Как TMS помогает разобраться с падениями и оценить риски релиза</title>
-      <link>https://habr.com/ru/articles/1115716/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115716</link>
-      <description>Перед релизом команда получила результаты условного прогона: за ночь в CI выполнилось 1500 автотестов, 87 из них упали при первой попытке. Утром QA открывает отчёт: часть тестов завершилась ошибкой авторизации, часть по таймауту, несколько прошли только после повтора. До запланированного релиза осталось несколько часов. Сам по себе процент успешных тестов не показывает, можно ли выпускать сборку. Команде нужно выяснить причины падений, оценить влияние на критичные пользовательские сценарии и пон</description>
-      <pubDate>Thu, 03 Dec 2026 22:27:06 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1115716/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115716</guid>
+      <title>От пожирания спагетти до угрозы криптографии. Куда пришёл ИИ и что нас ждёт</title>
+      <link>https://habr.com/ru/articles/1116004/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116004</link>
+      <description>От пожирания спагетти до угрозы криптографии. Куда пришёл ИИ и что нас ждёт Помните те первые нейро видео, где Уилл Смит пытался есть спагетти? Ржали над деформированными лицами, исчезающими предметами и абсурдной физикой. Прошло всего несколько лет. Теперь АНБ рекомендует ускорить переход на постквантовую криптографию, технологические корпорации экстренно пересматривают планы защиты инфраструктуры, а биток совершает крутое пике в сторону $50k. И это, по большому счёту, только начало развития ИИ</description>
+      <pubDate>Fri, 04 Dec 2026 13:05:54 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116004/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116004</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Vibe-coding startups look to advertising for growth, but spam risks loom</title>
-      <link>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</link>
-      <description>Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.</description>
-      <pubDate>Thu, 03 Dec 2026 22:22:38 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</guid>
-      <category>TechCrunch</category>
+      <title>Почему интернет-магазины теряют конверсию еще на этапе архитектуры: 5 технических ошибок</title>
+      <link>https://habr.com/ru/articles/1116002/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116002</link>
+      <description>При запуске или редизайне интернет-магазина бизнес обычно фокусируется на визуале: баннеры, шрифты, анимации. Техническая часть часто уходит на второй план — «главное, чтобы товары добавлялись в корзину». Проблемы начинаются через пару месяцев после релиза, когда каталог разрастается до 50 000 SKU, подключается обмен с 1С и запускается SEO-продвижение. В этот момент выясняется, что сайт тормозит, страницы фильтров не индексируются, а масштабировать проект без переписывания ядра невозможно. В ком</description>
+      <pubDate>Fri, 04 Dec 2026 13:05:53 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116002/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116002</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>US banks are sharing Social Security numbers with advertising giants Reddit and X</title>
-      <link>https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/</link>
-      <description>One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.</description>
-      <pubDate>Thu, 03 Dec 2026 22:10:01 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/</guid>
-      <category>TechCrunch</category>
+      <title>[Перевод] Перестройка индустрии чипов: как госинвестиции развивают открытую микроэлектронику</title>
+      <link>https://habr.com/ru/companies/ruvds/articles/1115356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115356</link>
+      <description>В 2019 году в небольшом парижском ресторане мужчина разложил на столе ноутбук, чтобы открыто показать двум инженерам то, чего по всем канонам индустрии им видеть не положено. Это был Process Design Kit, или PDK: полный перечень проектных норм и моделей транзисторов с одной из фабрик микросхем в США. В техноиндустрии эти документы всегда относились к разряду наиболее секретных. Ни один инженер, не входящий в число клиентов фабрики, не мог увидеть их без предварительного подписания соглашения о не</description>
+      <pubDate>Fri, 04 Dec 2026 13:02:18 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ruvds/articles/1115356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115356</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’</title>
-      <link>https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/</link>
-      <description>Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.</description>
-      <pubDate>Thu, 03 Dec 2026 21:58:21 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/</guid>
-      <category>TechCrunch</category>
+      <title>Можно ли отправить переписки в LLM? Что проверяют юристы и ИБ</title>
+      <link>https://habr.com/ru/companies/agima/articles/1115906/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115906</link>
+      <description>Привет! Я Никита Коротков, руководитель департамента права и информационной безопасности AGIMA . Давайте представим ситуацию — сотрудник просит языковую модель подготовить ответ, например, клиенту. В обращении есть имя, телефон, история заказа и описание неполадки. Компания уже оплатила корпоративную подписку, а провайдер обещает не использовать запросы для обучения. Можно ли отправить переписку в модель? Одной подписки для этого недостаточно. Сначала я уточняю, какие сведения нужны для ответа и</description>
+      <pubDate>Fri, 04 Dec 2026 13:01:07 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/agima/articles/1115906/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115906</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>9 big moments from Jensen Huang’s hearing</title>
-      <link>https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments</link>
-      <description>Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was […]</description>
-      <pubDate>Thu, 03 Dec 2026 21:47:18 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments</guid>
+      <title>Во что играли советские гики, часть 5: продолжение</title>
+      <link>https://habr.com/ru/companies/studyai/articles/1115124/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115124</link>
+      <description>Юные дарования в СССР не только заклинали фараонову змею с набором «Юный химик» или монтировали освещение в игрушечных домиках. Наборов с приставкой «Юный…» было больше, и вот что представляли собой некоторые менее известные из них. Читать далее</description>
+      <pubDate>Fri, 04 Dec 2026 13:00:18 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/studyai/articles/1115124/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115124</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Valve’s canceled indie showcase has left some developers scrambling</title>
+      <link>https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled</link>
+      <description>Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. "Next Fest has always been the plan for […]</description>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Cognition reaches $78B valuation just 3 months after hitting $48B</title>
-      <link>https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/</link>
-      <description>Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.</description>
-      <pubDate>Thu, 03 Dec 2026 21:43:28 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/</guid>
+      <title>The biggest obstacle to runaway AI is paying for compute</title>
+      <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
+      <description>A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.</description>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Ни строчки кода без правила, или Как держать ИИ‑агентов в рамках спецификации</title>
-      <link>https://habr.com/ru/articles/1115708/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115708</link>
-      <description>Вайб-кодинг быстрый, но подходит главным образом для разовых задач , не требующих долгосрочной поддержки и понимания технической реализации. Традиционный подход часто сфокусирован на коде и технологии. Это значит отсутствие качественной спецификации на проекте. Как говорится, документация — на уровне кода. Впрочем, даже те, кто мог похвастаться наличием документации, не могут гарантировать , что код ей соответствует в полной мере. А когда значительную часть кода пишут агенты, в полный рост встаё</description>
-      <pubDate>Thu, 03 Dec 2026 21:38:35 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1115708/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115708</guid>
+      <title>«Древо жизни: Величайшая научная головоломка»</title>
+      <link>https://nplus1.ru/blog/2026/12/04/the-tree-of-life</link>
+      <description>Никто не знает, сколько видов живых организмов обитает на Земле, — точно понятно лишь то, что нам до сих пор известна малая их часть. При этом виды, живущие буквально по соседству, могут быть совершенно не похожи по внутреннему устройству, внешнему виду или поведению. Можем ли мы узнать, каким образом возникло такое разнообразие? В книге «Древо жизни: Величайшая научная головоломка» («Альпина нон-фикшн»), переведенной на русский язык Марией Елиферовой, эволюционный биолог Макс Телфорд рассказыва</description>
+      <pubDate>Fri, 04 Dec 2026 12:55:00 +0000</pubDate>
+      <guid>https://nplus1.ru/blog/2026/12/04/the-tree-of-life</guid>
+      <category>N + 1 — главное издание о науке, технике и технологиях</category>
+    </item>
+    <item>
+      <title>Markdown Pro: «Obsidian» для разработчиков прямо в IDE</title>
+      <link>https://habr.com/ru/companies/haulmont/articles/1115986/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115986</link>
+      <description>Две недели назад мы выпустили Markdown Pro — визуальный редактор Markdown для OpenIDE Pro . За это время получили неожиданно много тёплых отзывов и живой фидбек от тех, кто сразу решил попробовать. Самые частые пожелания и острые углы мы оперативно разобрали и уже выкатили в обновлении : научили редактор рисовать HTML внутри Markdown, добавили WebP и встроенный просмотр видео, починили широкие таблицы, сделали отдельный масштаб шрифта и серьёзно подтянули производительность на тяжёлых документах</description>
+      <pubDate>Fri, 04 Dec 2026 12:48:37 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/haulmont/articles/1115986/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115986</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>История. Первые женщины-врачи. Мария Зибольд. Выдворение из Константинополя. «Гаремная интрига»</title>
+      <link>https://habr.com/ru/articles/1115984/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115984</link>
+      <description>В биографии врача Марии Зибольд (Marie Siebold, Mary Zibold, Марија Зиболд ) есть 17-летний период работы в Константинополе. Несмотря на длительность, о нём обычно пишут одной интригующей строкой: выдворена из Турции из-за «гаремной интриги». Нельзя сказать, что это выдворение было тихим. Дипломатический скандал был освещён в немецких газетах 1904–1905 годов. Читать далее</description>
+      <pubDate>Fri, 04 Dec 2026 12:47:42 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1115984/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115984</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
