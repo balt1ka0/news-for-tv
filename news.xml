@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:58:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:09:18 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Cвой сервер и плагин для Obsidian: синхронизация, публикации, MCP для ИИ</title>
-      <link>https://habr.com/ru/articles/1116304/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116304</link>
-      <description>Когда заметок в Obsidian переваливает за пару тысяч, а к компьютеру добавляется ноутбук, телефон, планшет, синхронизация перестаёт быть задачей уровня «положить папку в облако». И почти все, кто пользуется Obsidian — сталкиваются с вопросом синхронизации и в текущий реалиях так нет простого решения (нужна либо иностранная карта, либо альтернативные решения с подводными камнями). Поэтому было сделано решение, которое полностью меня устраивало (в моих сценариях использования) и работало без постоя</description>
-      <pubDate>Sat, 05 Dec 2026 12:43:56 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116304/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116304</guid>
+      <title>Я задал 97 нейросетям 10 вопросов по справке Яндекса и Google. Как я считал баллы и где мог ошибиться</title>
+      <link>https://habr.com/ru/articles/1116410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116410</link>
+      <description>Можно ли верить нейросети, когда она объясняет, как убрать страницу из поиска? Я проверил 97 моделей на десяти вопросах по справке Яндекса, Google, Метрики и РСЯ, сначала по памяти, потом с поиском в сети. Эталон собран из дословных цитат документации, ответы размечали две модели-судьи из других семейств, а каждую их претензию перепроверяла третья. Рассказываю, как я считал балл, почему у меня нет победителя, сколько ошибок нашлось у самих судей и где меня можно поймать. При подготовке статьи ча</description>
+      <pubDate>Sat, 05 Dec 2026 20:54:29 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116410</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>KEP-4080: из ядра Kubernetes наконец-то можно будет выкинуть контейнеры. Почему это хорошо и что с этим можно сделать</title>
-      <link>https://habr.com/ru/companies/aenix/articles/1116300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116300</link>
-      <description>Я давно хотел написать статью-манифест о том, что контейнерный слой уже давно мешает, а не помогает распространению и популяризации Kubernetes. То, что когда-то стало главной фичей, сейчас, на мой взгляд, висит мертвым грузом и только тормозит. У Kubernetes отличный API, управляющий слой, и это его настоящая суперсила. Пару дней назад я засел за такой манифест. Но когда начал его писать, вдруг обнаружил, что 2 декабря заново открылся старый KEP от 2023 года, который как раз позволяет собирать Ku</description>
-      <pubDate>Sat, 05 Dec 2026 12:31:25 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/aenix/articles/1116300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116300</guid>
+      <title>Киберпсихология на практике</title>
+      <link>https://habr.com/ru/articles/1116408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116408</link>
+      <description>Персональный компьютер – это ЛСД 21 века Тимоти Лири доктор клинической психологии Сингулярность – это точка, где наши привычные модели придётся отбросить. Точка, где правит новая реальность. Вернор Виндж, профессор математики В далеком 2016 году я защищал дипломную работу перед комиссией. На острие критики был один аргумент: «как вы можете считать данные валидными, если получали их онлайн и не видели вживую своих респондентов?». Иронично, но через неделю на гос. экзамене я отвечал по билету о Т</description>
+      <pubDate>Sat, 05 Dec 2026 20:54:22 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116408</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Марсианская инфраструктура все? Почему NASA рискует потерять связь с Красной планетой</title>
-      <link>https://habr.com/ru/companies/ru_mts/articles/1115938/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115938</link>
-      <description>Снимки с марсоходов обычно передают на Землю через спутники. Когда один из них пролетает над марсоходом, тот отправляет ему фотографии и показания приборов. Дальше эти данные принимает антенна на Земле. Для такой связи NASA и Европейское космическое агентство используют сеть Mars Relay Network . В нее входят несколько орбитальных аппаратов, каждый из которых заодно ведет собственные наблюдения. В ноябре проблемы возникли сразу на двух участках этого маршрута. У Perseverance забарахлили радиоблок</description>
-      <pubDate>Sat, 05 Dec 2026 12:24:54 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ru_mts/articles/1115938/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115938</guid>
+      <title>Fortnite launches its ‘next era’ with a new way to play</title>
+      <link>https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person</link>
+      <description>Epic Games is rebooting Fortnite once again, and the game's "next era," called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]</description>
+      <pubDate>Sat, 05 Dec 2026 20:33:04 +0000</pubDate>
+      <guid>https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+      <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</description>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Галактическая почта: федеративный почтовый сервер в одном PHP-файле</title>
+      <link>https://habr.com/ru/articles/1116396/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116396</link>
+      <description>Привет, Хабр. Совсем недавно я представил свету ПиГ-КМС — мини-CMS без базы данных. Но там не было групповой почты. На основе тех файлов я создал GAP2P — «Галактическая альтернативная переписка» : федеративная почта и групповые чаты в одном файле pigmail.php , который живёт на обычном shared-хостинге. Без MySQL, без внешних сервисов, без регистрации где-либо. Разница в устройстве центра. Если у PiG КМС центром выступает сайт КМС, то в Гапе каждый — свой центр: кто тему создал, тот и центр, а ост</description>
+      <pubDate>Sat, 05 Dec 2026 20:03:04 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116396/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116396</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Прозрачный оверлей на LG webOS</title>
-      <link>https://habr.com/ru/articles/1116268/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116268</link>
-      <description>В прошлой статье я рассказывал, как вывести камеру поверх эфира на Android TV — там достаточно приложения с правом SYSTEM_ALERT_WINDOW . С LG на webOS такого фокуса не выходило: система закрыта, а PiP для сторонних приложений не предусмотрен. Спустя два с лишним года я всё-таки довёл это до рабочего состояния (пришлось купить новый тв 😅)— и заодно до интеграции для Home Assistant, которая ставится в пару кликов. Читать далее</description>
-      <pubDate>Sat, 05 Dec 2026 11:51:12 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116268/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116268</guid>
+      <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+      <description>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the "frontier SI companies" referred to […]</description>
+      <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+      <description>YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Фантомная визуализация как щель в объективной реальности</title>
+      <link>https://habr.com/ru/articles/1116388/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116388</link>
+      <description>Привет, Хабр! Собравшееся здесь интеллектуальное сообщество любит квантовую механику во многом за то, что она просто работает, не считаясь при этом с нашим здравым смыслом и обыденным опытом. Иными словами, некоторые свойства квантовых систем непредставимы в макромире, но в микромире являются естественными и даже основополагающими, а также отлично проверяются в экспериментах. Один из наиболее известных таких опытов — эксперимент с двумя щелями (в первой постановке 1803 года он назывался « Опыт Ю</description>
+      <pubDate>Sat, 05 Dec 2026 18:32:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116388/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116388</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Orbivia: 18 тысяч спутников в 3D на three.js — SGP4 в Web Worker, ряд f-g в шейдере и Земля из тайлов Sentinel-2</title>
-      <link>https://habr.com/ru/articles/1116264/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116264</link>
-      <description>Каталог объектов на околоземной орбите открыт: CelesTrak выкладывает элементы орбит (TLE) примерно для 18,5 тысячи спутников, станций, ступеней и обломков, и обновляет их каждый день. По ним можно посчитать, где каждый объект находится в любую секунду. Мне хотелось увидеть это целиком, а не по одному спутнику на сайте, и я написал трёхмерный трекер для Windows. Называется Orbivia, код открыт (MIT): https://github.com/OlegChe77/sputniki-zemli . Ниже не обзор возможностей, а заметки о том, что ока</description>
-      <pubDate>Sat, 05 Dec 2026 11:37:24 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116264/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116264</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Nearly 10,000 patients reveal what really works for knee arthritis pain</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261202040559.htm</link>
+      <description>An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.</description>
+      <pubDate>Sat, 05 Dec 2026 17:50:11 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/12/261202040559.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
     </item>
     <item>
-      <title>Каким я вижу ИИ-ассистента для саморазвития? От анализа проблем к идее (free for use)</title>
-      <link>https://habr.com/ru/articles/1116262/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116262</link>
-      <description>В этой статье я фантазирую, каким бы я видел идеального ИИ-репетитора, предлагаю для него фундаментальные заповеди, которые следует встроить в системный промпт, и объясняю, почему именно эти правила-заповеди нужны для ЛЛМ и как ей на них смотреть. В статье я выделяю несколько главных проблем, которые свойственны продуктам на этом рынке, и предлагаю для них решение. Желающие обсудить - welcome to comments. В конце статьи мд файл, если захотите обсудить с LLM или забрать какие-то идеи себе в проек</description>
-      <pubDate>Sat, 05 Dec 2026 11:28:09 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116262/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116262</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Телефон, Умный дом и журнал здоровья. Сбор, распознавание и передача медицинских показаний в УД</title>
-      <link>https://habr.com/ru/articles/1114208/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114208</link>
-      <description>В этой статье речь пойдёт о довольно простом решении для сбора показаний с бытовых медицинских приборов (тонометр, глюкометр и прочее): распознавании, хранении с помощью простого смартфона и передаче их на сервер УД. В сентябре 2026, в наших краях (РБ) появилась в продаже система мульти-мониторинга «3 в 1» Microlife Multiplex BGM700. Больше всего, на тот момент, меня интересовал один свой показатель - уровень мочевой кислоты в крови. Пару раз измерив, я подумал: а что, если для статистики и нагл</description>
-      <pubDate>Sat, 05 Dec 2026 11:08:26 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1114208/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114208</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>В индексе Google было 11 страниц моего калькулятора. Стало 45. А сколько пришло людей?</title>
-      <link>https://habr.com/ru/articles/1116130/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116130</link>
-      <description>За три месяца Google показал страницы около 3 280 раз и привёл 38 переходов. В индексе теперь 45 страниц вместо прежних 11. Разбираю, почему тест SSR пропускал пустой HTML, что видно в Search Console и какие действия посетителей хочу измерять дальше. Читать далее</description>
-      <pubDate>Sat, 05 Dec 2026 11:03:43 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116130/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116130</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>KYC в Claude: что происходит прямо сейчас</title>
-      <link>https://habr.com/ru/articles/1116256/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116256</link>
-      <description>С ноября пользователи Claude из России массово сталкиваются с проверкой личности: паспорт, селфи, а дальше кому как повезёт. Разбираемся, что официально говорит Anthropic, за что на самом деле банят, сколько стоит серый рынок «верификаций» и куда уходят пользователи. Читать далее</description>
-      <pubDate>Sat, 05 Dec 2026 11:03:15 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116256/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116256</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>FCC и Nvidia помогают SpaceX запустить орбитальные дата-центры</title>
-      <link>https://habr.com/ru/companies/ruvds/articles/1116010/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116010</link>
-      <description>25 ноября FCC одобрила запуск компанией SpaceX 1 000 000 орбитальных дата-центров. Значит ли это, что эра космических ЦОДов наступила? Выдача лицензии FCC не означает, что технология реальна и аппараты будут запущены, — она лишь резервирует за SpaceX частотно-орбитальный ресурс при условии своевременного запуска спутников: первый — до ноября 2033 года, 100 000 — до ноября 2035 г., полмиллиона — до 2038 г., всё созвездие — до 2040 года. Времени более чем достаточно. К тому же оговорены частоты, о</description>
-      <pubDate>Sat, 05 Dec 2026 11:00:46 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ruvds/articles/1116010/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116010</guid>
+      <title>Кроличья нора ИИ: как искусственный интеллект может сделать нас увереннее — и неправыми</title>
+      <link>https://habr.com/ru/articles/1116378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116378</link>
+      <description>О том, как искаженные данные, человеческая психология и поведение моделей могут усиливать друг друга - и почему убедительный анализ еще не означает правильного решения. Читать далее</description>
+      <pubDate>Sat, 05 Dec 2026 17:42:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116378</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
