@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:22:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:58:32 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Amazon задаёт тренд на отказ от ИИ-солюционизма</title>
-      <link>https://habr.com/ru/articles/1116184/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116184</link>
-      <description>Как мы все видим, мир начинает потихоньку уставать от ИИ-солюционизма (внедрения ИИ-технологий во все аспекты нашей жизни) и уставать не от самих технологий, а от их количества, неуместности и, главное, неэффективности. И вот вроде бы начинаются первые сдвиги. Инженеры и программисты крупных корпораций наконец достучались до своих руководителей и разъяснили, что нет нужды ставить генеративный ИИ там, где справятся более простые инструменты или обычные скрипты. Что детерминированная логика дружит</description>
-      <pubDate>Sat, 05 Dec 2026 03:03:04 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116184/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116184</guid>
+      <title>Cвой сервер и плагин для Obsidian: синхронизация, публикации, MCP для ИИ</title>
+      <link>https://habr.com/ru/articles/1116304/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116304</link>
+      <description>Когда заметок в Obsidian переваливает за пару тысяч, а к компьютеру добавляется ноутбук, телефон, планшет, синхронизация перестаёт быть задачей уровня «положить папку в облако». И почти все, кто пользуется Obsidian — сталкиваются с вопросом синхронизации и в текущий реалиях так нет простого решения (нужна либо иностранная карта, либо альтернативные решения с подводными камнями). Поэтому было сделано решение, которое полностью меня устраивало (в моих сценариях использования) и работало без постоя</description>
+      <pubDate>Sat, 05 Dec 2026 12:43:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116304/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116304</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
-      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
-      <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
-      <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
-      <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
-      <description>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</description>
-      <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>MacAmp месяц спустя: плагины как в Winamp, только отдельными процессами, и пульт с телефона</title>
-      <link>https://habr.com/ru/articles/1115882/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115882</link>
-      <description>Продолжение истории о MacAmp, репродукции Winamp 2.95 для macOS на Swift: закрытые issues, Lyrics и Subsonic по просьбам читателей, HD-скины для Retina и 4K, отделённое от плагинов ядро со своим контрактом, веб-пульт, Last.fm и ReplayGain. Читать далее</description>
-      <pubDate>Sat, 05 Dec 2026 00:09:18 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1115882/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115882</guid>
+      <title>KEP-4080: из ядра Kubernetes наконец-то можно будет выкинуть контейнеры. Почему это хорошо и что с этим можно сделать</title>
+      <link>https://habr.com/ru/companies/aenix/articles/1116300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116300</link>
+      <description>Я давно хотел написать статью-манифест о том, что контейнерный слой уже давно мешает, а не помогает распространению и популяризации Kubernetes. То, что когда-то стало главной фичей, сейчас, на мой взгляд, висит мертвым грузом и только тормозит. У Kubernetes отличный API, управляющий слой, и это его настоящая суперсила. Пару дней назад я засел за такой манифест. Но когда начал его писать, вдруг обнаружил, что 2 декабря заново открылся старый KEP от 2023 года, который как раз позволяет собирать Ku</description>
+      <pubDate>Sat, 05 Dec 2026 12:31:25 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/aenix/articles/1116300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116300</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Chamberlain is giving itself a permanent license to your data and may use it to train AI</title>
-      <link>https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license</link>
-      <description>Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]</description>
-      <pubDate>Fri, 04 Dec 2026 23:32:35 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license</guid>
-      <category>The Verge</category>
+      <title>Марсианская инфраструктура все? Почему NASA рискует потерять связь с Красной планетой</title>
+      <link>https://habr.com/ru/companies/ru_mts/articles/1115938/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115938</link>
+      <description>Снимки с марсоходов обычно передают на Землю через спутники. Когда один из них пролетает над марсоходом, тот отправляет ему фотографии и показания приборов. Дальше эти данные принимает антенна на Земле. Для такой связи NASA и Европейское космическое агентство используют сеть Mars Relay Network . В нее входят несколько орбитальных аппаратов, каждый из которых заодно ведет собственные наблюдения. В ноябре проблемы возникли сразу на двух участках этого маршрута. У Perseverance забарахлили радиоблок</description>
+      <pubDate>Sat, 05 Dec 2026 12:24:54 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ru_mts/articles/1115938/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115938</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Scientists discover a hidden rule of chemistry that could make fuel cells cheaper</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261130075031.htm</link>
-      <description>Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.</description>
-      <pubDate>Fri, 04 Dec 2026 23:09:11 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/11/261130075031.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
+      <title>Прозрачный оверлей на LG webOS</title>
+      <link>https://habr.com/ru/articles/1116268/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116268</link>
+      <description>В прошлой статье я рассказывал, как вывести камеру поверх эфира на Android TV — там достаточно приложения с правом SYSTEM_ALERT_WINDOW . С LG на webOS такого фокуса не выходило: система закрыта, а PiP для сторонних приложений не предусмотрен. Спустя два с лишним года я всё-таки довёл это до рабочего состояния (пришлось купить новый тв 😅)— и заодно до интеграции для Home Assistant, которая ставится в пару кликов. Читать далее</description>
+      <pubDate>Sat, 05 Dec 2026 11:51:12 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116268/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116268</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>TSMC breaks ground on fifth Arizona chipmaking plant</title>
-      <link>https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm</link>
-      <description>Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]</description>
-      <pubDate>Fri, 04 Dec 2026 22:57:28 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm</guid>
-      <category>The Verge</category>
+      <title>Orbivia: 18 тысяч спутников в 3D на three.js — SGP4 в Web Worker, ряд f-g в шейдере и Земля из тайлов Sentinel-2</title>
+      <link>https://habr.com/ru/articles/1116264/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116264</link>
+      <description>Каталог объектов на околоземной орбите открыт: CelesTrak выкладывает элементы орбит (TLE) примерно для 18,5 тысячи спутников, станций, ступеней и обломков, и обновляет их каждый день. По ним можно посчитать, где каждый объект находится в любую секунду. Мне хотелось увидеть это целиком, а не по одному спутнику на сайте, и я написал трёхмерный трекер для Windows. Называется Orbivia, код открыт (MIT): https://github.com/OlegChe77/sputniki-zemli . Ниже не обзор возможностей, а заметки о том, что ока</description>
+      <pubDate>Sat, 05 Dec 2026 11:37:24 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116264/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116264</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Drugs aren’t good for everyone</title>
-      <link>https://www.theverge.com/tldr/1050779/dare-for-adults</link>
-      <description>You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]</description>
-      <pubDate>Fri, 04 Dec 2026 22:57:14 +0000</pubDate>
-      <guid>https://www.theverge.com/tldr/1050779/dare-for-adults</guid>
-      <category>The Verge</category>
+      <title>Каким я вижу ИИ-ассистента для саморазвития? От анализа проблем к идее (free for use)</title>
+      <link>https://habr.com/ru/articles/1116262/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116262</link>
+      <description>В этой статье я фантазирую, каким бы я видел идеального ИИ-репетитора, предлагаю для него фундаментальные заповеди, которые следует встроить в системный промпт, и объясняю, почему именно эти правила-заповеди нужны для ЛЛМ и как ей на них смотреть. В статье я выделяю несколько главных проблем, которые свойственны продуктам на этом рынке, и предлагаю для них решение. Желающие обсудить - welcome to comments. В конце статьи мд файл, если захотите обсудить с LLM или забрать какие-то идеи себе в проек</description>
+      <pubDate>Sat, 05 Dec 2026 11:28:09 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116262/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116262</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>One of the world’s largest insects is making an incredible comeback</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261130075024.htm</link>
-      <description>Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.</description>
-      <pubDate>Fri, 04 Dec 2026 22:35:33 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/11/261130075024.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
+      <title>Телефон, Умный дом и журнал здоровья. Сбор, распознавание и передача медицинских показаний в УД</title>
+      <link>https://habr.com/ru/articles/1114208/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114208</link>
+      <description>В этой статье речь пойдёт о довольно простом решении для сбора показаний с бытовых медицинских приборов (тонометр, глюкометр и прочее): распознавании, хранении с помощью простого смартфона и передаче их на сервер УД. В сентябре 2026, в наших краях (РБ) появилась в продаже система мульти-мониторинга «3 в 1» Microlife Multiplex BGM700. Больше всего, на тот момент, меня интересовал один свой показатель - уровень мочевой кислоты в крови. Пару раз измерив, я подумал: а что, если для статистики и нагл</description>
+      <pubDate>Sat, 05 Dec 2026 11:08:26 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1114208/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114208</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
-      <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
-      <description>You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.</description>
-      <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
-      <category>TechCrunch</category>
+      <title>В индексе Google было 11 страниц моего калькулятора. Стало 45. А сколько пришло людей?</title>
+      <link>https://habr.com/ru/articles/1116130/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116130</link>
+      <description>За три месяца Google показал страницы около 3 280 раз и привёл 38 переходов. В индексе теперь 45 страниц вместо прежних 11. Разбираю, почему тест SSR пропускал пустой HTML, что видно в Search Console и какие действия посетителей хочу измерять дальше. Читать далее</description>
+      <pubDate>Sat, 05 Dec 2026 11:03:43 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116130/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116130</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>KYC в Claude: что происходит прямо сейчас</title>
+      <link>https://habr.com/ru/articles/1116256/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116256</link>
+      <description>С ноября пользователи Claude из России массово сталкиваются с проверкой личности: паспорт, селфи, а дальше кому как повезёт. Разбираемся, что официально говорит Anthropic, за что на самом деле банят, сколько стоит серый рынок «верификаций» и куда уходят пользователи. Читать далее</description>
+      <pubDate>Sat, 05 Dec 2026 11:03:15 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116256/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116256</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>FCC и Nvidia помогают SpaceX запустить орбитальные дата-центры</title>
+      <link>https://habr.com/ru/companies/ruvds/articles/1116010/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116010</link>
+      <description>25 ноября FCC одобрила запуск компанией SpaceX 1 000 000 орбитальных дата-центров. Значит ли это, что эра космических ЦОДов наступила? Выдача лицензии FCC не означает, что технология реальна и аппараты будут запущены, — она лишь резервирует за SpaceX частотно-орбитальный ресурс при условии своевременного запуска спутников: первый — до ноября 2033 года, 100 000 — до ноября 2035 г., полмиллиона — до 2038 г., всё созвездие — до 2040 года. Времени более чем достаточно. К тому же оговорены частоты, о</description>
+      <pubDate>Sat, 05 Dec 2026 11:00:46 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ruvds/articles/1116010/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116010</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
