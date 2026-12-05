@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:50:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:22:06 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook</title>
-      <link>https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook</link>
-      <description>Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]</description>
-      <pubDate>Fri, 04 Dec 2026 21:42:36 +0000</pubDate>
-      <guid>https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook</guid>
+      <title>Amazon задаёт тренд на отказ от ИИ-солюционизма</title>
+      <link>https://habr.com/ru/articles/1116184/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116184</link>
+      <description>Как мы все видим, мир начинает потихоньку уставать от ИИ-солюционизма (внедрения ИИ-технологий во все аспекты нашей жизни) и уставать не от самих технологий, а от их количества, неуместности и, главное, неэффективности. И вот вроде бы начинаются первые сдвиги. Инженеры и программисты крупных корпораций наконец достучались до своих руководителей и разъяснили, что нет нужды ставить генеративный ИИ там, где справятся более простые инструменты или обычные скрипты. Что детерминированная логика дружит</description>
+      <pubDate>Sat, 05 Dec 2026 03:03:04 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116184/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116184</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
+      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+      <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
+      <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
+      <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+      <description>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</description>
+      <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>MacAmp месяц спустя: плагины как в Winamp, только отдельными процессами, и пульт с телефона</title>
+      <link>https://habr.com/ru/articles/1115882/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115882</link>
+      <description>Продолжение истории о MacAmp, репродукции Winamp 2.95 для macOS на Swift: закрытые issues, Lyrics и Subsonic по просьбам читателей, HD-скины для Retina и 4K, отделённое от плагинов ядро со своим контрактом, веб-пульт, Last.fm и ReplayGain. Читать далее</description>
+      <pubDate>Sat, 05 Dec 2026 00:09:18 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1115882/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115882</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Chamberlain is giving itself a permanent license to your data and may use it to train AI</title>
+      <link>https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license</link>
+      <description>Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]</description>
+      <pubDate>Fri, 04 Dec 2026 23:32:35 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
-      <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
-      <description>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</description>
-      <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
+      <title>Scientists discover a hidden rule of chemistry that could make fuel cells cheaper</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261130075031.htm</link>
+      <description>Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.</description>
+      <pubDate>Fri, 04 Dec 2026 23:09:11 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/11/261130075031.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
+    <item>
+      <title>TSMC breaks ground on fifth Arizona chipmaking plant</title>
+      <link>https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm</link>
+      <description>Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]</description>
+      <pubDate>Fri, 04 Dec 2026 22:57:28 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Drugs aren’t good for everyone</title>
+      <link>https://www.theverge.com/tldr/1050779/dare-for-adults</link>
+      <description>You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]</description>
+      <pubDate>Fri, 04 Dec 2026 22:57:14 +0000</pubDate>
+      <guid>https://www.theverge.com/tldr/1050779/dare-for-adults</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>One of the world’s largest insects is making an incredible comeback</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261130075024.htm</link>
+      <description>Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.</description>
+      <pubDate>Fri, 04 Dec 2026 22:35:33 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/11/261130075024.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
+    <item>
+      <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
+      <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+      <description>You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.</description>
+      <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
       <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>India gives global startup investors a clearer tax playbook after Tiger Global setback</title>
-      <link>https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/</link>
-      <description>Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.</description>
-      <pubDate>Fri, 04 Dec 2026 20:51:06 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Проектируем двухосевую платформу на NEMA 17 и MG996R под 3D-печать: от эскиза до открытого репозитория</title>
-      <link>https://habr.com/ru/articles/1116048/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116048</link>
-      <description>Делюсь опытом проектирования опорно-поворотной платформы по схеме «азимут - угол места» на базе шагового двигателя NEMA 17 и сервопривода MG996R. Вы увидите разбор кинематики и опорных узлов, особенности адаптации деталей под 3D-печать и ссылка на открытый GitHub-репозиторий с STL и STEP-файлами. Читать далее</description>
-      <pubDate>Fri, 04 Dec 2026 20:26:06 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116048/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116048</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Как я поставил Claude Code на расписание и не сломал main</title>
-      <link>https://habr.com/ru/articles/1116162/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116162</link>
-      <description>Claude Code хорошо справляется с одной задачей в одном терминале, пока я сижу рядом. Неудобно становится, когда задач несколько, часть из них должна идти по расписанию, а результат я хочу смотреть утром, а не следить за каждым шагом. Ещё неприятнее, когда агент без присмотра правит ту же папку, в которой я сам работаю. Под это я написал VibeTrack. Это локальная доска задач для Claude Code, она живёт на маке. Разовые задачи уходят агенту, повторяющиеся запускает планировщик. Каждый запуск работае</description>
-      <pubDate>Fri, 04 Dec 2026 20:19:01 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116162/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116162</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>[Перевод] Модель одна, результат разный: что я взял из разбора 11 агентов для программирования</title>
-      <link>https://habr.com/ru/articles/1116160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116160</link>
-      <description>Код я сам не пишу. Я работаю в закупках, отвечаю за внедрение ИИ, и всё, что я делаю для коллег, пишет агент на моём ноутбуке. На случай, если с ним что-то случится, настроен запасной агент другого производителя. За несколько месяцев у меня накопился длинный файл правил: что агенту можно трогать, как он проверяет результат, где записывает итоги. Почти ни одно из этих правил не касается самой модели. В июле вышла статья, где четверо авторов прочитали исходный код одиннадцати агентов для программи</description>
-      <pubDate>Fri, 04 Dec 2026 20:10:16 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116160</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Как проверить сайт для нейросетей: что исправлять по правилам OpenAI, Google и Яндекса</title>
-      <link>https://habr.com/ru/articles/1116154/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116154</link>
-      <description>Я собрал порядок технической проверки сайта по документации OpenAI, Google и Яндекса: от разрешений для роботов до основного адреса страницы. Начинать стоит с того, что получает робот. Если вместо карточки товара ему приходит страница проверки, редактура описания товара проблему не решит. Если описание появляется только после JavaScript, нужно выяснить, доступен ли роботу сам текст. GEO — подготовка сайта к попаданию в ответы нейросетей. В технической части каждое замечание должно превращаться в</description>
-      <pubDate>Fri, 04 Dec 2026 20:04:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116154/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116154</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Сломал резервные копии семью способами. pg_restore -l и restic check не заметили ни одного</title>
-      <link>https://habr.com/ru/articles/1116156/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116156</link>
-      <description>Статей «проверяйте восстановление» на Хабре хватает, только за эту осень их вышло несколько. Совет правильный, но в нём пропущена самая полезная часть: какая проверка какую поломку ловит. «Проверьте целостность» — это gzip -t ? pg_restore -l ? restic check ? Все три возвращают ноль, и на этом нуле можно спокойно спать годами. Хотелось ответа в цифрах. Поэтому историю GitLab 2017 года пересказывать не буду (её пересказали все), а расскажу, что получилось на стенде. Стенд PostgreSQL 17.12, база sh</description>
-      <pubDate>Fri, 04 Dec 2026 20:02:18 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116156/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116156</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>В начале был промпт…</title>
-      <link>https://habr.com/ru/articles/1116152/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116152</link>
-      <description>Каждая заповедь написана кровью. Иногда — токенами. С ИИ мы пишем код уже пару лет. Около девяти месяцев назад начали складывать накопленный опыт в отдельный свод правил. Это несколько автобиографический рассказ о том, как постепенно возникла наша Агентская Библия. Диалоги здесь вымышлены. Время указано по UTC. Под кат</description>
-      <pubDate>Fri, 04 Dec 2026 19:36:29 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116152/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116152</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>137,036: полином, который Паули таскал в кармане, и что мы в нём разглядели</title>
-      <link>https://habr.com/ru/articles/1116150/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116150</link>
-      <description>Обратная постоянная тонкой структуры — число альфа в минус первой степени, 137,035999177 — не имеет ни одной теоретической формулы, которую физика признала бы выводом. Фейнман называл это «великой тайной»: поместить число в любую конструкцию — и никто не скажет, почему вышло именно так. С другой стороны, постоянная тонкой структуры - это краеугольный фундаментальный камень современной физики. Есть, однако, полином, который зацепил эту тайну-магнит на две миллионные: 4π³ + π² + π = 137,0363038 пр</description>
-      <pubDate>Fri, 04 Dec 2026 19:32:42 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116150/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116150</guid>
-      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
