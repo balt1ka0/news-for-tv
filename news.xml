@@ -5,9 +5,65 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:09:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:59:27 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Домашняя генерация на Qwen4: 45 ток/сек на старой GTX 1070. Рабочее место за 43 т. р</title>
+      <link>https://habr.com/ru/articles/1116430/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116430</link>
+      <description>Та же машина, что и в прошлый раз: плата под Xeon E5-2696 v4 (22 ядра, 44 потока), 128 ГБ DDR3-1600 и GTX 1070 на 8 ГБ. Комплект с процессором и памятью около 35 тысяч рублей, карта ещё 8 тысяч. Итого тысяч 43. В прошлый раз на ней работала Qwen3.8-Flash-Next со скоростью 14–15 токенов в секунду. Теперь я запустил Qwen4-35B-A3B, и это уже до 45 токенов в секунду. Работать стало гораздо комфортнее при том же качестве. Под катом: какие движки я сравнивал, что из тюнинга дало прирост и с чем всё ещ</description>
+      <pubDate>Sun, 06 Dec 2026 01:10:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116430/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116430</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Ещё один маппер для PHP: Часть 2</title>
+      <link>https://habr.com/ru/articles/1116428/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116428</link>
+      <description>В первой части я сделал некоторый обзор на TypeLang Mapper, который превращал сырые данные в объекты по тем же типам, что читает PHPStan. А затем стравил его с Valinor, Symfony Serializer и JMS. Т.е. в основном это был вводный материал, просто описывающий “на кой фиг пришлось писать ещё один маппер”. Теперь посмотрим, что умеет TypeLang, который относится к типам серьёзно (по заверению автора): как устроены его ошибки, откуда берутся метаданные и куда воткнуть свой код, когда встроенного не хват</description>
+      <pubDate>Sun, 06 Dec 2026 00:51:07 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116428/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116428</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D-сканер для Galaxy S25 Ultra</title>
+      <link>https://habr.com/ru/articles/1116426/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116426</link>
+      <description>Представьте, что в вашем смартфоне обнаружился полноценный лазерный дальномер, способный измерять расстояния сразу в 64 направлениях - отличная основа для карманного 3D-сканера. Но Samsung решила иначе: столь занятному устройству вполне достаточно просто помогать камере чуть быстрее фокусироваться. А обо всём остальном владельцам знать, видимо, необязательно. Мне стало интересно, что ещё скрывается за маленьким чёрным окошком Galaxy S25 Ultra и почему производитель так неохотно делится возможнос</description>
+      <pubDate>Sat, 05 Dec 2026 23:29:30 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116426/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116426</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Рукопожатие проходит, первый байт пропадает: целую /24 отрезали от домашнего интернета, а из облаков она открыта</title>
+      <link>https://habr.com/ru/companies/redatlas/articles/1116424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116424</link>
+      <description>Red Atlas, о котором мы писали раньше , это бесплатная карта хостингов , которая показывает, какие подсети хостеров открываются из России. В прошлых статьях мы разбирали обрыв после 16 КБ и выход МТС, который режет Hetzner и Apple . В этот раз под фильтр попала наша собственная подсеть. 5 декабря мы подключили в Амстердаме новую /24 под серверы, которые сдаём. Через несколько часов пришли первые жалобы: из России SSH подключается и зависает, сайты на 443 не открываются, из Европы всё работает. П</description>
+      <pubDate>Sat, 05 Dec 2026 23:17:07 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/redatlas/articles/1116424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116424</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</link>
+      <description>Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]</description>
+      <pubDate>Sat, 05 Dec 2026 22:46:47 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>OpenAI и Anthropic сделали совместное заявление о новых криптографических рисках</title>
+      <link>https://habr.com/ru/articles/1116418/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116418</link>
+      <description>Сегодня, две конкурирующие компании, выпустили совместное заявление о результатах тестирования новейших моделей AI на задачах криптоанализа. Компании заявляют, что они нашли серьезные математические уязвимости в популярных криптосистемах. Интересно, что уязвимости, согласно заявлению, были там всегда, просто до этого, их никто не замечал. Читать далее</description>
+      <pubDate>Sat, 05 Dec 2026 22:40:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116418/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116418</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Что ждёт инди-разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, “взаимные” апвоуты и охотники за баунти</title>
+      <link>https://habr.com/ru/articles/1116412/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116412</link>
+      <description>Когда выкладываешь первое приложение в Play Store, кажется, что главные проблемы будут технические: краши, отзывы, ревью от Google. Они конечно тоже будут, но довольно быстро выясняется, что вокруг любого нового продукта крутится целая экосистема людей, которым от тебя что-то нужно. Кто-то пугает, кто-то предлагает “помочь”, кто-то просто очень вежливо намекает, что ты ему теперь должен. Ниже пять историй за первые полгода с небольшим. Возможно, кому-то они сэкономят время, нервы или деньги. “Ро</description>
+      <pubDate>Sat, 05 Dec 2026 21:12:49 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116412/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116412</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
     <item>
       <title>Я задал 97 нейросетям 10 вопросов по справке Яндекса и Google. Как я считал баллы и где мог ошибиться</title>
       <link>https://habr.com/ru/articles/1116410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116410</link>
@@ -31,62 +87,6 @@
       <pubDate>Sat, 05 Dec 2026 20:33:04 +0000</pubDate>
       <guid>https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person</guid>
       <category>The Verge</category>
-    </item>
-    <item>
-      <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
-      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
-      <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</description>
-      <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Галактическая почта: федеративный почтовый сервер в одном PHP-файле</title>
-      <link>https://habr.com/ru/articles/1116396/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116396</link>
-      <description>Привет, Хабр. Совсем недавно я представил свету ПиГ-КМС — мини-CMS без базы данных. Но там не было групповой почты. На основе тех файлов я создал GAP2P — «Галактическая альтернативная переписка» : федеративная почта и групповые чаты в одном файле pigmail.php , который живёт на обычном shared-хостинге. Без MySQL, без внешних сервисов, без регистрации где-либо. Разница в устройстве центра. Если у PiG КМС центром выступает сайт КМС, то в Гапе каждый — свой центр: кто тему создал, тот и центр, а ост</description>
-      <pubDate>Sat, 05 Dec 2026 20:03:04 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116396/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116396</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
-      <description>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the "frontier SI companies" referred to […]</description>
-      <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
-      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
-      <description>YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
-      <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Фантомная визуализация как щель в объективной реальности</title>
-      <link>https://habr.com/ru/articles/1116388/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116388</link>
-      <description>Привет, Хабр! Собравшееся здесь интеллектуальное сообщество любит квантовую механику во многом за то, что она просто работает, не считаясь при этом с нашим здравым смыслом и обыденным опытом. Иными словами, некоторые свойства квантовых систем непредставимы в макромире, но в микромире являются естественными и даже основополагающими, а также отлично проверяются в экспериментах. Один из наиболее известных таких опытов — эксперимент с двумя щелями (в первой постановке 1803 года он назывался « Опыт Ю</description>
-      <pubDate>Sat, 05 Dec 2026 18:32:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116388/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116388</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Nearly 10,000 patients reveal what really works for knee arthritis pain</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261202040559.htm</link>
-      <description>An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.</description>
-      <pubDate>Sat, 05 Dec 2026 17:50:11 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/12/261202040559.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
-    </item>
-    <item>
-      <title>Кроличья нора ИИ: как искусственный интеллект может сделать нас увереннее — и неправыми</title>
-      <link>https://habr.com/ru/articles/1116378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116378</link>
-      <description>О том, как искаженные данные, человеческая психология и поведение моделей могут усиливать друг друга - и почему убедительный анализ еще не означает правильного решения. Читать далее</description>
-      <pubDate>Sat, 05 Dec 2026 17:42:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116378</guid>
-      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
