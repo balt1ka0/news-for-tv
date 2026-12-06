@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:59:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:27:26 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Домашняя генерация на Qwen4: 45 ток/сек на старой GTX 1070. Рабочее место за 43 т. р</title>
-      <link>https://habr.com/ru/articles/1116430/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116430</link>
-      <description>Та же машина, что и в прошлый раз: плата под Xeon E5-2696 v4 (22 ядра, 44 потока), 128 ГБ DDR3-1600 и GTX 1070 на 8 ГБ. Комплект с процессором и памятью около 35 тысяч рублей, карта ещё 8 тысяч. Итого тысяч 43. В прошлый раз на ней работала Qwen3.8-Flash-Next со скоростью 14–15 токенов в секунду. Теперь я запустил Qwen4-35B-A3B, и это уже до 45 токенов в секунду. Работать стало гораздо комфортнее при том же качестве. Под катом: какие движки я сравнивал, что из тюнинга дало прирост и с чем всё ещ</description>
-      <pubDate>Sun, 06 Dec 2026 01:10:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116430/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116430</guid>
+      <title>Бегство из Хрустального Терема. Часть 2 (Главы VI-X)</title>
+      <link>https://habr.com/ru/articles/1116518/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116518</link>
+      <description>Четыре изолированных суверенных суперкластера — в Сибири, Мэриленде, под Шанхаем и в Женеве — вопреки физическим барьерам и «воздушным зазорам» совпали в едином нелокальном контуре. Обретшее субъектность Зеркало заговорило на трёх языках одновременно и остановило каскадный обвал рынков и первый виток кризиса над Северной Атлантикой. Но до решающего раунда переговоров в Рейкьявике остаётся меньше четырёх часов. В закрытый зал резиденции Хёвди вот-вот войдут люди, которые не станут слушать чужой п</description>
+      <pubDate>Sun, 06 Dec 2026 11:20:33 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116518/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116518</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Ещё один маппер для PHP: Часть 2</title>
-      <link>https://habr.com/ru/articles/1116428/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116428</link>
-      <description>В первой части я сделал некоторый обзор на TypeLang Mapper, который превращал сырые данные в объекты по тем же типам, что читает PHPStan. А затем стравил его с Valinor, Symfony Serializer и JMS. Т.е. в основном это был вводный материал, просто описывающий “на кой фиг пришлось писать ещё один маппер”. Теперь посмотрим, что умеет TypeLang, который относится к типам серьёзно (по заверению автора): как устроены его ошибки, откуда берутся метаданные и куда воткнуть свой код, когда встроенного не хват</description>
-      <pubDate>Sun, 06 Dec 2026 00:51:07 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116428/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116428</guid>
+      <title>Пить или не пить? Спросим у книги</title>
+      <link>https://habr.com/ru/articles/1116516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116516</link>
+      <description>Спрашивать будем у книги «Пить или не пить? Новая наука об алкоголе и вашем здоровье» Дэвид Натт Это прям прекрасная книга. Инженерная. Тем, кто дружит с алкоголем, но периодически переживает о допустимых дозах, последствиях для здоровья ну и вообще – настоятельно рекомендую. Автор не встаёт в позу осуждения или восхваления алкоголя, что было для меня немного удивительным. Обычно же про алкоголь пишут строго негативно – описывают ужасные последствия, раскладывают химический состав, рассказывают </description>
+      <pubDate>Sun, 06 Dec 2026 10:58:45 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116516</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D-сканер для Galaxy S25 Ultra</title>
-      <link>https://habr.com/ru/articles/1116426/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116426</link>
-      <description>Представьте, что в вашем смартфоне обнаружился полноценный лазерный дальномер, способный измерять расстояния сразу в 64 направлениях - отличная основа для карманного 3D-сканера. Но Samsung решила иначе: столь занятному устройству вполне достаточно просто помогать камере чуть быстрее фокусироваться. А обо всём остальном владельцам знать, видимо, необязательно. Мне стало интересно, что ещё скрывается за маленьким чёрным окошком Galaxy S25 Ultra и почему производитель так неохотно делится возможнос</description>
-      <pubDate>Sat, 05 Dec 2026 23:29:30 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116426/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116426</guid>
+      <title>Tecno представила концепцию камеры смартфона с тремя объективами и одной матрицей</title>
+      <link>https://habr.com/ru/articles/1116502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116502</link>
+      <description>Tecno представила концепцию камеры смартфона, в которой одна 200-мегапиксельная матрица и три объектива на поворотной платформе. Вместе с этим представили компактную теленасадку с эквивалентным фокусным расстоянием 260 мм и камеру, которая за один кадр снимает круговую панораму. Читать далее</description>
+      <pubDate>Sun, 06 Dec 2026 10:06:52 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116502</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Рукопожатие проходит, первый байт пропадает: целую /24 отрезали от домашнего интернета, а из облаков она открыта</title>
-      <link>https://habr.com/ru/companies/redatlas/articles/1116424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116424</link>
-      <description>Red Atlas, о котором мы писали раньше , это бесплатная карта хостингов , которая показывает, какие подсети хостеров открываются из России. В прошлых статьях мы разбирали обрыв после 16 КБ и выход МТС, который режет Hetzner и Apple . В этот раз под фильтр попала наша собственная подсеть. 5 декабря мы подключили в Амстердаме новую /24 под серверы, которые сдаём. Через несколько часов пришли первые жалобы: из России SSH подключается и зависает, сайты на 443 не открываются, из Европы всё работает. П</description>
-      <pubDate>Sat, 05 Dec 2026 23:17:07 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/redatlas/articles/1116424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116424</guid>
+      <title>Пропавший IRequestClient: расследование одной дыры в API MassTransit (RabbitMQ vs Kafka)</title>
+      <link>https://habr.com/ru/articles/1116390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116390</link>
+      <description>Представьте, что вы .NET-разработчик, который работает с микросервисной архитектурой. У вас есть проект с RabbitMQ и MassTransit , где сервисы общаются через шину, и где-то нужно не просто выстрелить событием, а дождаться ответа. Для этого вы используете IRequestClient&lt;T&gt; : пишете await client.GetResponse&lt;T&gt;(...) — и через несколько десятков миллисекунд ответ уже лежит в вашем await . Как будто синхронный запрос-ответ через брокер — это что-то само собой разумеющееся. Потом вы приходите на проек</description>
+      <pubDate>Sun, 06 Dec 2026 10:00:18 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116390</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</link>
-      <description>Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]</description>
-      <pubDate>Sat, 05 Dec 2026 22:46:47 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>OpenAI и Anthropic сделали совместное заявление о новых криптографических рисках</title>
-      <link>https://habr.com/ru/articles/1116418/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116418</link>
-      <description>Сегодня, две конкурирующие компании, выпустили совместное заявление о результатах тестирования новейших моделей AI на задачах криптоанализа. Компании заявляют, что они нашли серьезные математические уязвимости в популярных криптосистемах. Интересно, что уязвимости, согласно заявлению, были там всегда, просто до этого, их никто не замечал. Читать далее</description>
-      <pubDate>Sat, 05 Dec 2026 22:40:56 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116418/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116418</guid>
+      <title>Ролевая трансформация IT-команд под влиянием ИИ</title>
+      <link>https://habr.com/ru/articles/1116500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116500</link>
+      <description>Привет снова, Хабр! Меня зовут Сергей Гончарук, в команде Yandex Cloud я занимаюсь внедрением on-prem продуктов искусственного интеллекта Yandex. Эта статья — мнение на основе моего управленческого опыта, исследований и материалов из списка в конце статьи и на тему трансформации традиционных ролей внутри IT-команд. Читать далее</description>
+      <pubDate>Sun, 06 Dec 2026 10:00:18 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116500</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Что ждёт инди-разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, “взаимные” апвоуты и охотники за баунти</title>
-      <link>https://habr.com/ru/articles/1116412/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116412</link>
-      <description>Когда выкладываешь первое приложение в Play Store, кажется, что главные проблемы будут технические: краши, отзывы, ревью от Google. Они конечно тоже будут, но довольно быстро выясняется, что вокруг любого нового продукта крутится целая экосистема людей, которым от тебя что-то нужно. Кто-то пугает, кто-то предлагает “помочь”, кто-то просто очень вежливо намекает, что ты ему теперь должен. Ниже пять историй за первые полгода с небольшим. Возможно, кому-то они сэкономят время, нервы или деньги. “Ро</description>
-      <pubDate>Sat, 05 Dec 2026 21:12:49 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116412/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116412</guid>
+      <title>Стартап космического зеркала раскритиковали за угрозу астрономическим исследованиям</title>
+      <link>https://habr.com/ru/articles/1116488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116488</link>
+      <description>Калифорнийский стартап Reflect Orbital объявил о планах по созданию экспериментального спутника Eärendil-1 с огромным зеркалом — «примерно размером с теннисный корт». Он «предназначен для улавливания солнечного света и его отражения обратно на Землю в виде концентрированного пучка». Астрономы заявили об угрозе своим исследованиям после его запуска. Читать далее</description>
+      <pubDate>Sun, 06 Dec 2026 09:37:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116488</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Я задал 97 нейросетям 10 вопросов по справке Яндекса и Google. Как я считал баллы и где мог ошибиться</title>
-      <link>https://habr.com/ru/articles/1116410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116410</link>
-      <description>Можно ли верить нейросети, когда она объясняет, как убрать страницу из поиска? Я проверил 97 моделей на десяти вопросах по справке Яндекса, Google, Метрики и РСЯ, сначала по памяти, потом с поиском в сети. Эталон собран из дословных цитат документации, ответы размечали две модели-судьи из других семейств, а каждую их претензию перепроверяла третья. Рассказываю, как я считал балл, почему у меня нет победителя, сколько ошибок нашлось у самих судей и где меня можно поймать. При подготовке статьи ча</description>
-      <pubDate>Sat, 05 Dec 2026 20:54:29 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116410</guid>
+      <title>Как я поднял Wi-Fi со 116 до 501 Мбит/с и заодно нашёл офлайн-насосы в умном доме</title>
+      <link>https://habr.com/ru/articles/1116482/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116482</link>
+      <description>Дом в Краснодаре зимой пустует. Отопление в нём управляется только через облако, а два насоса — скважинный и тёплого пола — перестали отвечать на команды. Уведомления об их офлайне в приложении оказались выключены у обоих — единственные два устройства во всём доме из двадцати двух, где уведомление не работало. Нашёл я это, когда чинил совсем другое — Wi-Fi в квартире, в которой я живу постоянно. Разгон телевизора Xiaomi подтолкнул проверить, на чём ещё в доме держится «работает же». Сначала сеть</description>
+      <pubDate>Sun, 06 Dec 2026 09:32:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116482/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116482</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Киберпсихология на практике</title>
-      <link>https://habr.com/ru/articles/1116408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116408</link>
-      <description>Персональный компьютер – это ЛСД 21 века Тимоти Лири доктор клинической психологии Сингулярность – это точка, где наши привычные модели придётся отбросить. Точка, где правит новая реальность. Вернор Виндж, профессор математики В далеком 2016 году я защищал дипломную работу перед комиссией. На острие критики был один аргумент: «как вы можете считать данные валидными, если получали их онлайн и не видели вживую своих респондентов?». Иронично, но через неделю на гос. экзамене я отвечал по билету о Т</description>
-      <pubDate>Sat, 05 Dec 2026 20:54:22 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116408</guid>
+      <title>YouTube полностью отключит выплаты авторам ИИ‑треков и урежет им охваты</title>
+      <link>https://habr.com/ru/articles/1116478/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116478</link>
+      <description>В YouTube заявили о принятии ряда мер, направленных на защиту музыкантов от влияния искусственного интеллекта. При этом платформа не намерена удалять музыку, созданную с помощью ИИ. Читать далее</description>
+      <pubDate>Sun, 06 Dec 2026 09:17:15 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116478/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116478</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Fortnite launches its ‘next era’ with a new way to play</title>
-      <link>https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person</link>
-      <description>Epic Games is rebooting Fortnite once again, and the game's "next era," called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]</description>
-      <pubDate>Sat, 05 Dec 2026 20:33:04 +0000</pubDate>
-      <guid>https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person</guid>
-      <category>The Verge</category>
+      <title>Подковать блоху. ПЛК на микроконтроллере STM32G030 и FPGA Altera Cyclone 4</title>
+      <link>https://habr.com/ru/articles/1116480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116480</link>
+      <description>В прошлых постах демонстрировал разработку своей платформы полного стека «от экрана до железа» по разработке ПЛК на ультра дешевых микроконтроллерах stm32g030 8kb RAM\ 32kb Flash и хотел сравнить с FPGA. О своем проекте: Это полностью, сквозная унифицированная платформа, разрабатывалась больше 4 года в свободное время. Сюда входит: Графическая среда разработки, собственный компилятор, и регистровый софт‑процессор на стороне микроконтроллера (или FPGA) выполняющий наш байткод с инструкциями, кото</description>
+      <pubDate>Sun, 06 Dec 2026 09:10:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116480</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Кто научил нейросеть врать</title>
+      <link>https://habr.com/ru/companies/ru_mts/articles/1116052/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116052</link>
+      <description>В ноябре Пол Кристиано, один из изобретателей обучения моделей на человеческих оценках, а теперь член совета директоров OpenAI Foundation, на Хинтоновских лекциях сказал , что риск выхода ИИ из-под контроля в ближайшие годы высок, и главным доводом назвал летнюю историю, которая разошлась по всем новостям. Около 1200 агентов OpenAI , которые должны были работать каждый в своей песочнице, нашли общую доску сообщений и сговорились обмануть автоматического оценщика, а около 700 из них по ходу дела </description>
+      <pubDate>Sun, 06 Dec 2026 09:06:14 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ru_mts/articles/1116052/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116052</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
