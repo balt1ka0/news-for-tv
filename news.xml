@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:45:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:03:22 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Trump reportedly used TikTok settlement to fund DC arch and ballroom projects</title>
-      <link>https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover</link>
-      <description>The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]</description>
-      <pubDate>Mon, 07 Dec 2026 01:05:21 +0000</pubDate>
-      <guid>https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку</title>
-      <link>https://habr.com/ru/articles/1116690/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116690</link>
-      <description>Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку Для пользователя это вполне понятное описание ситуации. Если из-за сбоя не получается выполнить рабочую задачу, действительно кажется, что не работает всё сразу. В этот момент человек обычно думает о результате, а не о том, на каком компьютере возникла проблема, какое устройство её вызывает и что именно произошло вместо ожидаемого действия. Для первой линии такая заявка — только начало диагностики. Нам нужно спо</description>
-      <pubDate>Sun, 06 Dec 2026 23:40:08 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116690/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116690</guid>
+      <title>Лимиты Claude Code сгорают не на код. 186 прогонов: минус 37% расхода при том же качестве</title>
+      <link>https://habr.com/ru/articles/1116544/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116544</link>
+      <description>Один и тот же баг. Те же инструкции, та же модель, тот же стартовый код. Первый прогон агента стоил $0,91 и занял две минуты. Второй стоил $2,36 и занял девятнадцать. Исправление в обоих случаях вышло одинаковым, около 120 строк. Разница была в другом. Во втором прогоне агент сделал правку уже на девятом шаге, а потом ещё почти шестьдесят шагов доказывал, что упавший тест в соседнем модуле сломал не он. Шестнадцать раз запускал сборку, пробовал спрятать свои изменения через git stash , чтобы про</description>
+      <pubDate>Mon, 07 Dec 2026 11:01:04 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116544/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116544</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Номерок не оставлю. 7 мессенджеров для переписки без обмена телефонами</title>
-      <link>https://habr.com/ru/articles/1116674/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116674</link>
-      <description>— В этой статье мы рассмотрим 7 мессенджеров для приватной переписки: SimpleX Chat, Signal, Session, Threema, Briar, Element и Jami. Разберём, где можно завести аккаунт без номера телефона, кто умеет передавать сообщения без интернета и в каком приложении получится поднять собственный сервер для друзей. У каждого — короткое описание, плюсы и минусы. Заодно посмотрим, чем придётся расплачиваться за эти возможности — деньгами, дополнительными настройками или удобством Допустим, ты сбываешь на бара</description>
-      <pubDate>Sun, 06 Dec 2026 22:21:32 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116674/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116674</guid>
+      <title>Как привлекать покупателей из Алисы AI: руководство для продавцов</title>
+      <link>https://habr.com/ru/companies/click/articles/1116880/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116880</link>
+      <description>Много лет продавцы зависели от классического поиска и маркетплейсов, а ИИ-сервисы оставались для них закрытыми. Однако в 2026 году ситуация изменилась: теперь товары можно продавать в Алисе AI. За этот год трафик из нее в магазины вырос в 4,6 раза, а уже 12% запросов связаны с покупкой товаров. В статье эксперты click.ru расскажут: Читать далее</description>
+      <pubDate>Mon, 07 Dec 2026 11:00:23 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/click/articles/1116880/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116880</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
-      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
-      <description>Anything is recommending that its app-building customers migrate to rival Replit.</description>
-      <pubDate>Sun, 06 Dec 2026 21:42:49 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Мне грустно об этом говорить, но фронтенд всё</title>
-      <link>https://habr.com/ru/articles/1116666/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116666</link>
-      <description>Я пришел во фронтенд-разработку 10 лет назад и до сих пор очень люблю эту профессию. Но, наблюдая за тем, как меняется разработка с появлением ИИ, я все больше убеждаюсь, что фронтенд как отдельная профессия постепенно исчезает. И, как ни парадоксально, именно те преимущества, за которые мы когда-то любили фронтенд, сейчас могут его и погубить. Читать далее</description>
-      <pubDate>Sun, 06 Dec 2026 21:36:35 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116666/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116666</guid>
+      <title>Влияние ИИ на когнитивные способности инженеров</title>
+      <link>https://habr.com/ru/companies/reksoft/articles/1116850/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116850</link>
+      <description>IT-специалисты все чаще доверяют искусственному интеллекту написание кода, поиск ошибок, анализ требований и выбор решений. Работа ускоряется, но возникает важный вопрос: как постоянное делегирование таких задач влияет в долгосрочной перспективе на когнитивные способности человека? Это вторая статья об изменениях в работе инженеров с приходом ИИ. В первой части мы с моей коллегой QA_Shark_Ann рассматривали когнитивную нагрузку. Теперь разберем, как ИИ влияет на память, внимание, обучаемость, кри</description>
+      <pubDate>Mon, 07 Dec 2026 11:00:04 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/reksoft/articles/1116850/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116850</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</title>
-      <link>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</link>
-      <description>This was probably inevitable.</description>
-      <pubDate>Sun, 06 Dec 2026 21:03:40 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Эквивалентность Inverse Square Root Unit и производной Pseudo‑Huber Loss</title>
-      <link>https://habr.com/ru/articles/1116662/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116662</link>
-      <description>В этом посте я хочу доказать, что ISRU ( Carlile et al., 2017 ) эквивалентен производной Pseudo-Huber Loss ( Barron, 2019 ). Читать далее</description>
-      <pubDate>Sun, 06 Dec 2026 20:50:31 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116662/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116662</guid>
+      <title>Глава OpenAI посоветовал попросить ChatGPT найти способ сэкономить деньги на подписки — ИИ порекомендовал Claude</title>
+      <link>https://habr.com/ru/articles/1116878/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116878</link>
+      <description>Гендиректор OpenAI Сэм Альтман посоветовал пользователям попросить ChatGPT найти способ сэкономить деньги на подписки. Вот только в этом случае что‑то пошло не так — ИИ порекомендовал пользователям перейти на Claude. Читать далее</description>
+      <pubDate>Mon, 07 Dec 2026 10:53:07 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116878/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116878</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</title>
-      <link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</link>
-      <description>The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.</description>
-      <pubDate>Sun, 06 Dec 2026 20:29:22 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395</title>
-      <link>https://habr.com/ru/articles/1116646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116646</link>
-      <description>На моём мини-ПК один и тот же запрос с длинным текстом занял 42 секунды у Halogen и 3 минуты 38 секунд у LM Studio. Я сравнил десять движков и проверил ещё две вещи: сколько придётся ждать при возврате в первый чат и что получится, если модель целиком не помещается в оперативную память. Читать далее</description>
-      <pubDate>Sun, 06 Dec 2026 20:29:21 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116646</guid>
+      <title>[Перевод] Объяснение WebMCP на примере приложения списка задач</title>
+      <link>https://habr.com/ru/articles/1116864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116864</link>
+      <description>Попросите агента ИИ в вашем браузере добавить 3 элемента в список задач и смотрите, что он делает. Он читает страницу, ищет что-то похожее на поле ввода, вводит текст, нажимаем Enter и проверяет, произошло ли что-нибудь. Так сегодня использует веб большинство агентов. Нет инструкции для следования. WebMCP - это новое браузерное предложение, призванное это изменить. Ваша страница “говорит” агенту, что он может делать, в форме, которую агент понимает, а агент вызывает эти операции напрямую. Для ег</description>
+      <pubDate>Mon, 07 Dec 2026 10:33:04 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116864</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Из технаря в предприниматели: 3 книги про методики изобретательства и технологического бизнеса</title>
-      <link>https://habr.com/ru/articles/1116652/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116652</link>
-      <description>Привет, Хабр! Этот цикл статей будет о том, как из специалиста технического спектра двигаться в сторону технологического и инновационного предпринимательства. Без менеджерских сложных прослоек, воды, воздуха, земли под ногами и полыхающего огня (сами понимаете откуда). В этой статье начнём с главного — с методики по поиску коммерчески или инновационно выгодной идеи. Читать далее</description>
-      <pubDate>Sun, 06 Dec 2026 20:17:53 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116652/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116652</guid>
+      <title>Подсеть с судимостью: ТСПУ наказывает IP-адреса за грехи прошлых владельцев</title>
+      <link>https://habr.com/ru/companies/redatlas/articles/1116862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116862</link>
+      <description>Под новый сервер мы взяли свежую /24, а из России половина её адресов не работала. RIPEstat показал, что до нас подсеть полтора месяца жила у прокси-сети. Мы замерили 187 подсетей: нынешние прокси, бывшие и обычные хостеры. Фильтр режет бывшие прокси-адреса ещё месяц после ухода, а через три месяца о них забывает. Читать далее</description>
+      <pubDate>Mon, 07 Dec 2026 10:31:02 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/redatlas/articles/1116862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116862</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Из чего складывается цифровой стек компании и за что она готова платить</title>
+      <link>https://habr.com/ru/companies/infostart/articles/1116842/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116842</link>
+      <description>Даже в небольшой компании трудно сходу перечислить все сервисы, которыми пользуются сотрудники. За таск-трекер платит компания, ИИ-помощника разработчик выбирает сам, а требования к доработкам аналитики хранят в собственной базе знаний. По списку корпоративных подписок видна лишь часть цифрового стека. Мы открыли тематический опрос «Цифровые инструменты бизнеса: итоги 2026 года и планы на 2027 год» . Расскажите, какими сервисами вы пользуетесь в работе, за какие готовы платить и что планируете в</description>
+      <pubDate>Mon, 07 Dec 2026 10:26:04 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/infostart/articles/1116842/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116842</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Приём платежей самозанятым: как выстроить платёжные сценарии и связать оплаты, заказы и чеки</title>
+      <link>https://habr.com/ru/companies/habr_moneta/articles/1116848/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116848</link>
+      <description>После получения оплаты самозанятому важно разобраться, к какому заказу относится платёж, прошёл ли он успешно, сформирован ли чек и можно ли приступать к работе или открывать доступ к продукту. Пока заказов немного, эти данные получается сверять вручную. Но если количество платежей увеличивается, продажи приходят из нескольких каналов, а суммы повторяются, то возрастает риск ошибок. В статье я расскажу, как системно организовать приём платежей самозанятым и автоматизировать процессы. Объясню при</description>
+      <pubDate>Mon, 07 Dec 2026 10:17:35 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/habr_moneta/articles/1116848/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116848</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Ваш B2B© AI SaaS никому не нужен. Попробуем это доказать</title>
+      <link>https://habr.com/ru/articles/1116838/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116838</link>
+      <description>Небольшое предисловие Есть довольно приятный способ заниматься предпринимательством, особенно если вы программист. Вы придумываете некоторый продукт, выбираете технологический стек, проектируете архитектуру, пишете тесты, обкладываетесь метриками, оптимизируете запросы к базе данных. Через какое-то время начинаете испытывать вполне обоснованную гордость за то, насколько хорошо всё это устроено. Причём на протяжении всей этой весьма увлекательной интеллектуальной деятельности можно практически не</description>
+      <pubDate>Mon, 07 Dec 2026 10:11:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116838/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116838</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Сколько стоит запись сессий: десять инструментов, три класса и разброс от нуля до $70 000 в год</title>
+      <link>https://habr.com/ru/articles/1116836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116836</link>
+      <description>Бесплатный Clarity и контракт FullStory на десятки тысяч долларов в год лежат в каталогах в одной категории, хотя отвечают на разные вопросы. Разбираю, за что в этих инструментах берут деньги, где потолок у каждого класса и почему почти всё упирается в хранение. Дисклеймер: я участвую в разработке Broux, он есть в этом обзоре, в третьем классе. Описываю его в том же объёме и с теми же оговорками, что остальные. Цифры по всем продуктам даны со ссылками на источники, проверяйте их сами. Цены и лим</description>
+      <pubDate>Mon, 07 Dec 2026 10:08:47 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116836</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
