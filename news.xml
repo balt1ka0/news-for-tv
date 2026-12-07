@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:55:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:45:32 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Apple could build an App Store for AI agents</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
-      <description>We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]</description>
-      <pubDate>Sun, 06 Dec 2026 19:11:59 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</guid>
+      <title>Trump reportedly used TikTok settlement to fund DC arch and ballroom projects</title>
+      <link>https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover</link>
+      <description>The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]</description>
+      <pubDate>Mon, 07 Dec 2026 01:05:21 +0000</pubDate>
+      <guid>https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Нам обещали квантовую угрозу. Но, возможно, проблема пришла раньше</title>
-      <link>https://habr.com/ru/articles/1116638/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116638</link>
-      <description>Скажу сразу, я инженер-разработчик, магистр технических наук, даже курсы по безопасности заканчивал и участвовал в CTF. Однако, до уровня людей, про которых мы будем говорить, мне далеко, и я просто упорно несколько вечеров разбирался и пылесосил сеть товарища Маска. Погнали. Мы привыкли думать, что Bitcoin защищён математикой. Не паролем, который можно угадать, не сервером, который можно взломать, а задачей, на решение которой у современных компьютеров должны уйти тысячи, миллионы или даже милл</description>
-      <pubDate>Sun, 06 Dec 2026 18:58:44 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116638/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116638</guid>
+      <title>Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку</title>
+      <link>https://habr.com/ru/articles/1116690/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116690</link>
+      <description>Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку Для пользователя это вполне понятное описание ситуации. Если из-за сбоя не получается выполнить рабочую задачу, действительно кажется, что не работает всё сразу. В этот момент человек обычно думает о результате, а не о том, на каком компьютере возникла проблема, какое устройство её вызывает и что именно произошло вместо ожидаемого действия. Для первой линии такая заявка — только начало диагностики. Нам нужно спо</description>
+      <pubDate>Sun, 06 Dec 2026 23:40:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116690/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116690</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Почему LLM так уверенно врут</title>
-      <link>https://habr.com/ru/articles/1116608/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116608</link>
-      <description>Недавно я наткнулся на интересный кейс использования LLM в юриспруденции. В 2023 году нью-йоркский адвокат Стивен Шварц попросил ChatGPT помочь с поиском судебных прецедентов по делу против авиакомпании Avianca. Модель предоставила список подходящих дел, их номера и даже цитаты из судебных решений. Уже в суде выяснилось, что этих дел попросту не существовало. Эта история заставила меня вспомнить о проблеме галлюцинаций. Ещё несколько лет назад она активно обсуждалась, но сейчас, на фоне новостей</description>
-      <pubDate>Sun, 06 Dec 2026 18:49:41 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116608/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116608</guid>
+      <title>Номерок не оставлю. 7 мессенджеров для переписки без обмена телефонами</title>
+      <link>https://habr.com/ru/articles/1116674/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116674</link>
+      <description>— В этой статье мы рассмотрим 7 мессенджеров для приватной переписки: SimpleX Chat, Signal, Session, Threema, Briar, Element и Jami. Разберём, где можно завести аккаунт без номера телефона, кто умеет передавать сообщения без интернета и в каком приложении получится поднять собственный сервер для друзей. У каждого — короткое описание, плюсы и минусы. Заодно посмотрим, чем придётся расплачиваться за эти возможности — деньгами, дополнительными настройками или удобством Допустим, ты сбываешь на бара</description>
+      <pubDate>Sun, 06 Dec 2026 22:21:32 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116674/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116674</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Гипотеза Римана. Часть третья: бухгалтерия выигрыша и цены</title>
-      <link>https://habr.com/ru/articles/1116632/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116632</link>
-      <description>В наших попытках доказать гипотезу Римана одна буква T съедала весь выигрыш. В доказательстве Альпёге похожая опасность возникает у цепочки тета-поднятий. Чем она длиннее, тем больше выигрыш от кратности и тем дороже обходится вся цепочка. Почему на этот раз цепочка длиной порядка √X даёт нужную оценку? В третьей части начинаю с проекции, которая превращает целый вектор в полуцелый. Потом на диаграмме Юнга из четырёх клеток показываю, как произведение крюков связывает факториалы с гамма-функциям</description>
-      <pubDate>Sun, 06 Dec 2026 18:31:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116632/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116632</guid>
+      <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
+      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+      <description>Anything is recommending that its app-building customers migrate to rival Replit.</description>
+      <pubDate>Sun, 06 Dec 2026 21:42:49 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Мне грустно об этом говорить, но фронтенд всё</title>
+      <link>https://habr.com/ru/articles/1116666/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116666</link>
+      <description>Я пришел во фронтенд-разработку 10 лет назад и до сих пор очень люблю эту профессию. Но, наблюдая за тем, как меняется разработка с появлением ИИ, я все больше убеждаюсь, что фронтенд как отдельная профессия постепенно исчезает. И, как ни парадоксально, именно те преимущества, за которые мы когда-то любили фронтенд, сейчас могут его и погубить. Читать далее</description>
+      <pubDate>Sun, 06 Dec 2026 21:36:35 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116666/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116666</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Магия prompt-инга | Заклинание #1 «МЕТА-ИНФОРМАЦИЯ»</title>
-      <link>https://habr.com/ru/articles/1116402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116402</link>
-      <description>В этой статье я расскажу о всего одном слове для промптинга - МЕТА-ИНФОРМАЦИЯ Сам я считаю. что это одно из самых фундаментальных понятий во взаимодействии с LLM. И я постараюсь объяснить в статье, почему я так считаю. С чем это слово, которое можно назвать "супер-слово", может помочь вам справиться? - начать получать от LLM более точные и емкие ответы, без лишнего перегруза - начать получать от LLM документы, которые сразу готовы на отправку на 90-95% - научиться строить оперативную память LLM </description>
-      <pubDate>Sun, 06 Dec 2026 18:27:38 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116402</guid>
+      <title>SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</title>
+      <link>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</link>
+      <description>This was probably inevitable.</description>
+      <pubDate>Sun, 06 Dec 2026 21:03:40 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Эквивалентность Inverse Square Root Unit и производной Pseudo‑Huber Loss</title>
+      <link>https://habr.com/ru/articles/1116662/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116662</link>
+      <description>В этом посте я хочу доказать, что ISRU ( Carlile et al., 2017 ) эквивалентен производной Pseudo-Huber Loss ( Barron, 2019 ). Читать далее</description>
+      <pubDate>Sun, 06 Dec 2026 20:50:31 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116662/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116662</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Open RPM — тест прогрессивных матриц Равена в браузере на чистом JavaScript</title>
-      <link>https://habr.com/ru/articles/1116634/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116634</link>
-      <description>Мне нужен был тест Равена, который открывается по ссылке, работает без аккаунта и считает результат на устройстве. Ссылка открывается в браузере на компьютере и телефоне, установка не нужна. Так появился Open RPM . Open RPM проводит взрослый вариант прогрессивных матриц Равена. В тесте 60 заданий, пять серий по 12 матриц и 20 минут. В каждой матрице нужно найти закономерность в расположении фигур и выбрать недостающий фрагмент. В сериях A и B по шесть вариантов ответа, в C, D и E по восемь. Можн</description>
-      <pubDate>Sun, 06 Dec 2026 18:26:57 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116634/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116634</guid>
+      <title>Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</title>
+      <link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</link>
+      <description>The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.</description>
+      <pubDate>Sun, 06 Dec 2026 20:29:22 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395</title>
+      <link>https://habr.com/ru/articles/1116646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116646</link>
+      <description>На моём мини-ПК один и тот же запрос с длинным текстом занял 42 секунды у Halogen и 3 минуты 38 секунд у LM Studio. Я сравнил десять движков и проверил ещё две вещи: сколько придётся ждать при возврате в первый чат и что получится, если модель целиком не помещается в оперативную память. Читать далее</description>
+      <pubDate>Sun, 06 Dec 2026 20:29:21 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116646</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>The uncredited father of the CD has died</title>
-      <link>https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died</link>
-      <description>James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]</description>
-      <pubDate>Sun, 06 Dec 2026 18:25:27 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Кодинг-бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next</title>
-      <link>https://habr.com/ru/articles/1116628/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116628</link>
-      <description>За последние несколько недель вышло немало open-weight LLM. Но больше всего меня заинтересовали те, которые можно запускать на моём ноутбуке Inkling 2 Mini (20 ноября 2026) и Qwen 4 35B A3B (4 декабря). Я, как и многие, ожидал появление Qwen 4 27B , но особо на него не рассчитывал: dense-модель влезает в 16 ГБ VRAM только при агрессивном квантовании и даёт низкий TPS. MoE-модель с 3 млрд активных параметров — другое дело: со Strata можно получить приемлемый TPS даже на моём не самом новом ноутбу</description>
-      <pubDate>Sun, 06 Dec 2026 17:36:49 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116628/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116628</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Как я переделывал 19 страниц сайта по ремонту радиаторов. Дневник 2019–2020 годов и замер в декабре 2026-го</title>
-      <link>https://habr.com/ru/articles/1116626/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116626</link>
-      <description>В декабре 2019 года в московской мастерской «АВТОКОМ» я начал переделывать страницы сайта по ремонту радиаторов. В дневнике сохранились замечания к сайту, первые замеры и запись о завершении работы над 19 страницами. Публикую выдержки и сравниваю их с отчётом Яндекса по Москве за 5 декабря 2026 года. Читать далее</description>
-      <pubDate>Sun, 06 Dec 2026 17:25:04 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116626/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116626</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Ваш телефон на Android — скоро перестанет быть вашим</title>
-      <link>https://habr.com/ru/articles/1116622/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116622</link>
-      <description>У меня до сих пор лежит в ящике телефон, на котором я в первый же день разблокировал загрузчик. Прошивка кастомная, рут есть, банк приносит извинения и не запускается, Netflix показывает сериалы в разрешении, пригодном для просмотра на микроволновке. Я знал, на что иду, и платой за свободу считал именно это. Как выяснилось, рано радовался: плату теперь взыщут со всех. В сентябре Google включил обязательную проверку разработчиков для приложений, которые устанавливаются мимо Play Market. Пока в че</description>
-      <pubDate>Sun, 06 Dec 2026 17:21:44 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116622/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116622</guid>
+      <title>Из технаря в предприниматели: 3 книги про методики изобретательства и технологического бизнеса</title>
+      <link>https://habr.com/ru/articles/1116652/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116652</link>
+      <description>Привет, Хабр! Этот цикл статей будет о том, как из специалиста технического спектра двигаться в сторону технологического и инновационного предпринимательства. Без менеджерских сложных прослоек, воды, воздуха, земли под ногами и полыхающего огня (сами понимаете откуда). В этой статье начнём с главного — с методики по поиску коммерчески или инновационно выгодной идеи. Читать далее</description>
+      <pubDate>Sun, 06 Dec 2026 20:17:53 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116652/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116652</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
