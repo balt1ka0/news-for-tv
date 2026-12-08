@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:40:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:11:19 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Epic Games запустила бета‑тестирование Fortnite и Easy Anti‑Cheat 2 в Linux</title>
-      <link>https://habr.com/ru/articles/1117404/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117404</link>
-      <description>Epic Games объявила о запуске бета‑версии игры Fortnite и системы Easy Anti‑Cheat 2 для Linux. Версия EAC Linux v2 не устанавливает и не загружает модули ядра, а полностью опирается на встроенные механизмы безопасности основного ядра Linux, дополненные логикой eBPF и системной службой античита, которая работает только во время запуска Fortnite. Читать далее</description>
-      <pubDate>Tue, 08 Dec 2026 11:37:01 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117404/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117404</guid>
+      <title>Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers</title>
+      <link>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</link>
+      <description>Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.</description>
+      <pubDate>Tue, 08 Dec 2026 23:06:51 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round</title>
+      <link>https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/</link>
+      <description>Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.</description>
+      <pubDate>Tue, 08 Dec 2026 22:54:27 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Microsoft выпустила локальные ИИ-модели, которые могут управлять Android-смартфоном</title>
+      <link>https://habr.com/ru/articles/1117706/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117706</link>
+      <description>Microsoft создала семейство ИИ-моделей, которые могут управлять Android-устройством от лица пользователя. Эти модели получили название Sico-GUI и доступны в четырёх вариантах: 0,8 / 2 / 4 / 9 млрд параметров. Читать далее</description>
+      <pubDate>Tue, 08 Dec 2026 22:38:01 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117706/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117706</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>New York Times sues Elon Musk’s SpaceX over Grok copyright infringement</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</link>
-      <description>The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or "closely […]</description>
-      <pubDate>Tue, 08 Dec 2026 11:35:34 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</guid>
+      <title>Skydance’s co-CEO thinks it could be as big as YouTube</title>
+      <link>https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube</link>
+      <description>Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, "We believe we can compete with YouTube in terms of eyeballs," as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]</description>
+      <pubDate>Tue, 08 Dec 2026 22:37:20 +0000</pubDate>
+      <guid>https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Как ИИ помог нам контролировать качество журналов и не утонуть в данных</title>
-      <link>https://habr.com/ru/companies/sberbank/articles/1116926/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116926</link>
-      <description>Привет! Мы — команда приемочного тестирования в СберТехе. Каждый день мы сталкиваемся с огромными потоками данных, которые генерируют наши сервисы. Перед нами стоит непростая задача: быстро и качественно анализировать огромные объемы логов. В условиях постоянного дефицита времени ручная проверка миллионов строк становится настоящим вызовом. Чтобы справиться с этой нагрузкой и повысить эффективность, мы обратились к искусственному интеллекту. Читать далее</description>
-      <pubDate>Tue, 08 Dec 2026 11:29:33 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/sberbank/articles/1116926/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116926</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
+      <description>Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]</description>
+      <pubDate>Tue, 08 Dec 2026 21:31:00 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</guid>
+      <category>The Verge</category>
     </item>
     <item>
-      <title>[Перевод] Databricks Data &amp; AI World Tour London 2026: что остаётся за кадром IT-конференций</title>
-      <link>https://habr.com/ru/articles/1117406/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117406</link>
-      <description>Ранее в этом году я посетил Data + AI Summit в Сан-Франциско, поэтому было интересно сравнить конференции Databricks в разных странах, я уже писал отчет о Databricks World Tour Амcтердам , а сейчас про то же мероприятие, но в Лондоне. Читать далее</description>
-      <pubDate>Tue, 08 Dec 2026 11:18:21 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117406/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117406</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>23-летняя работница стартапа после увольнения команды заменила 10 коллег нейросетями</title>
-      <link>https://habr.com/ru/articles/1117390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117390</link>
-      <description>В январе ИИ‑стартап Lindy из Сан‑Франциско сократил треть своего штата, насчитывавшего около 48 человек. Среди тех, кто остался в компании, была 22-летняя Ханин Ажар — на тот момент самый молодой сотрудник, пришедший в команду всего за три месяца до этого. В результате массовых увольнений отдел маркетинга, в котором было девять человек, сократился до шести, а потом ещё четыре сотрудника уволились по собственному желанию. В итоге Ханин смогла заменить 10 уволенных сотрудников своего отдела нейрос</description>
-      <pubDate>Tue, 08 Dec 2026 11:17:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117390</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>SoloVoice AI: как я написал лёгкий шумодав на C# и ONNX, который вырезает голоса соседей по комнате в реальном времени</title>
-      <link>https://habr.com/ru/articles/1117402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117402</link>
-      <description>Обычные шумоподавители — встроенный Krisp в Discord, RNNoise или NVIDIA Broadcast — отлично справляются со стационарным шумом: гулом кулеров, стуком механической клавиатуры или шумом улицы. Но стоит кому-то заговорить в той же комнате, как алгоритмы бессильно пропускают чужую речь в микрофон. Для тех, кто живёт в общежитии или делит комнату с кем-то ещё, это превращается в постоянную проблему: в голосовом чате слышно чужие разговоры, крики или телевизор на фоне. Чтобы решить эту задачу без покуп</description>
-      <pubDate>Tue, 08 Dec 2026 11:13:39 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117402</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Ингибиторы интерлейкина-6 заподозрили в повышении риска серьезных сердечно-сосудистых событий</title>
-      <link>https://nplus1.ru/news/2026/12/08/rheumatoid-arthritis-mace</link>
-      <description>Ингибиторы интерлейкина-6 заподозрили в повышении риска серьезных сердечно-сосудистых событий</description>
-      <pubDate>Tue, 08 Dec 2026 11:06:00 +0000</pubDate>
-      <guid>https://nplus1.ru/news/2026/12/08/rheumatoid-arthritis-mace</guid>
-      <category>N + 1 — главное издание о науке, технике и технологиях</category>
-    </item>
-    <item>
-      <title>Inco AI wants to speed up AI inference using, you guessed it, AI agents</title>
-      <link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
-      <description>Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.</description>
-      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</guid>
+      <title>Vevo is shutting down in 2027</title>
+      <link>https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/</link>
+      <description>Artists’ music videos will continue to be accessible through their official YouTube channels.</description>
+      <pubDate>Tue, 08 Dec 2026 21:26:35 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Move other lithium-ion. Thermal batteries are heating up.</title>
-      <link>https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/</link>
-      <description>EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.</description>
-      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/</guid>
+      <title>Apple’s robot HomeView may launch next year</title>
+      <link>https://www.theverge.com/tech/1052352/apple-robot-homeview</link>
+      <description>Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share "design elements" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]</description>
+      <pubDate>Tue, 08 Dec 2026 21:25:51 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1052352/apple-robot-homeview</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Making sense of Silicon Valley’s fears of broken web encryption</title>
+      <link>https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/</link>
+      <description>Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.</description>
+      <pubDate>Tue, 08 Dec 2026 21:20:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Нейросети, которые отвечают на сообщения за вас: обзор 13 сервисов</title>
-      <link>https://habr.com/ru/articles/1117378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117378</link>
-      <description>Про ChatGPT и Claude для всего на свете написано достаточно. Мне стало интересно другое: за последний год появилась целая пачка сервисов под одну узкую задачу. Вам написали, а набирать сообщение не всегда хочется. Читать далее</description>
-      <pubDate>Tue, 08 Dec 2026 10:44:50 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117378</guid>
+      <title>Цифровое управление затуханием: практическое руководство по PE4302</title>
+      <link>https://habr.com/ru/articles/1117690/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117690</link>
+      <description>Вкратце хочу сказать, что эта статья о настройке «demo board» микросхемы PE4302 и управление ею с помощью микроконтроллера stm32, к которому также подключен энкодер и lcd1602 по интерфейсу I2C. подключение ВЧ-аттенюатора от Peregrine</description>
+      <pubDate>Tue, 08 Dec 2026 20:49:38 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117690/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117690</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Промпты с точки зрения математики</title>
+      <link>https://habr.com/ru/articles/1117688/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117688</link>
+      <description>Как теория вероятностей, теория информации, теория вычислений и оптимизация объясняют работу промптов в больших языковых моделях. Под каждой формулой расшифрованы обозначения; термины собраны в глоссарии в конце документа. Собирал для себя, дабы лучше разобраться в некоторых вещех. Читать далее</description>
+      <pubDate>Tue, 08 Dec 2026 20:49:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117688/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117688</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
