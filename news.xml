@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:24:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:40:26 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true</title>
-      <link>https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike</link>
-      <description>Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]</description>
-      <pubDate>Mon, 07 Dec 2026 23:51:17 +0000</pubDate>
-      <guid>https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike</guid>
+      <title>Epic Games запустила бета‑тестирование Fortnite и Easy Anti‑Cheat 2 в Linux</title>
+      <link>https://habr.com/ru/articles/1117404/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117404</link>
+      <description>Epic Games объявила о запуске бета‑версии игры Fortnite и системы Easy Anti‑Cheat 2 для Linux. Версия EAC Linux v2 не устанавливает и не загружает модули ядра, а полностью опирается на встроенные механизмы безопасности основного ядра Linux, дополненные логикой eBPF и системной службой античита, которая работает только во время запуска Fortnite. Читать далее</description>
+      <pubDate>Tue, 08 Dec 2026 11:37:01 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117404/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117404</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>New York Times sues Elon Musk’s SpaceX over Grok copyright infringement</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</link>
+      <description>The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or "closely […]</description>
+      <pubDate>Tue, 08 Dec 2026 11:35:34 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Here are the first photos from NASA’s new Roman Space Telescope</title>
-      <link>https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos</link>
-      <description>NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a "billion-pixel image" of the Carina Nebula Complex, and the "first-ever high-resolution, panoramic view" of the Fornax A […]</description>
-      <pubDate>Mon, 07 Dec 2026 23:46:01 +0000</pubDate>
-      <guid>https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos</guid>
-      <category>The Verge</category>
+      <title>Как ИИ помог нам контролировать качество журналов и не утонуть в данных</title>
+      <link>https://habr.com/ru/companies/sberbank/articles/1116926/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116926</link>
+      <description>Привет! Мы — команда приемочного тестирования в СберТехе. Каждый день мы сталкиваемся с огромными потоками данных, которые генерируют наши сервисы. Перед нами стоит непростая задача: быстро и качественно анализировать огромные объемы логов. В условиях постоянного дефицита времени ручная проверка миллионов строк становится настоящим вызовом. Чтобы справиться с этой нагрузкой и повысить эффективность, мы обратились к искусственному интеллекту. Читать далее</description>
+      <pubDate>Tue, 08 Dec 2026 11:29:33 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/sberbank/articles/1116926/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116926</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Instinct and DoorDash team up for agent-led deliveries</title>
-      <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
-      <description>Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.</description>
-      <pubDate>Mon, 07 Dec 2026 23:21:34 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</guid>
+      <title>[Перевод] Databricks Data &amp; AI World Tour London 2026: что остаётся за кадром IT-конференций</title>
+      <link>https://habr.com/ru/articles/1117406/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117406</link>
+      <description>Ранее в этом году я посетил Data + AI Summit в Сан-Франциско, поэтому было интересно сравнить конференции Databricks в разных странах, я уже писал отчет о Databricks World Tour Амcтердам , а сейчас про то же мероприятие, но в Лондоне. Читать далее</description>
+      <pubDate>Tue, 08 Dec 2026 11:18:21 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117406/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117406</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>23-летняя работница стартапа после увольнения команды заменила 10 коллег нейросетями</title>
+      <link>https://habr.com/ru/articles/1117390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117390</link>
+      <description>В январе ИИ‑стартап Lindy из Сан‑Франциско сократил треть своего штата, насчитывавшего около 48 человек. Среди тех, кто остался в компании, была 22-летняя Ханин Ажар — на тот момент самый молодой сотрудник, пришедший в команду всего за три месяца до этого. В результате массовых увольнений отдел маркетинга, в котором было девять человек, сократился до шести, а потом ещё четыре сотрудника уволились по собственному желанию. В итоге Ханин смогла заменить 10 уволенных сотрудников своего отдела нейрос</description>
+      <pubDate>Tue, 08 Dec 2026 11:17:00 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117390</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>SoloVoice AI: как я написал лёгкий шумодав на C# и ONNX, который вырезает голоса соседей по комнате в реальном времени</title>
+      <link>https://habr.com/ru/articles/1117402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117402</link>
+      <description>Обычные шумоподавители — встроенный Krisp в Discord, RNNoise или NVIDIA Broadcast — отлично справляются со стационарным шумом: гулом кулеров, стуком механической клавиатуры или шумом улицы. Но стоит кому-то заговорить в той же комнате, как алгоритмы бессильно пропускают чужую речь в микрофон. Для тех, кто живёт в общежитии или делит комнату с кем-то ещё, это превращается в постоянную проблему: в голосовом чате слышно чужие разговоры, крики или телевизор на фоне. Чтобы решить эту задачу без покуп</description>
+      <pubDate>Tue, 08 Dec 2026 11:13:39 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117402</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Ингибиторы интерлейкина-6 заподозрили в повышении риска серьезных сердечно-сосудистых событий</title>
+      <link>https://nplus1.ru/news/2026/12/08/rheumatoid-arthritis-mace</link>
+      <description>Ингибиторы интерлейкина-6 заподозрили в повышении риска серьезных сердечно-сосудистых событий</description>
+      <pubDate>Tue, 08 Dec 2026 11:06:00 +0000</pubDate>
+      <guid>https://nplus1.ru/news/2026/12/08/rheumatoid-arthritis-mace</guid>
+      <category>N + 1 — главное издание о науке, технике и технологиях</category>
+    </item>
+    <item>
+      <title>Inco AI wants to speed up AI inference using, you guessed it, AI agents</title>
+      <link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
+      <description>Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.</description>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Генерация типобезопасных fluent-цепочек в C# на этапе компиляции с помощью Roslyn</title>
-      <link>https://habr.com/ru/articles/1117162/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117162</link>
-      <description>Оглавление Вступление Подготовка и установка Базовый сценарий: пошаговый вывод generic-параметров Ветвление терминальных вызовов (наследование цепочки) Передача состояния и Self-Configuring DTO Асинхронное выполнение ( async Task ) Пресеты и значения по умолчанию Каррирование типов и ограничения Разновидности билдеров и возвращаемых типов ⚠️ Предупреждение для тех, кто ждёт магии: никакой магии не будет. вступление Вступление Представьте типичную ситуацию при проектировании обобщённого пайплайна</description>
-      <pubDate>Mon, 07 Dec 2026 23:02:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117162/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117162</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Может ли десяток Клавдиев собрать Game Dev Story обратно</title>
-      <link>https://habr.com/ru/articles/1116166/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116166</link>
-      <description>Почему именно Game Dev Story? Game Dev Story от Kairosoft вышла в 1997 году на PC и только Японии, потом она в 2010-м переехала на телефоны и стала, наверное, самой известной игрой про разработку игр, где вы управляете маленькой студией, нанимаете сотрудников, качаете им «Программинг» и «Сценарий», потом возите стенд на выставки и выпускаете хиты на консоли, которые подозрительно похожи на настоящие. Игра маленькая и был даже какой-то порт на симбианы, не нашел к сожалению скриншотов, тут нет ни</description>
-      <pubDate>Mon, 07 Dec 2026 22:50:55 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116166/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116166</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?</title>
-      <link>https://habr.com/ru/articles/1117156/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117156</link>
-      <description>Digital Replica, цифровая матка и инженерная интроспекция через полтора года плотной работы с LLM Полтора года назад я думал, что просто учусь работать с большими языковыми моделями . Сейчас у меня возникает гораздо более странное ощущение: всё это время я постепенно исследовал собственный разум . Не в психологическом смысле — не пытался выяснить, что я чувствую и почему. Я разбирал его как инженер разбирает работающую систему : по функциям, отказам, памяти, состояниям, обратным связям и способа</description>
-      <pubDate>Mon, 07 Dec 2026 22:14:17 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117156/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117156</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’</title>
-      <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
-      <description>In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.</description>
-      <pubDate>Mon, 07 Dec 2026 21:52:18 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</guid>
+      <title>Move other lithium-ion. Thermal batteries are heating up.</title>
+      <link>https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/</link>
+      <description>EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.</description>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>[Перевод] Познание до самого дна</title>
-      <link>https://habr.com/ru/articles/1115236/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115236</link>
-      <description>@avshkol до 31 декабря 2026 года планирует опубликовать (под общим тегом "Несколько недель сознания") ряд переводов наиболее интересных, классических, фундаментальных, или, наоборот, идущих с ними вразрез, статей о природе сознания. Начали с робкой статьи Итана Сигела о том, могут ли физики сказать нам что-либо о сознании . Далее был смелый заход в "физический мир сознания" (если таковой существует), со вводной частью статьи Макса Тегмарка , шведско-американского астрофизика и космолога. Потом м</description>
-      <pubDate>Mon, 07 Dec 2026 21:48:14 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1115236/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115236</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
-      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
-      <description>DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.</description>
-      <pubDate>Mon, 07 Dec 2026 21:23:35 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>История одного освежителя воздуха</title>
-      <link>https://habr.com/ru/articles/1117142/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117142</link>
-      <description>Вообще, я бесконечно давно думал, почему не существует автоматических освежителей воздуха на обычных аэрозольных баллонах. И по ряду причин решил, что когда-нибудь сделаю свой - ну вы поняли, какой и с чем. Торжественно сообщаю, что этот момент настал. Здесь все, как вы любите: Arduino, ESP8266, вайбкодинг и тег #ясделал. Нажми на кнопку - получишь результат</description>
-      <pubDate>Mon, 07 Dec 2026 21:20:45 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117142/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117142</guid>
+      <title>Нейросети, которые отвечают на сообщения за вас: обзор 13 сервисов</title>
+      <link>https://habr.com/ru/articles/1117378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117378</link>
+      <description>Про ChatGPT и Claude для всего на свете написано достаточно. Мне стало интересно другое: за последний год появилась целая пачка сервисов под одну узкую задачу. Вам написали, а набирать сообщение не всегда хочется. Читать далее</description>
+      <pubDate>Tue, 08 Dec 2026 10:44:50 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117378</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
