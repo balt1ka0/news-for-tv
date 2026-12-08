@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:03:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:24:47 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Лимиты Claude Code сгорают не на код. 186 прогонов: минус 37% расхода при том же качестве</title>
-      <link>https://habr.com/ru/articles/1116544/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116544</link>
-      <description>Один и тот же баг. Те же инструкции, та же модель, тот же стартовый код. Первый прогон агента стоил $0,91 и занял две минуты. Второй стоил $2,36 и занял девятнадцать. Исправление в обоих случаях вышло одинаковым, около 120 строк. Разница была в другом. Во втором прогоне агент сделал правку уже на девятом шаге, а потом ещё почти шестьдесят шагов доказывал, что упавший тест в соседнем модуле сломал не он. Шестнадцать раз запускал сборку, пробовал спрятать свои изменения через git stash , чтобы про</description>
-      <pubDate>Mon, 07 Dec 2026 11:01:04 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116544/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116544</guid>
+      <title>Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true</title>
+      <link>https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike</link>
+      <description>Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]</description>
+      <pubDate>Mon, 07 Dec 2026 23:51:17 +0000</pubDate>
+      <guid>https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Here are the first photos from NASA’s new Roman Space Telescope</title>
+      <link>https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos</link>
+      <description>NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a "billion-pixel image" of the Carina Nebula Complex, and the "first-ever high-resolution, panoramic view" of the Fornax A […]</description>
+      <pubDate>Mon, 07 Dec 2026 23:46:01 +0000</pubDate>
+      <guid>https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Instinct and DoorDash team up for agent-led deliveries</title>
+      <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
+      <description>Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.</description>
+      <pubDate>Mon, 07 Dec 2026 23:21:34 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Генерация типобезопасных fluent-цепочек в C# на этапе компиляции с помощью Roslyn</title>
+      <link>https://habr.com/ru/articles/1117162/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117162</link>
+      <description>Оглавление Вступление Подготовка и установка Базовый сценарий: пошаговый вывод generic-параметров Ветвление терминальных вызовов (наследование цепочки) Передача состояния и Self-Configuring DTO Асинхронное выполнение ( async Task ) Пресеты и значения по умолчанию Каррирование типов и ограничения Разновидности билдеров и возвращаемых типов ⚠️ Предупреждение для тех, кто ждёт магии: никакой магии не будет. вступление Вступление Представьте типичную ситуацию при проектировании обобщённого пайплайна</description>
+      <pubDate>Mon, 07 Dec 2026 23:02:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117162/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117162</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как привлекать покупателей из Алисы AI: руководство для продавцов</title>
-      <link>https://habr.com/ru/companies/click/articles/1116880/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116880</link>
-      <description>Много лет продавцы зависели от классического поиска и маркетплейсов, а ИИ-сервисы оставались для них закрытыми. Однако в 2026 году ситуация изменилась: теперь товары можно продавать в Алисе AI. За этот год трафик из нее в магазины вырос в 4,6 раза, а уже 12% запросов связаны с покупкой товаров. В статье эксперты click.ru расскажут: Читать далее</description>
-      <pubDate>Mon, 07 Dec 2026 11:00:23 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/click/articles/1116880/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116880</guid>
+      <title>Может ли десяток Клавдиев собрать Game Dev Story обратно</title>
+      <link>https://habr.com/ru/articles/1116166/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116166</link>
+      <description>Почему именно Game Dev Story? Game Dev Story от Kairosoft вышла в 1997 году на PC и только Японии, потом она в 2010-м переехала на телефоны и стала, наверное, самой известной игрой про разработку игр, где вы управляете маленькой студией, нанимаете сотрудников, качаете им «Программинг» и «Сценарий», потом возите стенд на выставки и выпускаете хиты на консоли, которые подозрительно похожи на настоящие. Игра маленькая и был даже какой-то порт на симбианы, не нашел к сожалению скриншотов, тут нет ни</description>
+      <pubDate>Mon, 07 Dec 2026 22:50:55 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116166/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116166</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Влияние ИИ на когнитивные способности инженеров</title>
-      <link>https://habr.com/ru/companies/reksoft/articles/1116850/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116850</link>
-      <description>IT-специалисты все чаще доверяют искусственному интеллекту написание кода, поиск ошибок, анализ требований и выбор решений. Работа ускоряется, но возникает важный вопрос: как постоянное делегирование таких задач влияет в долгосрочной перспективе на когнитивные способности человека? Это вторая статья об изменениях в работе инженеров с приходом ИИ. В первой части мы с моей коллегой QA_Shark_Ann рассматривали когнитивную нагрузку. Теперь разберем, как ИИ влияет на память, внимание, обучаемость, кри</description>
-      <pubDate>Mon, 07 Dec 2026 11:00:04 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/reksoft/articles/1116850/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116850</guid>
+      <title>Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?</title>
+      <link>https://habr.com/ru/articles/1117156/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117156</link>
+      <description>Digital Replica, цифровая матка и инженерная интроспекция через полтора года плотной работы с LLM Полтора года назад я думал, что просто учусь работать с большими языковыми моделями . Сейчас у меня возникает гораздо более странное ощущение: всё это время я постепенно исследовал собственный разум . Не в психологическом смысле — не пытался выяснить, что я чувствую и почему. Я разбирал его как инженер разбирает работающую систему : по функциям, отказам, памяти, состояниям, обратным связям и способа</description>
+      <pubDate>Mon, 07 Dec 2026 22:14:17 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117156/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117156</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Глава OpenAI посоветовал попросить ChatGPT найти способ сэкономить деньги на подписки — ИИ порекомендовал Claude</title>
-      <link>https://habr.com/ru/articles/1116878/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116878</link>
-      <description>Гендиректор OpenAI Сэм Альтман посоветовал пользователям попросить ChatGPT найти способ сэкономить деньги на подписки. Вот только в этом случае что‑то пошло не так — ИИ порекомендовал пользователям перейти на Claude. Читать далее</description>
-      <pubDate>Mon, 07 Dec 2026 10:53:07 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116878/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116878</guid>
+      <title>Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’</title>
+      <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
+      <description>In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.</description>
+      <pubDate>Mon, 07 Dec 2026 21:52:18 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>[Перевод] Познание до самого дна</title>
+      <link>https://habr.com/ru/articles/1115236/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115236</link>
+      <description>@avshkol до 31 декабря 2026 года планирует опубликовать (под общим тегом "Несколько недель сознания") ряд переводов наиболее интересных, классических, фундаментальных, или, наоборот, идущих с ними вразрез, статей о природе сознания. Начали с робкой статьи Итана Сигела о том, могут ли физики сказать нам что-либо о сознании . Далее был смелый заход в "физический мир сознания" (если таковой существует), со вводной частью статьи Макса Тегмарка , шведско-американского астрофизика и космолога. Потом м</description>
+      <pubDate>Mon, 07 Dec 2026 21:48:14 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1115236/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115236</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Объяснение WebMCP на примере приложения списка задач</title>
-      <link>https://habr.com/ru/articles/1116864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116864</link>
-      <description>Попросите агента ИИ в вашем браузере добавить 3 элемента в список задач и смотрите, что он делает. Он читает страницу, ищет что-то похожее на поле ввода, вводит текст, нажимаем Enter и проверяет, произошло ли что-нибудь. Так сегодня использует веб большинство агентов. Нет инструкции для следования. WebMCP - это новое браузерное предложение, призванное это изменить. Ваша страница “говорит” агенту, что он может делать, в форме, которую агент понимает, а агент вызывает эти операции напрямую. Для ег</description>
-      <pubDate>Mon, 07 Dec 2026 10:33:04 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116864</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
+      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
+      <description>DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.</description>
+      <pubDate>Mon, 07 Dec 2026 21:23:35 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</guid>
+      <category>TechCrunch</category>
     </item>
     <item>
-      <title>Подсеть с судимостью: ТСПУ наказывает IP-адреса за грехи прошлых владельцев</title>
-      <link>https://habr.com/ru/companies/redatlas/articles/1116862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116862</link>
-      <description>Под новый сервер мы взяли свежую /24, а из России половина её адресов не работала. RIPEstat показал, что до нас подсеть полтора месяца жила у прокси-сети. Мы замерили 187 подсетей: нынешние прокси, бывшие и обычные хостеры. Фильтр режет бывшие прокси-адреса ещё месяц после ухода, а через три месяца о них забывает. Читать далее</description>
-      <pubDate>Mon, 07 Dec 2026 10:31:02 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/redatlas/articles/1116862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116862</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Из чего складывается цифровой стек компании и за что она готова платить</title>
-      <link>https://habr.com/ru/companies/infostart/articles/1116842/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116842</link>
-      <description>Даже в небольшой компании трудно сходу перечислить все сервисы, которыми пользуются сотрудники. За таск-трекер платит компания, ИИ-помощника разработчик выбирает сам, а требования к доработкам аналитики хранят в собственной базе знаний. По списку корпоративных подписок видна лишь часть цифрового стека. Мы открыли тематический опрос «Цифровые инструменты бизнеса: итоги 2026 года и планы на 2027 год» . Расскажите, какими сервисами вы пользуетесь в работе, за какие готовы платить и что планируете в</description>
-      <pubDate>Mon, 07 Dec 2026 10:26:04 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/infostart/articles/1116842/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116842</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Приём платежей самозанятым: как выстроить платёжные сценарии и связать оплаты, заказы и чеки</title>
-      <link>https://habr.com/ru/companies/habr_moneta/articles/1116848/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116848</link>
-      <description>После получения оплаты самозанятому важно разобраться, к какому заказу относится платёж, прошёл ли он успешно, сформирован ли чек и можно ли приступать к работе или открывать доступ к продукту. Пока заказов немного, эти данные получается сверять вручную. Но если количество платежей увеличивается, продажи приходят из нескольких каналов, а суммы повторяются, то возрастает риск ошибок. В статье я расскажу, как системно организовать приём платежей самозанятым и автоматизировать процессы. Объясню при</description>
-      <pubDate>Mon, 07 Dec 2026 10:17:35 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/habr_moneta/articles/1116848/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116848</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Ваш B2B© AI SaaS никому не нужен. Попробуем это доказать</title>
-      <link>https://habr.com/ru/articles/1116838/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116838</link>
-      <description>Небольшое предисловие Есть довольно приятный способ заниматься предпринимательством, особенно если вы программист. Вы придумываете некоторый продукт, выбираете технологический стек, проектируете архитектуру, пишете тесты, обкладываетесь метриками, оптимизируете запросы к базе данных. Через какое-то время начинаете испытывать вполне обоснованную гордость за то, насколько хорошо всё это устроено. Причём на протяжении всей этой весьма увлекательной интеллектуальной деятельности можно практически не</description>
-      <pubDate>Mon, 07 Dec 2026 10:11:08 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116838/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116838</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Сколько стоит запись сессий: десять инструментов, три класса и разброс от нуля до $70 000 в год</title>
-      <link>https://habr.com/ru/articles/1116836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116836</link>
-      <description>Бесплатный Clarity и контракт FullStory на десятки тысяч долларов в год лежат в каталогах в одной категории, хотя отвечают на разные вопросы. Разбираю, за что в этих инструментах берут деньги, где потолок у каждого класса и почему почти всё упирается в хранение. Дисклеймер: я участвую в разработке Broux, он есть в этом обзоре, в третьем классе. Описываю его в том же объёме и с теми же оговорками, что остальные. Цифры по всем продуктам даны со ссылками на источники, проверяйте их сами. Цены и лим</description>
-      <pubDate>Mon, 07 Dec 2026 10:08:47 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116836</guid>
+      <title>История одного освежителя воздуха</title>
+      <link>https://habr.com/ru/articles/1117142/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117142</link>
+      <description>Вообще, я бесконечно давно думал, почему не существует автоматических освежителей воздуха на обычных аэрозольных баллонах. И по ряду причин решил, что когда-нибудь сделаю свой - ну вы поняли, какой и с чем. Торжественно сообщаю, что этот момент настал. Здесь все, как вы любите: Arduino, ESP8266, вайбкодинг и тег #ясделал. Нажми на кнопку - получишь результат</description>
+      <pubDate>Mon, 07 Dec 2026 21:20:45 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117142/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117142</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
