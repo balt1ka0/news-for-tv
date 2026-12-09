@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:11:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:58:19 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers</title>
-      <link>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</link>
-      <description>Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.</description>
-      <pubDate>Tue, 08 Dec 2026 23:06:51 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round</title>
-      <link>https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/</link>
-      <description>Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.</description>
-      <pubDate>Tue, 08 Dec 2026 22:54:27 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Microsoft выпустила локальные ИИ-модели, которые могут управлять Android-смартфоном</title>
-      <link>https://habr.com/ru/articles/1117706/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117706</link>
-      <description>Microsoft создала семейство ИИ-моделей, которые могут управлять Android-устройством от лица пользователя. Эти модели получили название Sico-GUI и доступны в четырёх вариантах: 0,8 / 2 / 4 / 9 млрд параметров. Читать далее</description>
-      <pubDate>Tue, 08 Dec 2026 22:38:01 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117706/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117706</guid>
+      <title>Видеохостинг Vevo закроется после 17 лет работы</title>
+      <link>https://habr.com/ru/articles/1117900/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117900</link>
+      <description>Видеохостинг с музыкальными клипами Vevo прекращает работу. Совет директоров объявил, что компания завершит работу по продажам и видеоконтенту в первом квартале 2027 года. «Vevo сворачивает свою деятельность; поэтапный переход процессов, связанных с продажами и видеоконтентом, будет осуществляться в течение первого квартала 2027 года», — говорится в сообщении. Читать далее</description>
+      <pubDate>Wed, 09 Dec 2026 09:54:17 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117900/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117900</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Skydance’s co-CEO thinks it could be as big as YouTube</title>
-      <link>https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube</link>
-      <description>Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, "We believe we can compete with YouTube in terms of eyeballs," as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]</description>
-      <pubDate>Tue, 08 Dec 2026 22:37:20 +0000</pubDate>
-      <guid>https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
-      <description>Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]</description>
-      <pubDate>Tue, 08 Dec 2026 21:31:00 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Vevo is shutting down in 2027</title>
-      <link>https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/</link>
-      <description>Artists’ music videos will continue to be accessible through their official YouTube channels.</description>
-      <pubDate>Tue, 08 Dec 2026 21:26:35 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Apple’s robot HomeView may launch next year</title>
-      <link>https://www.theverge.com/tech/1052352/apple-robot-homeview</link>
-      <description>Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share "design elements" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]</description>
-      <pubDate>Tue, 08 Dec 2026 21:25:51 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1052352/apple-robot-homeview</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Making sense of Silicon Valley’s fears of broken web encryption</title>
-      <link>https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/</link>
-      <description>Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.</description>
-      <pubDate>Tue, 08 Dec 2026 21:20:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Цифровое управление затуханием: практическое руководство по PE4302</title>
-      <link>https://habr.com/ru/articles/1117690/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117690</link>
-      <description>Вкратце хочу сказать, что эта статья о настройке «demo board» микросхемы PE4302 и управление ею с помощью микроконтроллера stm32, к которому также подключен энкодер и lcd1602 по интерфейсу I2C. подключение ВЧ-аттенюатора от Peregrine</description>
-      <pubDate>Tue, 08 Dec 2026 20:49:38 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117690/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117690</guid>
+      <title>Как использовать AI, когда готовите тему для доклад</title>
+      <link>https://habr.com/ru/companies/garage8/articles/1117896/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117896</link>
+      <description>Привет, Хабр! Меня зовут Катя Ярадайкина, я работаю Developer Relations в Garage Eight: помогаю командам собирать программы митапов, готовить сотрудников как спикеров и находить темы для работы с аудиторией. В прошлой статье мы уже говорили о том, как найти в рабочем опыте то, что будет полезно другим, и превратить это в тему для доклада. В этот раз расскажу, какие задачи при подготовке доклада можно отдать AI. Читать далее</description>
+      <pubDate>Wed, 09 Dec 2026 09:51:44 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/garage8/articles/1117896/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117896</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Промпты с точки зрения математики</title>
-      <link>https://habr.com/ru/articles/1117688/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117688</link>
-      <description>Как теория вероятностей, теория информации, теория вычислений и оптимизация объясняют работу промптов в больших языковых моделях. Под каждой формулой расшифрованы обозначения; термины собраны в глоссарии в конце документа. Собирал для себя, дабы лучше разобраться в некоторых вещех. Читать далее</description>
-      <pubDate>Tue, 08 Dec 2026 20:49:08 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117688/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117688</guid>
+      <title>Минцифры разрабатывает генсхему размещения центров обработки данных в России</title>
+      <link>https://habr.com/ru/articles/1117894/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117894</link>
+      <description>Минцифры РФ разрабатывает генеральную схему развития центров обработки данных (ЦОД), сообщил глава министерства Максут Шадаев. Деталей он не уточнил. Читать далее</description>
+      <pubDate>Wed, 09 Dec 2026 09:47:11 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117894/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117894</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>«Яндекс» добавит в «Поиск» фильтр по любимым изданиям</title>
+      <link>https://habr.com/ru/articles/1117884/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117884</link>
+      <description>«Яндекс» запустит инструмент выбора «Любимых источников» в «Поиске». Пользователи смогут сохранять сайты изданий, которые предпочитают читать, и при поиске информации о событиях включать фильтр по выбранным источникам. С его помощью пользователи смогут по своему желанию оставить результаты поиска только по выбранным сайтам, рассказали Хабру в пресс‑службе компании. Читать далее</description>
+      <pubDate>Wed, 09 Dec 2026 09:38:59 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117884/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117884</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Почему 100% на синтетике не пускают LLM-классификатор в релиз</title>
+      <link>https://habr.com/ru/articles/1117880/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117880</link>
+      <description>Когда языковая модель раскладывает входящий поток B2B-закупок по трем статусам – go , maybe и reject – ошибки в разные стороны стоят совсем по-разному. Лишний go отнимет у менеджера три минуты чтения, а ложный reject тихо выкинет целевой тендер из ежедневной подборки, и человек о нем даже не узнает. На таком конвейере обычная точность на десятке примеров врет дважды: уравнивает безобидный шум с потерянной сделкой и спокойно пропускает прогон на синтетике, который ни разу не видел реальных докуме</description>
+      <pubDate>Wed, 09 Dec 2026 09:36:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117880/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117880</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>opsec os: локальные нейронки в самом нутре Linux</title>
+      <link>https://habr.com/ru/articles/1117872/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117872</link>
+      <description>Прошло полгода с того момента, как я задумался над тем, чтобы создать специфическую ОС, при помощи которой я решил попытаться решить вопрос операционной безопасности пользователей, использующих ее. Сотни виртуалок, дефолтные дистрибутивы, нескучные обои, предустановленный софт, модели вида Whonix и Tails никак не давали мне ощущения, что это именно то, чего я хочу. Но чем дальше я погружался в вопрос, тем больше мои размышления отправляли меня к основам. Одно было ясно: меня интересуют Linux‑bas</description>
+      <pubDate>Wed, 09 Dec 2026 09:32:17 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117872/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117872</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Проверили свой сайт на 20 запросах в Нейро и AI Overviews: 0 ссылок из 15 ответов, и что это показало</title>
+      <link>https://habr.com/ru/articles/1117870/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117870</link>
+      <description>Недавно на созвоне клиент спросил: «А Нейро вас хоть цитирует?» Мы сказали «не знаем» — и это был честный ответ. У нас маркетинговое агентство, тема ИИ-продвижения для нас рабочая, а проверяли мы чужие сайты чаще, чем свой. Готовые сервисы отслеживания упоминаний существуют, но на старте у них две проблемы: выборка запросов там не наша, а подписка не окупается до первых результатов. Поэтому 24 ноября мы измерили себя сами, руками: 20 запросов, около часа работы, таблица. Результат получился нело</description>
+      <pubDate>Wed, 09 Dec 2026 09:31:54 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117870/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117870</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>«Я не тяну на сеньора»: проверяем эту мысль, как проверяют баг-репорт</title>
+      <link>https://habr.com/ru/articles/1117866/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117866</link>
+      <description>Я практикующий психолог и работаю онлайн с самооценкой и тревогой. Довольно часто ко мне приходят люди из IT с одной и той же мыслью, сформулированной по-разному: «меня скоро раскроют», «мне просто повезло с командой», «на собесе я их обманул(а)». В этой статье я хочу разобрать, откуда берётся это ощущение, что о нём на самом деле известно из исследований, и почему к нему полезно относиться как к баг-репорту: не верить на слово, а воспроизвести, собрать логи и проверить гипотезу. Начну с условно</description>
+      <pubDate>Wed, 09 Dec 2026 09:30:33 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117866/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117866</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Сказ о колеснице, придорожном камне и как штрафа выписывается</title>
+      <link>https://habr.com/ru/articles/1117862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117862</link>
+      <description>Здравствуй, дружок. Садись поближе. То, что я расскажу, - не совсем сказка, но и не быль: это то, что бывает меж государевыми людьми, когда они думают, что их никто не слышит. Но видать кто-то таки слушает и потом на нипонском наречии выкладывает. Что там правда, а что домысел, никому не ведомо, потому как нипонскому наречию никто в наших краях отродясь обучен не был. Расскажу я вам лучше, как мне мамка рассказывала. Владельцам колесниц читать обязательно.</description>
+      <pubDate>Wed, 09 Dec 2026 09:29:34 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117862</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Как мы пересобрали ОС гипервизора zVirt: уход с CentOS 8 Stream, отказ от LVM на системном диске и imgbase</title>
+      <link>https://habr.com/ru/companies/orion_soft/articles/1117858/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117858</link>
+      <description>С zVirt 4.5 на 5.0 не получится перейти обычным обновлением пакетов. Хосты и Менеджер управления придётся переустанавливать, а для большой инфраструктуры это заметный объём работы. Почему мы так сделали и стоит ли оно того? Мы — Александр Епихин, CTO виртуализации zVirt в Orion soft, и Екатерина Хромова, старший инженер-разработчик zVirt. Если коротко, в 5.0 мы заменили базовую ОС гипервизора, основанную на CentOS Stream 8. Поддержка этого дистрибутива закончилась ещё в мае 2024-го. Теперь узлы </description>
+      <pubDate>Wed, 09 Dec 2026 09:18:34 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/orion_soft/articles/1117858/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117858</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
