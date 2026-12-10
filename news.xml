@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:37:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:05:04 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[Перевод] Мой Один год с ИИ</title>
-      <link>https://habr.com/ru/articles/1109998/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1109998</link>
-      <description>Год назад статью The Era of AI я закончил списком того, что AI-агент может делать для разработчика: писать тесты, читать логи, объяснять легаси-код, генерировать конфиги. Двенадцать месяцев спустя этот список уже неинтересен. Агенты делают всё это каждый день, и никого это больше не впечатляет. Интересно другое — всё, что происходило вокруг кода. С тех пор я писал о том, почему архитектура важна не меньше, а больше , и о том, как организовать знания для агентов . Это были рассуждения. Эта статья</description>
-      <pubDate>Wed, 09 Dec 2026 23:22:43 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1109998/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1109998</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</link>
-      <description>OpenAI detailed new safeguards in ChatGPT to intervene in conversations that "show persistent and concerning interest in violence," including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as "indicating a potential risk of harm to others." The […]</description>
-      <pubDate>Wed, 09 Dec 2026 23:19:04 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</guid>
+      <title>The Verge’s 2026 holiday gift guide for travelers</title>
+      <link>https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026</link>
+      <description>Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously through, one […]</description>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Программирование в тумане 2</title>
-      <link>https://habr.com/ru/articles/1118174/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118174</link>
-      <description>Статья описывает системный кризис и стагнацию ИТ-индустрии как закономерный результат монополизации рынка. Автор предлагает решать проблему с азов и уповает на ИИ как помошника в борьбе с монополиями. Читать далее</description>
-      <pubDate>Wed, 09 Dec 2026 23:11:17 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1118174/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118174</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Как мы проверяли, что защита от HTTP-флуда не ломает оплату</title>
-      <link>https://habr.com/ru/articles/1118168/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118168</link>
-      <description>Мониторинг бодро сообщил, что магазин работает, а тестовый заказ все еще ждал подтверждения оплаты. Хоть у мониторинга день удался. В обычном магазине покупатель мог бы увидеть списание, пока на складе ждали бы разрешения на отгрузку. В этом опыте проверяли, может ли так случиться после включения защиты сайта. Я разберу, где остановилось подтверждение и как заметить сбой до запуска новой защиты. На стенде проверка доступности /healthz получила 200. У заказа order_test_01 остался статус pending, </description>
-      <pubDate>Wed, 09 Dec 2026 22:53:01 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1118168/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118168</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Former product chief at X launches trust infrastructure startup called Foil</title>
-      <link>https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</link>
-      <description>A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.</description>
-      <pubDate>Wed, 09 Dec 2026 22:26:39 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</guid>
+      <title>Nscale’s Anthropic data center on hold as Nvidia’s austerity bites</title>
+      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
+      <description>Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.</description>
+      <pubDate>Thu, 10 Dec 2026 14:58:02 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</title>
-      <link>https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/</link>
-      <description>Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.</description>
-      <pubDate>Wed, 09 Dec 2026 22:19:32 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/</guid>
-      <category>TechCrunch</category>
+      <title>Зашёл в реверс‑инжиниринг просто потренироваться, а в итоге написал с нуля полноценный SSH/RDP/VNC‑терминал на Rust</title>
+      <link>https://habr.com/ru/articles/1118520/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118520</link>
+      <description>Изначально писать очередной терминал я вообще не собирался. Всё началось с желания потренироваться в реверс‑инжиниринге..... открыл REA, взял первый попавшийся под руку терминальный клиент и стал ковырять его из чистого интереса. Но довольно быстро поймал себя на мысли, что занятие начинает надоедать. Такие вещи должны приносить удовольствие, а когда каждый день сам мучаешься с существующими терминалами, удовольствия от разбора чужого клиента мало — уже через день пришло простое решение бросить </description>
+      <pubDate>Thu, 10 Dec 2026 14:55:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1118520/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118520</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Dune: Part Three ends the trilogy in breathtaking form</title>
-      <link>https://www.theverge.com/entertainment/1052942/dune-part-three-review</link>
-      <description>With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is captivating about classic cinema. Dune: Part Three is […]</description>
-      <pubDate>Wed, 09 Dec 2026 22:00:00 +0000</pubDate>
-      <guid>https://www.theverge.com/entertainment/1052942/dune-part-three-review</guid>
+      <title>Интернет помнит всё: как устроена защита нашего трафика, что в ней сломается и почему чинить надо уже сейчас</title>
+      <link>https://habr.com/ru/articles/1118516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118516</link>
+      <description>Всё, что вы отправляете в интернет, зашифровано: сообщение в мессенджере, пароль от банка, фотография паспорта. Мы привыкли, что замочек в адресной строке означает «никто посторонний это не прочитает». На прошлой неделе выяснилось, что у этого замочка есть срок годности и он может оказаться короче, чем все думали. 5 декабря OpenAI и Anthropic сообщили , что нашли слабые места в математике, на которой держится защита интернета. Подробности они не раскрыли. В те же дни американские ведомства призв</description>
+      <pubDate>Thu, 10 Dec 2026 14:51:34 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1118516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118516</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>SynGX CE — больше, чем просто Ngnix: дополнительные модули и улучшения в популярном прокси от Сбертеха для всех</title>
+      <link>https://habr.com/ru/companies/sberbank/articles/1118282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118282</link>
+      <description>Меня зовут Ринат Фатхуллин, я руководитель разработки веб‑ и обратного прокси сервера Platform V SynGX на базе всем хорошо знакомого Nginx. В этой статье расскажу о нашей open source‑версии SynGX Community Edition (CE) — SynGX‑CE. Мы добавили в неё активные проверки в stream. А еще расширенные метрики (HTTP‑коды, соединения по worker, кэш/разделяемая память), slow start для upstream‑серверов в http — и другие функции, которые дополняют и расширяют возможности open source версии Nginx. Версия дос</description>
+      <pubDate>Thu, 10 Dec 2026 14:46:45 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/sberbank/articles/1118282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118282</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Динамическая устойчивость генераторов в картинках</title>
+      <link>https://habr.com/ru/articles/1118514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118514</link>
+      <description>Привет! Меня зовут Олег Гусев, я работаю на кафедре «Электрические станции» в Московском энергетическом институте (НИУ «МЭИ»). Мои коллеги накопили впечатляющий опыт в вопросах моделирования динамических процессов, и, глядя на это, появилось желание поделиться проблемами, с которыми приходится сталкиваться генераторам инженерам при работе генераторов без связи с крупной энергосистемой. Речь пойдет про генераторы мощностью около 15–30 МВт, а точнее про газотурбинные установки (ГТУ) и не только. Н</description>
+      <pubDate>Thu, 10 Dec 2026 14:45:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1118514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118514</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Компании используют на 89% больше ИИ-токенов, а платят почти столько же. Как работает парадокс Джевонса</title>
+      <link>https://habr.com/ru/companies/speshu_ai/articles/1118512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118512</link>
+      <description>С конца июля 2026 года компании в исследовании Citadel Securities и Ramp увеличили потребление ИИ-токенов на 89%. При этом общие расходы на токены почти не изменились: за тот же период средняя цена, которую бизнес платил за токен, упала на 47%. Клиенты получили почти вдвое больше за те же деньги. Для них это хорошая новость. Для компаний, которые строят дата-центры в расчёте на растущий спрос, результат неоднозначный. Читать далее</description>
+      <pubDate>Thu, 10 Dec 2026 14:44:54 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/speshu_ai/articles/1118512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118512</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Что успеет утечь, пока мы ставим патч?</title>
+      <link>https://habr.com/ru/articles/1118510/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118510</link>
+      <description>Всем привет. В начале декабря из каждого утюга понеслось, что ИИ вот-вот взломает интернет. OpenAI и Anthropic действительно сообщили, что при тестировании моделей обнаружили слабые места в некоторых криптографических методах. По их оценке, непосредственной угрозы для пользователей сейчас нет. Свои системы они ускоренно переводят на постквантовую криптографию. На Reddit спорят, стоит ли притормозить разработку ИИ или радоваться тому, что проблему нашли исследователи. А у дежурного, который тольк</description>
+      <pubDate>Thu, 10 Dec 2026 14:44:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1118510/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118510</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Занимательный искусственный интеллект. Истории, о которых редко вспоминают</title>
+      <link>https://habr.com/ru/companies/hostkey/articles/1118502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118502</link>
+      <description>Сколько воды требуется для генерации изображения, зачем первым мобильным роботам специально оборудовали коридоры и как компьютер помогал геологам искать молибден. Собрали несколько любопытных историй из научных публикаций разных лет. Читать далее</description>
+      <pubDate>Thu, 10 Dec 2026 14:35:42 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/hostkey/articles/1118502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118502</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>You can now ask Gemini for Home to remember things you might forget</title>
+      <link>https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info</link>
+      <description>The next bi-weekly update for Google Home and Gemini for Home was announced yesterday. In addition to Google expanding early access for Gemini for Home to more countries including Brazil, India, and South Korea later this month, Google Home Premium subscribers in the US can now ask Gemini to remember and recall personal details by […]</description>
+      <pubDate>Thu, 10 Dec 2026 14:33:51 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info</guid>
       <category>The Verge</category>
-    </item>
-    <item>
-      <title>Врачи описали случай гемофагоцитарного лимфогистиоцитоза после CAR-T-терапии волчанки</title>
-      <link>https://nplus1.ru/news/2026/12/10/iec-hc-after-car-t-in-lupus</link>
-      <description>Врачи описали случай гемофагоцитарного лимфогистиоцитоза после CAR-T-терапии волчанки</description>
-      <pubDate>Wed, 09 Dec 2026 22:00:00 +0000</pubDate>
-      <guid>https://nplus1.ru/news/2026/12/10/iec-hc-after-car-t-in-lupus</guid>
-      <category>N + 1 — главное издание о науке, технике и технологиях</category>
-    </item>
-    <item>
-      <title>Nvidia has reduced CEO Jensen Huang’s salary to $1</title>
-      <link>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/</link>
-      <description>In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.</description>
-      <pubDate>Wed, 09 Dec 2026 21:48:56 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Oura faces U.S. patent setback in smart ring battle with Ultrahuman</title>
-      <link>https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/</link>
-      <description>A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.</description>
-      <pubDate>Wed, 09 Dec 2026 21:43:58 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/</guid>
-      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
