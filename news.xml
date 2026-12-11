@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:05:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:33:44 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The Verge’s 2026 holiday gift guide for travelers</title>
-      <link>https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026</link>
-      <description>Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously through, one […]</description>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026</guid>
-      <category>The Verge</category>
+      <title>Приватный ИИ для клиентской поддержки: строим self-hosted хелпдеск-систему на базе FreeScout + Ollama/LM Studio</title>
+      <link>https://habr.com/ru/articles/1118726/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118726</link>
+      <description>Как объединить open source helpdesk, локальные языковые модели и ИИ-ассистентов, сохранив контроль над данными клиентов. Искусственный интеллект постепенно меняет подход к организации клиентской поддержки. ИИ-инструменты помогают быстрее отвечать на обращения, анализировать длинные переписки, составлять ответы и автоматизировать рутинные операции. Однако внедрение ИИ в службу поддержки поднимает важный вопрос: что происходит с данными клиентов, когда их обращения обрабатываются внешними ИИ-серви</description>
+      <pubDate>Fri, 11 Dec 2026 07:32:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1118726/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118726</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Nscale’s Anthropic data center on hold as Nvidia’s austerity bites</title>
-      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
-      <description>Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.</description>
-      <pubDate>Thu, 10 Dec 2026 14:58:02 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</guid>
+      <title>Умный дом на озере данных, или Как я построил Lakehouse для дачи</title>
+      <link>https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117550/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117550</link>
+      <description>Я начинающий тревожный дачник. Дом новый, это его первая зима, а отделка внутри ещё не закончена. Поэтому с первыми заморозками у меня появилась привычка: перед сном открывать приложение « Умного дома » и проверять состояние дачи. История показаний в приложении есть, но смотреть её неудобно: нужно переключаться между устройствами и открывать каждую метрику отдельно. Мне хотелось видеть ключевые показатели на одном экране, а часть из них — в динамике, как в бизнесе. И чтобы с первого взгляда было</description>
+      <pubDate>Fri, 11 Dec 2026 07:28:12 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117550/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117550</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>К SQL и Kafka добавились LLM: что прокачать бэкендеру, чтобы оставаться востребованным?</title>
+      <link>https://habr.com/ru/companies/otus/articles/1118334/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118334</link>
+      <description>На текущем проекте легко понять, чего тебе не хватает: медленный запрос виден в логах, а неудачную схему события обсудят на ревью. С рынком сложнее. Открываешь вакансии бэкендеров: в одной нужны знакомые PostgreSQL и Kafka, в другой предстоит писать сервисы для LLM-продукта. Что из этого уже стоит подтянуть, чтобы в следующий раз выбирать из большего числа команд? Мы посмотрели вакансии на Хабр Карьере и hh.ru и собрали 19 бесплатных технических разборов под задачи, которые в них встречаются. Мо</description>
+      <pubDate>Fri, 11 Dec 2026 07:04:42 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/otus/articles/1118334/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118334</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Мармеладные мишки для сладкоежек: история бренда Haribo</title>
+      <link>https://habr.com/ru/companies/onlinepatent/articles/1118724/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118724</link>
+      <description>Мармелад под маркой Haribo знают все. Сейчас это компания с миллиардным оборотом, поставляющая свою продукцию в 120 стран мира. Но начиналось все с мешка с сахаром и маленькой кухни. Рассказываем в нашей статье историю успеха королевских мишек. Читать далее</description>
+      <pubDate>Fri, 11 Dec 2026 07:02:55 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/onlinepatent/articles/1118724/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118724</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Игроки назвали Assassin’s Creed Odyssey худшей частью серии</title>
+      <link>https://habr.com/ru/articles/1118670/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118670</link>
+      <description>Поклонники серии Assassin’s Creed выбрали самую неудачную игру франшизы в голосовании профильного блогера The Hidden One. В опросе приняли участие 4108 человек, а его итоги опубликовал портал Tech4Gamers. Читать новость далее</description>
+      <pubDate>Fri, 11 Dec 2026 07:00:41 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1118670/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118670</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Как описывать объектив в промпте: тест 24, 85 и 200 мм и перевод фокуса в Gemini</title>
+      <link>https://habr.com/ru/articles/1118286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118286</link>
+      <description>В промптах для картинок и видео постоянно пишут «85mm, f/1.8», как будто модель знает оптику. Я проверил три приёма, которые в кино делаются объективом: портрет на 24 и 85 мм, сжатие перспективы на 200 мм и перевод фокуса с переднего плана на лицо. Для каждого сравнил промпт только с числом и промпт, где словами описано, что объектив делает с кадром. В статье немного физики, промпты, замеры резкости по кадрам и код, которым я их мерил. Читать дальше</description>
+      <pubDate>Fri, 11 Dec 2026 07:00:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1118286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118286</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Питомцы среди стада: как управлять ВМ декларативно, от образа до обновлений</title>
+      <link>https://habr.com/ru/companies/flant/articles/1117190/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117190</link>
+      <description>Сетевик изменил правило на межсетевом экране — а скрипт автоматизации об этом не знает и при следующем запуске всё ломает. Знакомая история? Мы собрали машину, сеть, сертификат и обновления в одну систему: один API, одни права, один веб-интерфейс, где видно состояние. В статье — готовые манифесты, шаблоны Packer и плейбуки Ansible, которые можно забрать в свой кластер. Читать далее</description>
+      <pubDate>Fri, 11 Dec 2026 06:49:41 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/flant/articles/1117190/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117190</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Безопасность ИИ-систем — 2026. Часть 3: обзор open source-инструментов для red team</title>
+      <link>https://habr.com/ru/companies/ussc/articles/1118710/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118710</link>
+      <description>В первой статье цикла мы рассмотрели нормативную базу и методологии, во второй — техники атаки на ИИ-системы, от ручных jailbreak-промптов до автоматизированных атак по схеме «LLM против LLM». Теперь переходим к инструментальной части. В этом материале разберем, какие open source-инструменты подходят для оценки защищенности LLM-систем, как они устроены, чем отличаются друг от друга и что мы узнали, применив их на практике. Характеристики инструментов соответствуют состоянию на август 2026 года. </description>
+      <pubDate>Fri, 11 Dec 2026 06:23:20 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ussc/articles/1118710/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118710</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Моддер вывел iOS 27, запущенную в виртуальной среде, на экран смартфона в GTA 6</title>
+      <link>https://habr.com/ru/articles/1118716/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118716</link>
+      <description>Разработчик под никнеймом FaZeBuns выпустил мод, который выводит iOS 27 на экран смартфона Джейсона и Лусии в GTA 6. На внутриигровом смартфоне можно открывать сайты в Safari, смотреть YouTube, запускать приложения и игры. Читать далее</description>
+      <pubDate>Fri, 11 Dec 2026 06:13:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1118716/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118716</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Ex-special forces founders raise $24.5M to bring military tactics to disasters</title>
+      <link>https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/</link>
+      <description>Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.</description>
+      <pubDate>Fri, 11 Dec 2026 06:13:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/</guid>
       <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Зашёл в реверс‑инжиниринг просто потренироваться, а в итоге написал с нуля полноценный SSH/RDP/VNC‑терминал на Rust</title>
-      <link>https://habr.com/ru/articles/1118520/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118520</link>
-      <description>Изначально писать очередной терминал я вообще не собирался. Всё началось с желания потренироваться в реверс‑инжиниринге..... открыл REA, взял первый попавшийся под руку терминальный клиент и стал ковырять его из чистого интереса. Но довольно быстро поймал себя на мысли, что занятие начинает надоедать. Такие вещи должны приносить удовольствие, а когда каждый день сам мучаешься с существующими терминалами, удовольствия от разбора чужого клиента мало — уже через день пришло простое решение бросить </description>
-      <pubDate>Thu, 10 Dec 2026 14:55:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1118520/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118520</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Интернет помнит всё: как устроена защита нашего трафика, что в ней сломается и почему чинить надо уже сейчас</title>
-      <link>https://habr.com/ru/articles/1118516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118516</link>
-      <description>Всё, что вы отправляете в интернет, зашифровано: сообщение в мессенджере, пароль от банка, фотография паспорта. Мы привыкли, что замочек в адресной строке означает «никто посторонний это не прочитает». На прошлой неделе выяснилось, что у этого замочка есть срок годности и он может оказаться короче, чем все думали. 5 декабря OpenAI и Anthropic сообщили , что нашли слабые места в математике, на которой держится защита интернета. Подробности они не раскрыли. В те же дни американские ведомства призв</description>
-      <pubDate>Thu, 10 Dec 2026 14:51:34 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1118516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118516</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>SynGX CE — больше, чем просто Ngnix: дополнительные модули и улучшения в популярном прокси от Сбертеха для всех</title>
-      <link>https://habr.com/ru/companies/sberbank/articles/1118282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118282</link>
-      <description>Меня зовут Ринат Фатхуллин, я руководитель разработки веб‑ и обратного прокси сервера Platform V SynGX на базе всем хорошо знакомого Nginx. В этой статье расскажу о нашей open source‑версии SynGX Community Edition (CE) — SynGX‑CE. Мы добавили в неё активные проверки в stream. А еще расширенные метрики (HTTP‑коды, соединения по worker, кэш/разделяемая память), slow start для upstream‑серверов в http — и другие функции, которые дополняют и расширяют возможности open source версии Nginx. Версия дос</description>
-      <pubDate>Thu, 10 Dec 2026 14:46:45 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/sberbank/articles/1118282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118282</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Динамическая устойчивость генераторов в картинках</title>
-      <link>https://habr.com/ru/articles/1118514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118514</link>
-      <description>Привет! Меня зовут Олег Гусев, я работаю на кафедре «Электрические станции» в Московском энергетическом институте (НИУ «МЭИ»). Мои коллеги накопили впечатляющий опыт в вопросах моделирования динамических процессов, и, глядя на это, появилось желание поделиться проблемами, с которыми приходится сталкиваться генераторам инженерам при работе генераторов без связи с крупной энергосистемой. Речь пойдет про генераторы мощностью около 15–30 МВт, а точнее про газотурбинные установки (ГТУ) и не только. Н</description>
-      <pubDate>Thu, 10 Dec 2026 14:45:08 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1118514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118514</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Компании используют на 89% больше ИИ-токенов, а платят почти столько же. Как работает парадокс Джевонса</title>
-      <link>https://habr.com/ru/companies/speshu_ai/articles/1118512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118512</link>
-      <description>С конца июля 2026 года компании в исследовании Citadel Securities и Ramp увеличили потребление ИИ-токенов на 89%. При этом общие расходы на токены почти не изменились: за тот же период средняя цена, которую бизнес платил за токен, упала на 47%. Клиенты получили почти вдвое больше за те же деньги. Для них это хорошая новость. Для компаний, которые строят дата-центры в расчёте на растущий спрос, результат неоднозначный. Читать далее</description>
-      <pubDate>Thu, 10 Dec 2026 14:44:54 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/speshu_ai/articles/1118512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118512</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Что успеет утечь, пока мы ставим патч?</title>
-      <link>https://habr.com/ru/articles/1118510/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118510</link>
-      <description>Всем привет. В начале декабря из каждого утюга понеслось, что ИИ вот-вот взломает интернет. OpenAI и Anthropic действительно сообщили, что при тестировании моделей обнаружили слабые места в некоторых криптографических методах. По их оценке, непосредственной угрозы для пользователей сейчас нет. Свои системы они ускоренно переводят на постквантовую криптографию. На Reddit спорят, стоит ли притормозить разработку ИИ или радоваться тому, что проблему нашли исследователи. А у дежурного, который тольк</description>
-      <pubDate>Thu, 10 Dec 2026 14:44:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1118510/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118510</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Занимательный искусственный интеллект. Истории, о которых редко вспоминают</title>
-      <link>https://habr.com/ru/companies/hostkey/articles/1118502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118502</link>
-      <description>Сколько воды требуется для генерации изображения, зачем первым мобильным роботам специально оборудовали коридоры и как компьютер помогал геологам искать молибден. Собрали несколько любопытных историй из научных публикаций разных лет. Читать далее</description>
-      <pubDate>Thu, 10 Dec 2026 14:35:42 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/hostkey/articles/1118502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118502</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>You can now ask Gemini for Home to remember things you might forget</title>
-      <link>https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info</link>
-      <description>The next bi-weekly update for Google Home and Gemini for Home was announced yesterday. In addition to Google expanding early access for Gemini for Home to more countries including Brazil, India, and South Korea later this month, Google Home Premium subscribers in the US can now ask Gemini to remember and recall personal details by […]</description>
-      <pubDate>Thu, 10 Dec 2026 14:33:51 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info</guid>
-      <category>The Verge</category>
     </item>
   </channel>
 </rss>
