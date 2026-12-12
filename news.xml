@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:12:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:35:33 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Сказ о том, как дыра жила между done и ready, или как я устроил аудит безопасности своему ИИ-раннеру</title>
-      <link>https://habr.com/ru/articles/1119148/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119148</link>
-      <description>Все тесты зелёные, линтеры молчат, а локальный ИИ-агент уже готов слить содержимое вашей рабочей папки в облако. Во второй части истории про свой ИИ-контур HARNESS разбираю пять реальных дыр, найденных на ручном аудите безопасности: как пакеты в статусах done и ready оставили сквозную утечку локальных инструментов в /cloud , почему запрещённый вызов write -инструмента сам переводил агента на внешний API и зачем закрывать дыры в идемпотентности через body_sha256 , даже если SonarQube и тесты гово</description>
-      <pubDate>Fri, 11 Dec 2026 23:33:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119148/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119148</guid>
+      <title>[Перевод] np.random.seed(42) в научных данных: прочесал 8 млн статей, детектор отметил 419</title>
+      <link>https://habr.com/ru/articles/1119280/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119280</link>
+      <description>Анонимный комментатор на PubPeer заметил, что координаты x точек на графике из статьи в Nature Biomedical Engineering повторяют вывод NumPy после np.random.seed(42) с точностью до трёх знаков после запятой. Дэн Элтон из Metascience Observatory превратил эту находку в метод: сравнил последовательности популярных генераторов случайных чисел с числами из таблиц, векторных графиков и файлов с дополнительными материалами примерно восьми миллионов открытых статей из Europe PMC. Прогон на домашней RTX </description>
+      <pubDate>Sat, 12 Dec 2026 16:15:29 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119280/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119280</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Несколько недель сознания (8): Обладаю ли я самосознанием? (Или влечёт ли самоорганизация самосознание?) Карла Фристона</title>
-      <link>https://habr.com/ru/articles/1117408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117408</link>
-      <description>@avshkol до 31 декабря 2026 года планирует опубликовать (под общим тегом "Несколько недель сознания") ряд переводов наиболее интересных, классических, фундаментальных, или, наоборот, идущих с ними вразрез, статей о природе сознания. Представляю вашему вниманию довольно дерзкую статью на этот счёт (хотя несколько предыдущих тоже были дерзкими...). Карл Фристон, один из самых цитируемых нейробиологов мира, автор принципа свободной энергии, не спрашивает, как мозг порождает сознание. Он заходит с д</description>
-      <pubDate>Fri, 11 Dec 2026 23:17:47 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117408</guid>
+      <title>Диалоги о концепции 1С:ERP 2027</title>
+      <link>https://habr.com/ru/articles/1119272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119272</link>
+      <description>В июне мы опубликовали на Хабре статью «Что не вошло в концепцию прикладного решения „1С:ERP Управление предприятием“ 2026 года от УЦ №1 фирмы „1С“» . В ней рассказали, почему при подготовке курса мы остановились на процессном подходе, а подробное рассмотрение предметного мира предприятия оставили за рамками программы. По просьбам коллег мы продолжили эту тему в небольшой книге, написанной вдвоём с Галиной Ледовской, в форме профессиональных диалогов. Курс 2026 года остаётся актуальным: его не н</description>
+      <pubDate>Sat, 12 Dec 2026 16:07:34 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119272</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Google’s SynthID Detector is checking for C2PA metadata now</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
-      <description>Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]</description>
-      <pubDate>Fri, 11 Dec 2026 23:13:05 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</guid>
+      <title>Boys Noize on his tech obsessions and investing in yourself</title>
+      <link>https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire</link>
+      <description>Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]</description>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>web-search-mcp на основе DeepSeek Search API</title>
-      <link>https://habr.com/ru/articles/1119144/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119144</link>
-      <description>Локальная AI-инфраструктура редко обходится без веб-поиска: модели нужны свежие данные, а не только то, что попало в обучение. RAG закрывает часть задач, но с веб-поиском и deep search всё сложнее: мы зависим от провайдеров поисковых движков. Яндекс даёт хорошие возможности и его легко оплатить, но цены кусаются; Google, DuckDuckGo и другие стоят примерно столько же, а вот с оплатой из России возникают трудности. В этой статье мы собираем web-search-mcp : MCP-сервер, который оборачивает DeepSeek</description>
-      <pubDate>Fri, 11 Dec 2026 22:55:12 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119144/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119144</guid>
+      <title>Что делать, когда AI делает возможным всё</title>
+      <link>https://habr.com/ru/articles/1119262/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119262</link>
+      <description>Что остаётся человеку, когда AI способен не только исполнять поручения, но и предлагать цели, оценивать варианты и находить лучшие решения? Стратегию, творчество, вкус и умение ставить хорошие вопросы по очереди объявляют последней человеческой крепостью. Но странно выбирать себе жилище по такому принципу. Едва машина научится делать ещё что-нибудь стоящее, придётся снова переезжать. AI расширяет пространство возможностей, но право выбора остаётся за человеком. Читать далее</description>
+      <pubDate>Sat, 12 Dec 2026 15:46:57 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119262/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119262</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Лоскутное одеяло импортозамещения: пять операционных систем, несколько каталогов и один сисадмин</title>
-      <link>https://habr.com/ru/articles/1119142/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119142</link>
-      <description>Смешанный ИТ-парк – это не переходный период. Это состояние, в котором, похоже, нам предстоит жить ещё очень долго. Как ремонт: начали с кухни, а закончили тремя комнатами, коридором и проводом, который «как-нибудь потом уберём». С операционными системами примерно та же история. Windows ещё не ушла, российские Linux-дистрибутивы уже пришли, а Ubuntu и Debian прекрасно себя чувствуют на серверах. И всё это хозяйство нужно обслуживать, обновлять, защищать и, главное, обеспечивать пользователям дос</description>
-      <pubDate>Fri, 11 Dec 2026 22:16:39 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119142/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119142</guid>
+      <title>Разработчик наорал на Claude, а нейросеть затаила на него обиду и внесла в CLAUDE.md соответствующую запись</title>
+      <link>https://habr.com/ru/articles/1119264/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119264</link>
+      <description>Разработчик рассказал , что извинился перед Claude Code после того, как накричал на нейросеть. Оказалось, что ИИ затаил на человека обиду (записал инцидент в свой блокнотик) и даже внёс в CLAUDE.md соответствующую запись. Читать далее</description>
+      <pubDate>Sat, 12 Dec 2026 15:42:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119264/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119264</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Я написал мессенджер. А что дальше?</title>
-      <link>https://habr.com/ru/articles/1119136/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119136</link>
-      <description>Привет, хабр! 14 декабря моему проекту исполняется восемь месяцев - в общем то хочется поделиться результатами. За это время я успел несколько раз пересмотреть архитектуру, обзавестись отдельными сервисами, переписать довольно приличное количество кода, познакомиться с прекрасным миром мобильных уведомлений и, кажется, немного подвыгореть. Но сегодня я хотел бы поговорить немного о другом. В предыдущих статьях я преимущественно рассказывал про техническую сторону разработки своего проекта. Про б</description>
-      <pubDate>Fri, 11 Dec 2026 21:58:17 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119136/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119136</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>The best microSD Express card for the Switch 2 is the cheapest one you can find</title>
-      <link>https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy</link>
-      <description>Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]</description>
-      <pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy</guid>
+      <title>Why the SpaceX-Tesla merger fell apart</title>
+      <link>https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart</link>
+      <description>Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]</description>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Как я объединил память Google AntiGravity, OpenAI Codex и Claude в одну локальную базу на диске</title>
-      <link>https://habr.com/ru/articles/1119132/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119132</link>
-      <description>Два MIT-инструмента (CrossMem v1.8 и AntiGravity Features v5.6), которые объединяют поиск за 14 мс, автоматическую память проекта на 3 полках и умное сжатие контекста между Google AntiGravity, OpenAI Codex и Claude локально в SQLite. Читать далее</description>
-      <pubDate>Fri, 11 Dec 2026 21:03:33 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119132/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119132</guid>
+      <title>Разбор вопроса 4×100 из эксперимента Майкла Левина с сортировкой пузырьком</title>
+      <link>https://habr.com/ru/articles/1119248/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119248</link>
+      <description>В прошлой статье я проверял работу Чжана, Гольдштейна и Левина о «клеточной» сортировке пузырьком и закончил её открытым вопросом. Если разрезать массив из 403 элементов тремя неподвижными стенами на четыре куска по 100, индекс «отложенного вознаграждения» DG по всему массиву получается 0.444, хотя у одиночной сотни он 0.378. Элементы между кусками не переходят, каждый кусок сортируется ровно как отдельная сотня, и было непонятно, откуда берётся прибавка. Ответ нашёлся, и он проще, чем я ожидал:</description>
+      <pubDate>Sat, 12 Dec 2026 14:27:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119248/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119248</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</title>
-      <link>https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/</link>
-      <description>SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?</description>
-      <pubDate>Fri, 11 Dec 2026 20:57:05 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/</guid>
-      <category>TechCrunch</category>
+      <title>Корейское инженерное чудо — Samsung R210s. Полный анализ схемотехники телефона 2001 года</title>
+      <link>https://habr.com/ru/companies/timeweb/articles/1118998/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118998</link>
+      <description>Недавно я перебирал свою коллекцию гаджетов и наткнулся на один очень интересный экземпляр - телефон Samsung R210s, родом из 2001 года. Учитывая что я и сам в детстве ходил с кнопочниками начала нулевых, телефон меня впечатлил своим дизайном, дисплеем и весьма обширным функционалом для устройства, вышедшего 25 лет назад. Но самое интересное скрывалось у него внутри... В сегодняшней статье мы с вами узнаем, что у него скрывается под капотом, как работала прошивка и каким образом инженерам Samsung</description>
+      <pubDate>Sat, 12 Dec 2026 14:10:32 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/timeweb/articles/1118998/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118998</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Matic is making a robot with arms</title>
-      <link>https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser</link>
-      <description>The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline "A helping hand." An accompanying image reveals the robot is about the size of a […]</description>
-      <pubDate>Fri, 11 Dec 2026 20:46:00 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser</guid>
+      <title>Teenage Engineering’s KO-Amp is almost a knockout</title>
+      <link>https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review</link>
+      <description>The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the […]</description>
+      <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review</guid>
       <category>The Verge</category>
+    </item>
+    <item>
+      <title>Qwen4 вставляет иероглифы в русский текст. Нашёл причину и убрал одним параметром</title>
+      <link>https://habr.com/ru/articles/1119024/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119024</link>
+      <description>Китайские слова в ответах Qwen4 мы заметили, когда начали тестировать её непосредственно через веб-интерфейс. Никакого поиска, просто общение через API, обычной библиотечкой от OpenAI. Выглядело это так: ...опускается ниже точки росы**warmого室内空气的. Представь обычную **鞋ную коробку** (обувную). Сверьте最终的 суммы: ... Можно демонтировать без危害 | Модель на полуслове переходит на китайский, иногда на английский. Квантизация? Движок? Сначала думали как раз, что проблема в квантизации или в движке. Это</description>
+      <pubDate>Sat, 12 Dec 2026 13:58:57 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119024/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119024</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
