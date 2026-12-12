@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:33:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:12:49 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Приватный ИИ для клиентской поддержки: строим self-hosted хелпдеск-систему на базе FreeScout + Ollama/LM Studio</title>
-      <link>https://habr.com/ru/articles/1118726/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118726</link>
-      <description>Как объединить open source helpdesk, локальные языковые модели и ИИ-ассистентов, сохранив контроль над данными клиентов. Искусственный интеллект постепенно меняет подход к организации клиентской поддержки. ИИ-инструменты помогают быстрее отвечать на обращения, анализировать длинные переписки, составлять ответы и автоматизировать рутинные операции. Однако внедрение ИИ в службу поддержки поднимает важный вопрос: что происходит с данными клиентов, когда их обращения обрабатываются внешними ИИ-серви</description>
-      <pubDate>Fri, 11 Dec 2026 07:32:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1118726/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118726</guid>
+      <title>Сказ о том, как дыра жила между done и ready, или как я устроил аудит безопасности своему ИИ-раннеру</title>
+      <link>https://habr.com/ru/articles/1119148/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119148</link>
+      <description>Все тесты зелёные, линтеры молчат, а локальный ИИ-агент уже готов слить содержимое вашей рабочей папки в облако. Во второй части истории про свой ИИ-контур HARNESS разбираю пять реальных дыр, найденных на ручном аудите безопасности: как пакеты в статусах done и ready оставили сквозную утечку локальных инструментов в /cloud , почему запрещённый вызов write -инструмента сам переводил агента на внешний API и зачем закрывать дыры в идемпотентности через body_sha256 , даже если SonarQube и тесты гово</description>
+      <pubDate>Fri, 11 Dec 2026 23:33:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119148/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119148</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Умный дом на озере данных, или Как я построил Lakehouse для дачи</title>
-      <link>https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117550/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117550</link>
-      <description>Я начинающий тревожный дачник. Дом новый, это его первая зима, а отделка внутри ещё не закончена. Поэтому с первыми заморозками у меня появилась привычка: перед сном открывать приложение « Умного дома » и проверять состояние дачи. История показаний в приложении есть, но смотреть её неудобно: нужно переключаться между устройствами и открывать каждую метрику отдельно. Мне хотелось видеть ключевые показатели на одном экране, а часть из них — в динамике, как в бизнесе. И чтобы с первого взгляда было</description>
-      <pubDate>Fri, 11 Dec 2026 07:28:12 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117550/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117550</guid>
+      <title>[Перевод] Несколько недель сознания (8): Обладаю ли я самосознанием? (Или влечёт ли самоорганизация самосознание?) Карла Фристона</title>
+      <link>https://habr.com/ru/articles/1117408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117408</link>
+      <description>@avshkol до 31 декабря 2026 года планирует опубликовать (под общим тегом "Несколько недель сознания") ряд переводов наиболее интересных, классических, фундаментальных, или, наоборот, идущих с ними вразрез, статей о природе сознания. Представляю вашему вниманию довольно дерзкую статью на этот счёт (хотя несколько предыдущих тоже были дерзкими...). Карл Фристон, один из самых цитируемых нейробиологов мира, автор принципа свободной энергии, не спрашивает, как мозг порождает сознание. Он заходит с д</description>
+      <pubDate>Fri, 11 Dec 2026 23:17:47 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1117408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117408</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>К SQL и Kafka добавились LLM: что прокачать бэкендеру, чтобы оставаться востребованным?</title>
-      <link>https://habr.com/ru/companies/otus/articles/1118334/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118334</link>
-      <description>На текущем проекте легко понять, чего тебе не хватает: медленный запрос виден в логах, а неудачную схему события обсудят на ревью. С рынком сложнее. Открываешь вакансии бэкендеров: в одной нужны знакомые PostgreSQL и Kafka, в другой предстоит писать сервисы для LLM-продукта. Что из этого уже стоит подтянуть, чтобы в следующий раз выбирать из большего числа команд? Мы посмотрели вакансии на Хабр Карьере и hh.ru и собрали 19 бесплатных технических разборов под задачи, которые в них встречаются. Мо</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:42 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/otus/articles/1118334/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118334</guid>
+      <title>Google’s SynthID Detector is checking for C2PA metadata now</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
+      <description>Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]</description>
+      <pubDate>Fri, 11 Dec 2026 23:13:05 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>web-search-mcp на основе DeepSeek Search API</title>
+      <link>https://habr.com/ru/articles/1119144/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119144</link>
+      <description>Локальная AI-инфраструктура редко обходится без веб-поиска: модели нужны свежие данные, а не только то, что попало в обучение. RAG закрывает часть задач, но с веб-поиском и deep search всё сложнее: мы зависим от провайдеров поисковых движков. Яндекс даёт хорошие возможности и его легко оплатить, но цены кусаются; Google, DuckDuckGo и другие стоят примерно столько же, а вот с оплатой из России возникают трудности. В этой статье мы собираем web-search-mcp : MCP-сервер, который оборачивает DeepSeek</description>
+      <pubDate>Fri, 11 Dec 2026 22:55:12 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119144/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119144</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Мармеладные мишки для сладкоежек: история бренда Haribo</title>
-      <link>https://habr.com/ru/companies/onlinepatent/articles/1118724/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118724</link>
-      <description>Мармелад под маркой Haribo знают все. Сейчас это компания с миллиардным оборотом, поставляющая свою продукцию в 120 стран мира. Но начиналось все с мешка с сахаром и маленькой кухни. Рассказываем в нашей статье историю успеха королевских мишек. Читать далее</description>
-      <pubDate>Fri, 11 Dec 2026 07:02:55 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/onlinepatent/articles/1118724/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118724</guid>
+      <title>Лоскутное одеяло импортозамещения: пять операционных систем, несколько каталогов и один сисадмин</title>
+      <link>https://habr.com/ru/articles/1119142/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119142</link>
+      <description>Смешанный ИТ-парк – это не переходный период. Это состояние, в котором, похоже, нам предстоит жить ещё очень долго. Как ремонт: начали с кухни, а закончили тремя комнатами, коридором и проводом, который «как-нибудь потом уберём». С операционными системами примерно та же история. Windows ещё не ушла, российские Linux-дистрибутивы уже пришли, а Ubuntu и Debian прекрасно себя чувствуют на серверах. И всё это хозяйство нужно обслуживать, обновлять, защищать и, главное, обеспечивать пользователям дос</description>
+      <pubDate>Fri, 11 Dec 2026 22:16:39 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119142/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119142</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Игроки назвали Assassin’s Creed Odyssey худшей частью серии</title>
-      <link>https://habr.com/ru/articles/1118670/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118670</link>
-      <description>Поклонники серии Assassin’s Creed выбрали самую неудачную игру франшизы в голосовании профильного блогера The Hidden One. В опросе приняли участие 4108 человек, а его итоги опубликовал портал Tech4Gamers. Читать новость далее</description>
-      <pubDate>Fri, 11 Dec 2026 07:00:41 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1118670/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118670</guid>
+      <title>Я написал мессенджер. А что дальше?</title>
+      <link>https://habr.com/ru/articles/1119136/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119136</link>
+      <description>Привет, хабр! 14 декабря моему проекту исполняется восемь месяцев - в общем то хочется поделиться результатами. За это время я успел несколько раз пересмотреть архитектуру, обзавестись отдельными сервисами, переписать довольно приличное количество кода, познакомиться с прекрасным миром мобильных уведомлений и, кажется, немного подвыгореть. Но сегодня я хотел бы поговорить немного о другом. В предыдущих статьях я преимущественно рассказывал про техническую сторону разработки своего проекта. Про б</description>
+      <pubDate>Fri, 11 Dec 2026 21:58:17 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119136/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119136</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как описывать объектив в промпте: тест 24, 85 и 200 мм и перевод фокуса в Gemini</title>
-      <link>https://habr.com/ru/articles/1118286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118286</link>
-      <description>В промптах для картинок и видео постоянно пишут «85mm, f/1.8», как будто модель знает оптику. Я проверил три приёма, которые в кино делаются объективом: портрет на 24 и 85 мм, сжатие перспективы на 200 мм и перевод фокуса с переднего плана на лицо. Для каждого сравнил промпт только с числом и промпт, где словами описано, что объектив делает с кадром. В статье немного физики, промпты, замеры резкости по кадрам и код, которым я их мерил. Читать дальше</description>
-      <pubDate>Fri, 11 Dec 2026 07:00:10 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1118286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118286</guid>
+      <title>The best microSD Express card for the Switch 2 is the cheapest one you can find</title>
+      <link>https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy</link>
+      <description>Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]</description>
+      <pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Как я объединил память Google AntiGravity, OpenAI Codex и Claude в одну локальную базу на диске</title>
+      <link>https://habr.com/ru/articles/1119132/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119132</link>
+      <description>Два MIT-инструмента (CrossMem v1.8 и AntiGravity Features v5.6), которые объединяют поиск за 14 мс, автоматическую память проекта на 3 полках и умное сжатие контекста между Google AntiGravity, OpenAI Codex и Claude локально в SQLite. Читать далее</description>
+      <pubDate>Fri, 11 Dec 2026 21:03:33 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119132/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119132</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Питомцы среди стада: как управлять ВМ декларативно, от образа до обновлений</title>
-      <link>https://habr.com/ru/companies/flant/articles/1117190/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117190</link>
-      <description>Сетевик изменил правило на межсетевом экране — а скрипт автоматизации об этом не знает и при следующем запуске всё ломает. Знакомая история? Мы собрали машину, сеть, сертификат и обновления в одну систему: один API, одни права, один веб-интерфейс, где видно состояние. В статье — готовые манифесты, шаблоны Packer и плейбуки Ansible, которые можно забрать в свой кластер. Читать далее</description>
-      <pubDate>Fri, 11 Dec 2026 06:49:41 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/flant/articles/1117190/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117190</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Безопасность ИИ-систем — 2026. Часть 3: обзор open source-инструментов для red team</title>
-      <link>https://habr.com/ru/companies/ussc/articles/1118710/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118710</link>
-      <description>В первой статье цикла мы рассмотрели нормативную базу и методологии, во второй — техники атаки на ИИ-системы, от ручных jailbreak-промптов до автоматизированных атак по схеме «LLM против LLM». Теперь переходим к инструментальной части. В этом материале разберем, какие open source-инструменты подходят для оценки защищенности LLM-систем, как они устроены, чем отличаются друг от друга и что мы узнали, применив их на практике. Характеристики инструментов соответствуют состоянию на август 2026 года. </description>
-      <pubDate>Fri, 11 Dec 2026 06:23:20 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ussc/articles/1118710/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118710</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Моддер вывел iOS 27, запущенную в виртуальной среде, на экран смартфона в GTA 6</title>
-      <link>https://habr.com/ru/articles/1118716/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118716</link>
-      <description>Разработчик под никнеймом FaZeBuns выпустил мод, который выводит iOS 27 на экран смартфона Джейсона и Лусии в GTA 6. На внутриигровом смартфоне можно открывать сайты в Safari, смотреть YouTube, запускать приложения и игры. Читать далее</description>
-      <pubDate>Fri, 11 Dec 2026 06:13:10 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1118716/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118716</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Ex-special forces founders raise $24.5M to bring military tactics to disasters</title>
-      <link>https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/</link>
-      <description>Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.</description>
-      <pubDate>Fri, 11 Dec 2026 06:13:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/</guid>
+      <title>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</title>
+      <link>https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/</link>
+      <description>SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?</description>
+      <pubDate>Fri, 11 Dec 2026 20:57:05 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/</guid>
       <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Matic is making a robot with arms</title>
+      <link>https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser</link>
+      <description>The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline "A helping hand." An accompanying image reveals the robot is about the size of a […]</description>
+      <pubDate>Fri, 11 Dec 2026 20:46:00 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser</guid>
+      <category>The Verge</category>
     </item>
   </channel>
 </rss>
