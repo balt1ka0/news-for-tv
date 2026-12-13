@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:45:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:38:34 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Пересобрал llama.cpp на том же Xeon без AVX-512 и AMX — в генерации Qwen3 1.7B вместо Q4_0 первым стал Q2_K</title>
-      <link>https://habr.com/ru/articles/1119388/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119388</link>
-      <description>Я хотел ответить на простой вопрос: какой GGUF-файл Qwen3-1.7B брать для llama.cpp на дешёвом VPS с двумя ядрами и 2 ГБ памяти. Собрал llama.cpp v1.1.1 из тега, ограничил контейнер квотой в два CPU и 2 ГБ и прогнал llama-bench -t 2 по файлам unsloth. Первый замер дал понятного лидера: Q4_0 генерировал 23,2 токена в секунду, остальные четыре файла (Q2_K, Q3_K_M, Q4_K_M, Q8_0) — по 16–18. Сервер — Xeon Gold 5412U с AMX, и llama.cpp кладёт веса Q4_0 в отдельный AMX-буфер. В повторном прогоне Q4_0 с</description>
-      <pubDate>Sun, 13 Dec 2026 06:16:13 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119388/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119388</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Чему учиться, чтобы не соревноваться с роботом</title>
-      <link>https://habr.com/ru/articles/1119384/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119384</link>
-      <description>Недавно я поймал себя на странном ощущении. Я сидел перед экраном, смотрел, как нейросеть за десять секунд собирает структуру сложного текста, на которую у меня раньше ушло бы полдня, и думал: а чему мне вообще теперь учиться? Информационное поле вокруг буквально гудит от советов: «осваивайте промпт-инжиниринг», «учитесь работать с ИИ», «используйте нейросети для саморазвития». И вроде бы всё логично. Но чем больше я об этом думаю, тем чаще вспоминаю простую деревенскую метафору: если у тебя во </description>
-      <pubDate>Sun, 13 Dec 2026 05:49:02 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119384/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119384</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>От умножения матриц до гипотезы Римана: что OpenAI выложила 12 декабря</title>
-      <link>https://habr.com/ru/articles/1119382/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119382</link>
-      <description>Числа e и π трансцендентны. Но может ли между ними существовать полиномиальное соотношение? 12 декабря OpenAI выложила 12 работ, в том числе заявленные доказательства гипотез Шануэля, abc и расширенной гипотезы Римана. Разбираем, как метод из теории сложности оказался в теории чисел и какие именно утверждения проверяет Lean. Читать разбор</description>
-      <pubDate>Sun, 13 Dec 2026 05:22:50 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119382/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119382</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Epic Games выпустила Unreal Engine 5.9 с AI‑агентами в редакторе и разрешила публиковать форки</title>
-      <link>https://habr.com/ru/articles/1119380/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119380</link>
-      <description>Epic Games выпустила игровой движок Unreal Engine 5.9. Обновление расширяет возможности AI‑агентов в редакторе, добавляет функции для генерации графики и анимаций. Вместе с этим компания разрешила распространять форки движка. Читать далее</description>
-      <pubDate>Sun, 13 Dec 2026 05:09:29 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119380/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119380</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Быть забытым хуже, чем нелюбимым: что нужно Pascal, чтобы его выбирали для новых проектов</title>
-      <link>https://habr.com/ru/articles/1119298/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119298</link>
-      <description>2 декабря 2026 года RemObjects опубликовала транскрипт доклада «What Could Object Pascal Look Like in 2030?». Его прочитал на немецкой конференции EKON Дэйв Миллингтон, который в RemObjects работает над компилятором Oxygene. Привожу здесь обзор доклада с некоторыми моими комментариями. Читать далее</description>
-      <pubDate>Sun, 13 Dec 2026 04:01:49 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119298/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119298</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Как в мой открытый телесуфлёр за неделю пришли 12 контрибьюторов</title>
-      <link>https://habr.com/ru/articles/1119378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119378</link>
-      <description>Я делаю Суфлёр, телесуфлёр для Android под лицензией GPL-3.0. Он распознаёт речь на телефоне и прокручивает сценарий поверх камеры, инсты, тиктока и других приложений. С 5 по 11 декабря в проект прислали реквесто 12 новых авторов, а за два месяца до этого их было трое. Что я поменял в репозитории и как бот оставил двух человек без ответа? Как пришли 12 авторов</description>
-      <pubDate>Sun, 13 Dec 2026 03:04:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119378</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Zephyr RTOS: Разработка системы захвата, отображения и передачи видеопотока</title>
-      <link>https://habr.com/ru/articles/1119374/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119374</link>
-      <description>В начале этого года я поставил перед собой задачу научиться работать с видеопотоком на микроконтроллерах. Если быть точнее, мне хотелось реализовать систему, которая могла бы захватывать видеокадры с камеры, выводить их на дисплей и одновременно передавать по локальной сети. Кроме того, я планировал применять к каждому отдельному кадру различные алгоритмы компьютерного зрения, в том числе нейронные сети с различными архитектурами, но об этом в следующих статьях. При разработке подобной системы б</description>
-      <pubDate>Sun, 13 Dec 2026 02:31:01 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119374/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119374</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Создаем компактный девайс для ESP32 Marauder</title>
-      <link>https://habr.com/ru/articles/1119368/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119368</link>
-      <description>На глаза постоянно попадались ремешки от эпл вотчей, которые я использовал в одном из недавних проектов. И вот 2 идеи скрестились. Собрать компактный тулз в форме часов, чтобы носить на руке и использовать не вызывая подозрения окружающих. Готовый проект ESP32 Marauder вполне устроил меня своим функционалом (для начала во всяком случае). Осталось собрать железку. Для желающих повторить- исходники прилагаются. Любителей анализировать мелкие опечатки и знаки препинаний- идите лесом, даже не открыв</description>
-      <pubDate>Sun, 13 Dec 2026 02:08:47 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119368/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119368</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party</title>
-      <link>https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/</link>
-      <description>Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.</description>
-      <pubDate>Sat, 12 Dec 2026 22:10:44 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/</guid>
+      <title>In 2027, Apple could launch smart glasses and so many iPhones</title>
+      <link>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</link>
+      <description>Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.</description>
+      <pubDate>Sun, 13 Dec 2026 21:51:05 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Google may have paused its work with data labeling startup Mercor</title>
-      <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
-      <description>The news is ostensibly unrelated to accusations about Mercor's business in China.</description>
-      <pubDate>Sat, 12 Dec 2026 20:50:56 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</guid>
+      <title>[Перевод] STARKs, Глава 1: Доказательства через полиномы (перевод)</title>
+      <link>https://habr.com/ru/articles/1116698/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116698</link>
+      <description>В связи с развернувшейся в последнее время дискуссией о квантовой угрозе, взломе существующих эллиптических кривых и постквантовом шифровании, решил перевести цикл статей Виталика Бутерина, посвящённый zk‑STARKs — более простым и устойчивым к атакам с использованием квантового компьютера криптографическим примитивам, аналогичным zk‑SNARKs, про которые ранее на Хабре @AgentRX уже публиковал хороший перевод цикла статей Бутерина: I , II , III , IV , V , VI . Надеюсь множество людей уже слышало о z</description>
+      <pubDate>Sun, 13 Dec 2026 21:03:57 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116698/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116698</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>«Уголь жжём тоннами, а холодно»: инженер против ИИ на двух реальных задачах по отоплению</title>
+      <link>https://habr.com/ru/articles/1119620/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119620</link>
+      <description>На Хабре всё чаще появляются статьи о том, как люди без опыта в программировании с помощью нейросетей пишут калькуляторы, сервисы и прочие полезные штуки. Недавно я скинул одну такую статью ( вот эту ) своему другу Максу, инженеру, который в своё время был главным инженером на заводе и немало повозился с отоплением. Его реакция была ожидаемой: «Да всё это фигня. Считать с ИИ отопление по маркам и типам радиаторов — абсолютная хрень. Надо чуйку по месту иметь». Спор быстро перешёл в практическую </description>
+      <pubDate>Sun, 13 Dec 2026 21:01:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119620/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119620</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Ответ на статью «Ролевая трансформация IT‑команд под влиянием ИИ»</title>
+      <link>https://habr.com/ru/companies/aenix/articles/1119614/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119614</link>
+      <description>Мой бывший коллега и один из очень немногих менеджеров, чье мнение мне по-настоящему важно, Сергей Гончарук, недавно написал статью “ Ролевая трансформация IT-команд под влиянием ИИ ”. Меня самого эта тема тоже давно интересует, так что я решил ответить на его статью отдельным небольшим материалом. На мой взгляд, основные проблемы лежат не в том, где брать джунов, как выращивать новые кадры и в кого трансформировать текущих инженеров, тут всё как раз более-менее понятно. Посмотреть можно на моде</description>
+      <pubDate>Sun, 13 Dec 2026 20:32:01 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/aenix/articles/1119614/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119614</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Justice made more music for GTA VI than the rest of their albums combined</title>
+      <link>https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview</link>
+      <description>Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]</description>
+      <pubDate>Sun, 13 Dec 2026 19:43:13 +0000</pubDate>
+      <guid>https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Claude users’ biggest request is AI safety</title>
+      <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
+      <description>Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.</description>
+      <pubDate>Sun, 13 Dec 2026 19:33:17 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</guid>
       <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Когда тебя нет. Феномен mind blanking</title>
+      <link>https://habr.com/ru/articles/1119598/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119598</link>
+      <description>Я мыслю, следовательно существую. Рене Декарт Вазы делают из глины, но мы пользуемся пустотой в вазе. Вот это польза бытия и небытия. Лао-цзы Каждый из нас натыкался в сети на хор голосов, взывающих к осознанности. Быть в моменте, ощущать себя, жить осознанно. Но что, если эта осознанность – не данность, а случайность? Что, если мы куда больше времени проводим в бессознательном состоянии? И, что самое интересное, этих бессознательных состояний не одно, а целая плеяда? И сон – это лишь малая част</description>
+      <pubDate>Sun, 13 Dec 2026 19:22:26 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119598/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119598</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>На что способна расцензуренная AI ОПГ?</title>
+      <link>https://habr.com/ru/articles/1119590/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119590</link>
+      <description>В прошлый раз я собирал умную штуку, которая умеет круглосуточно заниматься поиском и эксплуатацией извне уязвимостей чужих систем и после тех экспериментов я остался со слегка гнетущим внутри ощущением. Но спустя некоторое время руки снова зачесались совместить треш и угар с тяжелой AI-инженерией. Очередную безотказную пентестилку или сканер делать уже не хотелось — это вопрос решенный, поэтому я решил тестировать не код, а выйти в реальный мир и тестировать целиком умные процессы, сложные сист</description>
+      <pubDate>Sun, 13 Dec 2026 18:49:24 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119590/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119590</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’</title>
+      <link>https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/</link>
+      <description>A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.</description>
+      <pubDate>Sun, 13 Dec 2026 18:46:34 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Вавилон, Армагеддон и регистр zmm0: как мы впихнули Теорию Всего в AVX-512 (и чуть не спалили питание)</title>
+      <link>https://habr.com/ru/articles/1119584/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119584</link>
+      <description>Каждый уважающий себя разработчик рано или поздно устает перекладывать JSON-ы и начинает писать свою Теорию Всего. Обычно на этом этапе люди открывают Jupyter Notebook, импортируют numpy, рисуют пару кривых графиков и уходят пить смузи. Мы решили, что это путь слабых. Настоящая физика Вселенной должна считаться в лоб — на голом металле, в 32-битной целочисленной мясорубке, с выравниванием по 64 байта и молитвами богам троттлинга Intel. Так появился проект «Babylon !i Armageddon» — симулятор миро</description>
+      <pubDate>Sun, 13 Dec 2026 18:20:14 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119584/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119584</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
