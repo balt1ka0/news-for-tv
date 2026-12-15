@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:30:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:19:32 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>PHP теперь в GigaIDE: Composer, Laravel и тесты в одном окне</title>
-      <link>https://habr.com/ru/companies/sberbank/articles/1118362/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118362</link>
-      <description>В одном репозитории могут соседствовать Java-сервисы, интерфейс на React, SQL-миграции и PHP-приложение. У PHP-части — свои зависимости, тесты и маршруты Laravel. Для неё часто приходится открывать отдельную IDE. Мы продолжаем расширять GigaIDE: после C# , Go , Rust , C/C++ и Ruby добавили поддержку PHP . Плагин PHP объединяет редактор, Composer, запуск, PHPUnit/Pest, Laravel и интеграцию с Xdebug в одном окне вместе с другими языками, фреймворками и инструментами. PHP появился для GigaIDE 2026.</description>
-      <pubDate>Mon, 14 Dec 2026 10:22:19 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/sberbank/articles/1118362/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118362</guid>
+      <title>Оптимизация облака на OpenStack. Часть 1: Ресурсы облачной виртуальной машины</title>
+      <link>https://habr.com/ru/companies/first/articles/1120160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120160</link>
+      <description>В 2020 году команда FirstVDS запустила облачную платформу CLO . О ней мы уже писали на Хабре . За шесть лет мы набили немало шишек в продакшне и учли этот опыт, когда в сентябре 2026 года запускали обновленное облако . В серии статей мы хотим поделиться этим опытом и на конкретном примере покажем, как виртуальные машины используют ресурсы физических серверов. Это поможет понять, как устройство платформы связано с производительностью и стабильностью ВМ под нагрузкой. В серии мы обсудим следующие </description>
+      <pubDate>Tue, 15 Dec 2026 08:15:16 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/first/articles/1120160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120160</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Почему регулярки — отличный способ определить саботаж модели: разбираем NERFAudit</title>
-      <link>https://habr.com/ru/articles/1119804/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119804</link>
-      <description>Подозреваете своего AI-агента в саботаже? Начните ругаться на русском, правильно называйте тесты и не путайте fake data с mock data — и ваш агент будет работать идеально. Если верить парню из твиттера с NERFAudit. Читать далее</description>
-      <pubDate>Mon, 14 Dec 2026 10:21:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119804/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119804</guid>
+      <title>Один из крупнейших радиотелескопов в истории предлагают построить, стреляя гарпунами в лунный кратер</title>
+      <link>https://habr.com/ru/articles/1120082/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120082</link>
+      <description>Команда одного из ведущих кандидатов в радиотелескопы на обратной стороне Луны, проекта Lunar Crater Radio Telescope (LCRT), недавно выложила на arXiv для всеобщего ознакомления свой внушительный 173-страничный отчёт о втором этапе программы NASA Innovative Advanced Concepts (NIAC). Космологи считают, что в эпоху космических тёмных веков, начавшуюся примерно через 380 000 лет после Большого взрыва и продолжавшуюся сотни миллионов лет до появления первых звёзд, существовали лишь гигантские облака</description>
+      <pubDate>Tue, 15 Dec 2026 08:12:15 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120082/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120082</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Спасаем колени: зачем мы выносим сетевые запросы из стора в отдельные сервисы</title>
-      <link>https://habr.com/ru/companies/tochka/articles/1112136/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112136</link>
-      <description>В современной фронтенд-разработке на стыке фронтенда и бэкенда легко развести хаос. Прятать сетевые запросы (Axios, Fetch) напрямую внутри сторов или UI-компонентов — плохая идея. Сегодня мы посмотрим вдаль и увидим альтернативные способы сходить за данными. Читать далее</description>
-      <pubDate>Mon, 14 Dec 2026 10:15:27 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/tochka/articles/1112136/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112136</guid>
+      <title>Полевое тестирование базовых станций: как мы проверяем то, чего не видно в лаборатории</title>
+      <link>https://habr.com/ru/companies/yadro/articles/1119724/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119724</link>
+      <description>Привет, Хабр! Меня зовут Сергей Корнилов, я ведущий инженер по тестированию в YADRO. В оптимизации мобильных сетей я уже 21 год. За это время успел познакомиться с оборудованием Nokia, Huawei, Ericsson, а сейчас работаю с базовыми станциями YADRO и отвечаю за их полевое тестирование. Эта статья — финальная часть цикла о производстве базовых станций в YADRO . В предыдущих публикациях мои коллеги рассказывали о разработке антенн, радиомодулей (RU) и системных модулей обработки (BBU), а сегодня раз</description>
+      <pubDate>Tue, 15 Dec 2026 08:10:20 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/yadro/articles/1119724/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119724</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Несколько недель сознания (10): Почему в XXI веке может случиться новая «зима сознания»</title>
-      <link>https://habr.com/ru/articles/1117662/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117662</link>
-      <description>@avshkol до 31 декабря 2026 года планирует опубликовать (под общим тегом "Несколько недель сознания") ряд переводов наиболее интересных, классических, фундаментальных, или, наоборот, идущих с ними вразрез, статей о природе сознания. Сегодня мы публикуем интервью с восходящей звездой в исследовании сознания, нейробиологом Эриком Холом о будущем исследований сознания. Если кратко: мы, глядя на LLM, можем увлечься интеллектом, но потерять интерес к сознанию... И это будет новой зимой сознания (одна</description>
-      <pubDate>Mon, 14 Dec 2026 10:07:38 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1117662/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117662</guid>
+      <title>[Перевод] Понимание внутреннего устройства React</title>
+      <link>https://habr.com/ru/companies/timeweb/articles/1111016/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1111016</link>
+      <description>Большинство учит React через хуки. useState , useEffect , useMemo и список правил, которым нужно слепо следовать. Но штука в том, что React не про хуки. Хуки — только поверхность, часть, с которой мы взаимодействуем. Поэтому забудьте о них на время. Под «капотом», React — это планировщик (scheduler). Он решает, что рендерить, когда рендерить и что может подождать. Он «общается» с браузером, делит работу на мелкие части (chunks) и приостанавливает выполнение задачи, когда появляется что-то более </description>
+      <pubDate>Tue, 15 Dec 2026 08:05:15 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/timeweb/articles/1111016/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1111016</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Что общего у ИИ-подписки и абонемента в фитнес-клуб. Экономика токенов — часть 2</title>
-      <link>https://habr.com/ru/companies/hexlet/articles/1119798/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119798</link>
-      <description>Представьте себе фитнес-клуб, где вместо вас заниматься ходит робот. Он не устает, не пропускает тренировку из-за работы и может провести в зале весь день. Что будет с экономикой клуба, если таких роботов станет много, а абонемент для них стоит столько же, сколько для остальных? В 2006 году экономисты Стефано ДеллаВинья и Ульрике Мальмендир опубликовали в American Economic Review исследование Paying Not to Go to the Gym . За три года они собрали данные о посещении трех американских клубов — всег</description>
-      <pubDate>Mon, 14 Dec 2026 10:05:04 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/hexlet/articles/1119798/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119798</guid>
+      <title>Viridian-8B: современная архитектура локальных LLM-моделей</title>
+      <link>https://habr.com/ru/companies/sberbank/articles/1112484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112484</link>
+      <description>Привет, Хабр! Сегодня мы выкладываем preview-версию полностью открытой локальной LLM — Viridian-8B , которая превосходит по основным бенчмаркам открытые модели схожего размера и токен-бюджета и по отдельным показателям сравнима с более крупными и дорогими моделями. Мы выкладываем в открытый доступ pretrain-, midtrain- и SFT-чекпоинты модели, flash-версию с разреженным вниманием, рецепты обучения с нуля на полностью открытых данных, код инференса для Transformers и vLLM, а также фреймворк для изм</description>
+      <pubDate>Tue, 15 Dec 2026 07:55:17 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/sberbank/articles/1112484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112484</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>«Экзокостюм» разработчика: как мы переносим мобильные виджеты в BDUI с помощью ИИ‑агентов</title>
-      <link>https://habr.com/ru/companies/yandex/articles/1118376/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118376</link>
-      <description>При переносе мобильных виджетов приходится снова и снова проходить один и тот же путь — от разбора старого кода до проверки на двух платформах. В Яндекс Еде нам предстояло перевести около 100 виджетов с нативной реализации на Backend‑Driven UI (BDUI). Так мы хотели унифицировать разработку интерфейсов, сократить дублирование между iOS и Android и быстрее доставлять изменения пользователям. Для каждого виджета нужно разобраться в поведении на обеих платформах, сопоставить его с дизайном, восстано</description>
-      <pubDate>Mon, 14 Dec 2026 10:04:21 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/yandex/articles/1118376/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118376</guid>
+      <title>Эксперты назвали риски введения лимита на зарубежный интернет‑трафик</title>
+      <link>https://habr.com/ru/articles/1120210/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120210</link>
+      <description>Минцифры планирует обязать взимать плату за зарубежный трафик выше лимита. Документ предполагает, что Минцифры получит право ограничивать такой трафик для российских интернет‑пользователей сверх определённого лимита, размер которого ещё предстоит установить. Обсуждается введение лимита 50 ГБ международного трафика на мобильных сетях всех стандартов. Ещё одной мерой борьбы с нелегальным трафиком станет выделение субсидий Роскомнадзору для системы фильтрации интернета и блокировки запрещённых ресу</description>
+      <pubDate>Tue, 15 Dec 2026 07:50:50 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120210/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120210</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Устаревшая запись хуже пустой базы: как AI Council проверяет свои знания по коду</title>
-      <link>https://habr.com/ru/articles/1119794/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119794</link>
-      <description>Мы разрабатываем AI Council, память о проекте для ИИ-агентов. Его задача — приносить модели знания о проекте, которых нет в коде: решения команды, её правила, историю. С ними модель работает лучше . Но модель повторяет то, что ей принесли, и правду, и то, что давно перестало ею быть. Если знание плохое, мы портим результат. Так случилось и у нас самих. Мы работаем с агентом в Claude Code, и однажды он помогал проектировать хранилище телеметрии. Агент сказал, что нельзя надёжно понять, из какой с</description>
-      <pubDate>Mon, 14 Dec 2026 09:58:50 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119794/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119794</guid>
+      <title>Петля самоулучшения: почему рекурсия стала главным драйвером эволюции ИИ</title>
+      <link>https://habr.com/ru/companies/bothub/articles/1120204/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120204</link>
+      <description>18 ноября 2026 года Google DeepMind выпустила Gemini 4 Neon . Модель сама по себе не сенсация, но Neon стал четвёртым релизом линейки за семь недель. Перед ним вышли Argon, Carbon (28 октября, флагман с заявленными «long-horizon» возможностями) и Hydrogen. А 29 ноября Financial Times опубликовал интервью с Кораем Кавукчуоглу, который с августа возглавляет DeepMind вместо сооснователя Демиса Хассабиса. Его объяснение ускорения — прогресс в рекурсивном самоулучшении. Модели участвуют в создании сл</description>
+      <pubDate>Tue, 15 Dec 2026 07:43:36 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/bothub/articles/1120204/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120204</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Почему мы проверяем за ИИ-агентами даже успешные эксперименты</title>
-      <link>https://habr.com/ru/companies/just_ai/articles/1119792/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119792</link>
-      <description>Привет, Хабр. Меня зовут Маша Старцева, я работаю в R&amp;D-команде Just AI. Команда ведет прикладные исследования полного цикла, от сбора данных и бенчмарков до оценки готовых моделей и обучения собственных. Сейчас ИИ-агенты участвуют в наших исследованиях по синтезу речи, извлечению сущностей и безопасности LLM. За время работы с агентами мы прошли путь от копирования сниппетов из чата до процесса, в котором агент сам разворачивает окружение, запускает сетки экспериментов и публикует отчеты в Conf</description>
-      <pubDate>Mon, 14 Dec 2026 09:55:56 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/just_ai/articles/1119792/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119792</guid>
+      <title>Код превращается в перфокарты. Взгляд сквозь туман</title>
+      <link>https://habr.com/ru/articles/1119464/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119464</link>
+      <description>За выходные можно собрать две винды, десять офисов, пять фотошопов, три хабра - и обнаружить, что это никому не нужно. Место, где мы оказались, зовётся жо… жжöсткий “фазовый переход”, а старые схемы здесь работают на уровне “продай мне ручку”. Двадцать лет мы догоняли фреймворки, писали “Совершенный код” и жонглировали паттернами. Что же сделали нейросети? Грейдером сровняли Python, Rust и машинный код. Эпоха ремесленников завершается: знание синтаксиса и библиотек за два года превратилось в сви</description>
+      <pubDate>Tue, 15 Dec 2026 07:42:12 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119464/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119464</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Прекращайте смотреть видео и читать Хабр по старинке</title>
-      <link>https://habr.com/ru/articles/1119782/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119782</link>
-      <description>Раньше я смотрел видео по фронтенду на YouTube и сам читал статьи на Хабре. Сейчас большинство роликов и постов я уже не открываю — за меня их изучает ИИ. По-настоящему сильные статьи и авторские разборы я всё ещё смотрю и читаю сам. ИИ не заменит живую подачу, и такой контент не хочется пропускать через пересказ — он ценен именно в оригинале. Но на остальной поток тратить своё время больше нет смысла. Возможно, вам тоже пора завести персонализированного помощника, который помнит ваши интересы и</description>
-      <pubDate>Mon, 14 Dec 2026 09:48:29 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119782/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119782</guid>
+      <title>ИИ ускорил аналитику в 10–20 раз, но стратегические решения опять тормозит человек. Разбираемся, что идет не так</title>
+      <link>https://habr.com/ru/companies/ru_mts/articles/1106992/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1106992</link>
+      <description>С развитием ИИ появляется все больше исследований о том, что бутылочным горлышком в работе с ним становится сам человек. Особенно это проявляется, когда дело доходит до принятия стратегических решений. В одном из моих предыдущих материалов мы разбирали отчет Anthropic, как ИИ изменил работу внутри компании. Там агенты, которых запускали сотрудники, отработали в среднем в шесть раз больше часов, чем сами люди. При этом в интерактивных сессиях около 80% времени виртуальные сотрудники ничего не дел</description>
+      <pubDate>Tue, 15 Dec 2026 07:31:11 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ru_mts/articles/1106992/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1106992</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Своими разработками, соревнуюсь с брендами в АСУ ТП</title>
-      <link>https://habr.com/ru/articles/1119784/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119784</link>
-      <description>В мире есть два подхода рантаймов ПЛК: линейный , когда все задачи идут по очереди. Минус - зависшая задача опрокидывает систему и процесс. RTOS с вытесняющей многозадачностью. Минус - дорого по железу, памяти, и процессорного времени. Я сделал динамический гибрид обоих систем. Читать далее</description>
-      <pubDate>Mon, 14 Dec 2026 09:39:02 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119784/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119784</guid>
+      <title>Не неделимый, Или Почему задачи тысячелетия, которые решил ИИ — это бессмысленная ерунда</title>
+      <link>https://habr.com/ru/articles/1120194/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120194</link>
+      <description>Это финальная глава всего цикла. И в ней вы узнаете, почему все математические задачи тысячелетия, которые решил ИИ, — это бессмысленная ерунда. Урок труда. Я и несколько моих одноклассников держимся за руки, образуя круг. Мне лет тринадцать, всё это происходит на перемене в классе. Нет, мы не играем в игру и не пытаемся вызвать дьявола. Мы заворожённо смотрим на лампочку. Читать далее</description>
+      <pubDate>Tue, 15 Dec 2026 07:31:03 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120194/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120194</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
