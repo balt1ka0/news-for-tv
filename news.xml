@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:09:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:49:44 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Как я искал плеер для прослушивания музыки, но ничего не нашёл и решил создать свой. Часть 2: экран плеера на пальцах</title>
-      <link>https://habr.com/ru/articles/1120458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120458</link>
-      <description>В этом посте подробно, "на пальцах" рассказываю, как устроен мой экранный плеер под капотом: от кастомных кнопок-арок и волнистого прогресс-бара на Canvas до физики жестов, вращения обложки и записи ID3-тегов в обход ограничений Android. Читать далее</description>
-      <pubDate>Wed, 16 Dec 2026 03:47:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120458</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Photoshop and Lightroom will let you disable generative AI</title>
+      <link>https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</link>
+      <description>After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off "all generative AI features in Creative Cloud" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]</description>
+      <pubDate>Wed, 16 Dec 2026 15:45:27 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</guid>
+      <category>The Verge</category>
     </item>
     <item>
-      <title>Meta brings Muse to India after forcing Instinct off WhatsApp</title>
-      <link>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</link>
-      <description>Muse app will be available only on iOS in India at launch</description>
-      <pubDate>Wed, 16 Dec 2026 03:42:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</guid>
+      <title>Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer</title>
+      <link>https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/</link>
+      <description>The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.</description>
+      <pubDate>Wed, 16 Dec 2026 15:43:42 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Редактирование оснований помогло при серповидноклеточной анемии</title>
-      <link>https://nplus1.ru/news/2026/12/16/scd-base-editing</link>
-      <description>Редактирование оснований помогло при серповидноклеточной анемии</description>
-      <pubDate>Wed, 16 Dec 2026 03:34:00 +0000</pubDate>
-      <guid>https://nplus1.ru/news/2026/12/16/scd-base-editing</guid>
-      <category>N + 1 — главное издание о науке, технике и технологиях</category>
-    </item>
-    <item>
-      <title>Sandflow выпустила семейство локальных моделей Dust для генерации 3D‑объектов кодом</title>
-      <link>https://habr.com/ru/articles/1120620/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120620</link>
-      <description>Разработчики Sandflow представили Dust — семейство локальных моделей на базе Qwen 3.5 для создания 3D‑объектов по текстовому описанию или изображениям‑референсам. Нейросети пишут код на Python, который собирает объекты из отдельных деталей. Читать далее</description>
-      <pubDate>Wed, 16 Dec 2026 03:31:54 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120620/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120620</guid>
+      <title>Как проверить, подтверждает ли источник утверждение из ответа ИИ</title>
+      <link>https://habr.com/ru/articles/1120864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120864</link>
+      <description>Проверка источников ИИ нужна, когда утверждение из ответа предстоит использовать в отчёте или передать коллеге. OpenAI предупреждает , что ссылки могут быть неверными или устаревшими, и рекомендует проверять содержание и дату страницы. Убедительный вид ссылки меня не убеждает: важно, что именно написано в источнике. У меня есть архив технических аудитов и материалы по процитированным источникам. Для повторной сверки я предлагаю сохранять точное утверждение, привязанную к нему ссылку, конечный UR</description>
+      <pubDate>Wed, 16 Dec 2026 15:35:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120864</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Выпуск обновления открытого инструментария для конвертации видео, аудио и изображений Shutter Encoder 20.6</title>
-      <link>https://habr.com/ru/articles/1120332/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120332</link>
-      <description>В середине дкабря 2026 года состоялся выпуск обновления открытого мультиплатформенного инструментария для конвертации видео, аудио и изображений Shutter Encoder 20.6 . Разработка проекта ведётся более 20 лет. Исходный код решения написан на Java и опубликован под лицензией GNU General Public License v3.0. Релиз Shutter Encoder 20.0 состоялся в апреле 2026 года. Выпуск Shutter Encoder 19.0 произошёл в мае 2025 года. Версия 18.0 вышла в марте 2024 года. Читать далее</description>
-      <pubDate>Wed, 16 Dec 2026 03:21:08 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120332/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120332</guid>
+      <title>Meta adds teen safety features, including 15-minute break reminders, after $18B settlement</title>
+      <link>https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/</link>
+      <description>Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.</description>
+      <pubDate>Wed, 16 Dec 2026 15:34:04 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>10 лет назад моей профессии предсказали вымирание, но она процветает и сегодня</title>
+      <link>https://habr.com/ru/articles/1119322/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119322</link>
+      <description>Когда-то давно я был сисадмином и однажды ко мне постучались посланники светлого будущего с новостями, что меня скоро заменят. С тех пор серверы не исчезли, сети не перестали переносить терабайты данных, а датацентры только кратно выросли в масштабах. Серьезные изменения все же случились и у меня есть ощущение, что с написанием кода сейчас происходят похожие метаморфозы. прочитать исповедь динозавра</description>
+      <pubDate>Wed, 16 Dec 2026 15:21:44 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119322/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119322</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Реклама в Telegram и YouTube, работа с самозанятыми, потребительская рассрочка, сведения из ЕГРЮЛ</title>
-      <link>https://habr.com/ru/articles/1120602/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120602</link>
-      <description>Реклама в Telegram и YouTube: переходный период заканчивается 14 декабря ФАС России сообщила, что переходный период, в течение которого не применялись меры ответственности за распространение рекламы в Telegram и YouTube, заканчивается 31 декабря 2026 года. С 1 января 2027 года за размещение рекламы на указанных ресурсах будут применяться меры ответственности. При рассмотрении дел ФАС будет учитывать содержание рекламы, даты заключения договора, введения ограничений на работу платформы и публикац</description>
-      <pubDate>Wed, 16 Dec 2026 03:00:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120602/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120602</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Orange Collective has a new playbook for AI-native venture capital</title>
+      <link>https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/</link>
+      <description>Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.</description>
+      <pubDate>Wed, 16 Dec 2026 15:15:05 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/</guid>
+      <category>TechCrunch</category>
     </item>
     <item>
-      <title>CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости</title>
-      <link>https://habr.com/ru/articles/1120618/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120618</link>
-      <description>CommaAI выпустила openpilot 1.0 — обновление открытой системы помощи водителю. Теперь одна нейросеть отвечает за выбор траектории движения, ускорение и торможение. Релиз вышел спустя десять лет после первой альфа‑версии. Читать далее</description>
-      <pubDate>Wed, 16 Dec 2026 02:57:30 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120618/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120618</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Открытый проект all-uncensored-ai сканирует ПК и предлагает поставить подходящую нейросеть без цензуры</title>
-      <link>https://habr.com/ru/articles/1120244/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120244</link>
-      <description>Представлен открытый проект под названием all-uncensored-ai . Это решение сканирует ПК и предлагает поставить подходящую по производительности нейросеть без цензуры. Инструмент сохраняет ИИ-модель локально и настраивает нейросеть. Исходный код проекта написан на Python и опубликован под лицензией MIT. Читать далее</description>
-      <pubDate>Wed, 16 Dec 2026 02:25:58 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120244/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120244</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Вышла версия FreeBSD 15.2</title>
-      <link>https://habr.com/ru/articles/1120284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120284</link>
-      <description>15 декабря 2026 года состоялся выпуск стабильного релиза FreeBSD 15.2 с большим количеством доработок , а также поддержка постквантовой криптографии и улучшением драйверов. Установочные сборки решения доступны для архитектур amd64, aarch64, armv7, powerpc64, powerpc64le и riscv64. Дополнительно представлены сборки FreeBSD для систем виртуализации (QCOW2, VHD, VMDK, raw) и облачных окружений Amazon EC2, Google Compute Engine и Vagrant. Читать далее</description>
-      <pubDate>Wed, 16 Dec 2026 02:13:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120284</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Sky blue is the future of LG’s RGB LED TVs</title>
-      <link>https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027</link>
-      <description>LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]</description>
-      <pubDate>Wed, 16 Dec 2026 01:00:00 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027</guid>
+      <title>The Legend of Zelda: Ocarina of Time remake is 10 percent off</title>
+      <link>https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale</link>
+      <description>Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing […]</description>
+      <pubDate>Wed, 16 Dec 2026 15:09:30 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale</guid>
       <category>The Verge</category>
+    </item>
+    <item>
+      <title>Over $200 million of stolen Nvidia chips recovered from cargo heist</title>
+      <link>https://www.theverge.com/tech/1057430/nvidia-chip-theft-california</link>
+      <description>The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what […]</description>
+      <pubDate>Wed, 16 Dec 2026 14:59:53 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1057430/nvidia-chip-theft-california</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Кого будет нанимать IT-индустрия в ближайшие пять лет: разбираем Future of Jobs Report 2027</title>
+      <link>https://habr.com/ru/articles/1120892/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120892</link>
+      <description>3 декабря 2026 года, вышел новый отчет Всемирного экономического форума — The Future of Jobs Report 2027 . Это масштабное международное исследование, посвященное трансформации рынка труда. В его основе лежат результаты опроса более 1 500 крупных работодателей и данные о занятости Международной организации труда. В новом отчете представлен прогноз на ближайшие пять лет, до 2032 года. В этой статье рассмотрим, какие IT-профессии будут востребованы, а на какие специальности спрос будет сокращаться.</description>
+      <pubDate>Wed, 16 Dec 2026 14:45:02 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120892/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120892</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>AI Gateway: как мы мигрировали с LiteLLM на APISIX</title>
+      <link>https://habr.com/ru/companies/yadro/articles/1120678/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120678</link>
+      <description>Привет, Хабр! В предыдущей статье я рассказывал про устройство AI инференс-кластера, развернутого в компании YADRO. Одной из его частей являлся компонент AI Gateway на базе open-source проекта LiteLLM . Уже на начальных этапах работы инференс кластера мы столкнулись с рядом проблем с этим компонентом и стали искать альтернативные решения. В итоге мы перешли на APISIX API Gateway . В данной статье я хочу рассказать про технические особенности нашего перехода от LiteLLM к APISIX и поделиться опыто</description>
+      <pubDate>Wed, 16 Dec 2026 14:40:47 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/yadro/articles/1120678/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120678</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
