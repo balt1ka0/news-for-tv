@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:49:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:54:54 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Photoshop and Lightroom will let you disable generative AI</title>
-      <link>https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</link>
-      <description>After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off "all generative AI features in Creative Cloud" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]</description>
-      <pubDate>Wed, 16 Dec 2026 15:45:27 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer</title>
-      <link>https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/</link>
-      <description>The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.</description>
-      <pubDate>Wed, 16 Dec 2026 15:43:42 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/</guid>
+      <title>Fintech VC Ribbit Capital eyes $1.5B across three new funds</title>
+      <link>https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/</link>
+      <description>Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.</description>
+      <pubDate>Wed, 16 Dec 2026 22:40:04 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Как проверить, подтверждает ли источник утверждение из ответа ИИ</title>
-      <link>https://habr.com/ru/articles/1120864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120864</link>
-      <description>Проверка источников ИИ нужна, когда утверждение из ответа предстоит использовать в отчёте или передать коллеге. OpenAI предупреждает , что ссылки могут быть неверными или устаревшими, и рекомендует проверять содержание и дату страницы. Убедительный вид ссылки меня не убеждает: важно, что именно написано в источнике. У меня есть архив технических аудитов и материалы по процитированным источникам. Для повторной сверки я предлагаю сохранять точное утверждение, привязанную к нему ссылку, конечный UR</description>
-      <pubDate>Wed, 16 Dec 2026 15:35:16 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120864</guid>
+      <title>Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт</title>
+      <link>https://habr.com/ru/articles/1121014/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121014</link>
+      <description>Привет, Хабр. Мне 15 лет, и я решил проверить, реально ли собрать с нуля небольшой B2B-сервис с легальным приёмом оплат, настроить эквайринг и довести всё до рабочего релиза. Сделал проект «Отзыв30» — Telegram-бота, который собирает отзывы заведения и трёх конкурентов за последние 30 дней с 2ГИС и Яндекс Карт, прогоняет через нейросеть и выдаёт короткую сводку в чат, а чек НПД отправляется туда же отдельным сообщением. По логам моего пайплайна и статистике использования API на разработку, итерац</description>
+      <pubDate>Wed, 16 Dec 2026 22:18:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121014/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121014</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Meta adds teen safety features, including 15-minute break reminders, after $18B settlement</title>
-      <link>https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/</link>
-      <description>Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.</description>
-      <pubDate>Wed, 16 Dec 2026 15:34:04 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/</guid>
+      <title>Как найти компромисс при настройке сетки в DCA-стратегии</title>
+      <link>https://habr.com/ru/articles/1121012/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121012</link>
+      <description>Две сетки одной ширины и стоимости могут вести себя совершенно по-разному. Разбираю шаг, количество страховочных ордеров, динамический шаг и мартингейл, показываю на цифрах, что каждый параметр даёт и что забирает, и рассказываю, как ищу компромисс я. Читать далее</description>
+      <pubDate>Wed, 16 Dec 2026 22:12:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121012/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121012</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера</title>
+      <link>https://habr.com/ru/companies/aenix/articles/1121008/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121008</link>
+      <description>Инженер, который пришёл в Kubernetes в 2024 году, сразу видит готовые Deployment, Ingress, RBAC и CRD, но не знает, какую проблему решил каждый из этих объектов и чем пользовались до них. Инженер, который начинал в 2016 году, помнит kubectl rolling-update и PetSet, но мог не заметить, как ту же задачу теперь решают Pod Security Admission и правила на языке CEL. Обоим приходится читать инструкции и чужие манифесты, написанные для разных версий, и обновлять кластеры, которые работают вообще на тре</description>
+      <pubDate>Wed, 16 Dec 2026 22:03:12 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/aenix/articles/1121008/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121008</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Google launches Titanium, its first dedicated frontier cyber model</title>
+      <link>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</link>
+      <description>Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.</description>
+      <pubDate>Wed, 16 Dec 2026 22:01:11 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>10 лет назад моей профессии предсказали вымирание, но она процветает и сегодня</title>
-      <link>https://habr.com/ru/articles/1119322/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119322</link>
-      <description>Когда-то давно я был сисадмином и однажды ко мне постучались посланники светлого будущего с новостями, что меня скоро заменят. С тех пор серверы не исчезли, сети не перестали переносить терабайты данных, а датацентры только кратно выросли в масштабах. Серьезные изменения все же случились и у меня есть ощущение, что с написанием кода сейчас происходят похожие метаморфозы. прочитать исповедь динозавра</description>
-      <pubDate>Wed, 16 Dec 2026 15:21:44 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119322/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119322</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Антитела к эболавирусу Заир сохранились через пять лет после вакцинации</title>
+      <link>https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long</link>
+      <description>Антитела к эболавирусу Заир сохранились через пять лет после вакцинации</description>
+      <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
+      <guid>https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long</guid>
+      <category>N + 1 — главное издание о науке, технике и технологиях</category>
     </item>
     <item>
-      <title>Orange Collective has a new playbook for AI-native venture capital</title>
-      <link>https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/</link>
-      <description>Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.</description>
-      <pubDate>Wed, 16 Dec 2026 15:15:05 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/</guid>
+      <title>Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X</title>
+      <link>https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/</link>
+      <description>Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.</description>
+      <pubDate>Wed, 16 Dec 2026 21:51:20 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>The Legend of Zelda: Ocarina of Time remake is 10 percent off</title>
-      <link>https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale</link>
-      <description>Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing […]</description>
-      <pubDate>Wed, 16 Dec 2026 15:09:30 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Over $200 million of stolen Nvidia chips recovered from cargo heist</title>
-      <link>https://www.theverge.com/tech/1057430/nvidia-chip-theft-california</link>
-      <description>The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what […]</description>
-      <pubDate>Wed, 16 Dec 2026 14:59:53 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1057430/nvidia-chip-theft-california</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Кого будет нанимать IT-индустрия в ближайшие пять лет: разбираем Future of Jobs Report 2027</title>
-      <link>https://habr.com/ru/articles/1120892/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120892</link>
-      <description>3 декабря 2026 года, вышел новый отчет Всемирного экономического форума — The Future of Jobs Report 2027 . Это масштабное международное исследование, посвященное трансформации рынка труда. В его основе лежат результаты опроса более 1 500 крупных работодателей и данные о занятости Международной организации труда. В новом отчете представлен прогноз на ближайшие пять лет, до 2032 года. В этой статье рассмотрим, какие IT-профессии будут востребованы, а на какие специальности спрос будет сокращаться.</description>
-      <pubDate>Wed, 16 Dec 2026 14:45:02 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120892/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120892</guid>
+      <title>Как устроен OpenAI Skydive и почему будущее за рилтайм агентами</title>
+      <link>https://habr.com/ru/articles/1121004/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121004</link>
+      <description>OpenAI только что громко выпустили Skydive. Теперь вы можете управлять своим маком голосом в реальном времени. Новшество в том, что всё происходит гораздо быстрее, чем раньше. Вы ещё объясняете, насколько крупнее нужно сделать заголовок, а у вас уже меняется размер шрифта. Можно сказать “ещё чуть-чуть, ещё чуть-чуть, ой, стоп, верни обратно”, и это работает. На практике пользоваться Skydive в разы быстрее, чем всем, что до этого было в computer use. Меня зовут Борис Цейтлин, возможно вы знаете м</description>
+      <pubDate>Wed, 16 Dec 2026 21:49:38 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121004/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121004</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>AI Gateway: как мы мигрировали с LiteLLM на APISIX</title>
-      <link>https://habr.com/ru/companies/yadro/articles/1120678/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120678</link>
-      <description>Привет, Хабр! В предыдущей статье я рассказывал про устройство AI инференс-кластера, развернутого в компании YADRO. Одной из его частей являлся компонент AI Gateway на базе open-source проекта LiteLLM . Уже на начальных этапах работы инференс кластера мы столкнулись с рядом проблем с этим компонентом и стали искать альтернативные решения. В итоге мы перешли на APISIX API Gateway . В данной статье я хочу рассказать про технические особенности нашего перехода от LiteLLM к APISIX и поделиться опыто</description>
-      <pubDate>Wed, 16 Dec 2026 14:40:47 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/yadro/articles/1120678/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120678</guid>
+      <title>ИИ-пузырь лопнул: контракт на Polymarket закрыли</title>
+      <link>https://habr.com/ru/companies/bothub/articles/1121002/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121002</link>
+      <description>ИИ-пузырь наконец-то лопнул, а никто и не заметил. 16 декабря на платформе для ставок на прогнозы Polymarket разрешился контракт «AI bubble burst in 2026?». Читать далее</description>
+      <pubDate>Wed, 16 Dec 2026 21:25:23 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/bothub/articles/1121002/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121002</guid>
       <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>State AGs say they don’t need new laws to rein in frontier AI</title>
+      <link>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</link>
+      <description>Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.</description>
+      <pubDate>Wed, 16 Dec 2026 20:48:54 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</guid>
+      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
