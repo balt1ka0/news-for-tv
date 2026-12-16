@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:19:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:09:06 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Оптимизация облака на OpenStack. Часть 1: Ресурсы облачной виртуальной машины</title>
-      <link>https://habr.com/ru/companies/first/articles/1120160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120160</link>
-      <description>В 2020 году команда FirstVDS запустила облачную платформу CLO . О ней мы уже писали на Хабре . За шесть лет мы набили немало шишек в продакшне и учли этот опыт, когда в сентябре 2026 года запускали обновленное облако . В серии статей мы хотим поделиться этим опытом и на конкретном примере покажем, как виртуальные машины используют ресурсы физических серверов. Это поможет понять, как устройство платформы связано с производительностью и стабильностью ВМ под нагрузкой. В серии мы обсудим следующие </description>
-      <pubDate>Tue, 15 Dec 2026 08:15:16 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/first/articles/1120160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120160</guid>
+      <title>Как я искал плеер для прослушивания музыки, но ничего не нашёл и решил создать свой. Часть 2: экран плеера на пальцах</title>
+      <link>https://habr.com/ru/articles/1120458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120458</link>
+      <description>В этом посте подробно, "на пальцах" рассказываю, как устроен мой экранный плеер под капотом: от кастомных кнопок-арок и волнистого прогресс-бара на Canvas до физики жестов, вращения обложки и записи ID3-тегов в обход ограничений Android. Читать далее</description>
+      <pubDate>Wed, 16 Dec 2026 03:47:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120458</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Один из крупнейших радиотелескопов в истории предлагают построить, стреляя гарпунами в лунный кратер</title>
-      <link>https://habr.com/ru/articles/1120082/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120082</link>
-      <description>Команда одного из ведущих кандидатов в радиотелескопы на обратной стороне Луны, проекта Lunar Crater Radio Telescope (LCRT), недавно выложила на arXiv для всеобщего ознакомления свой внушительный 173-страничный отчёт о втором этапе программы NASA Innovative Advanced Concepts (NIAC). Космологи считают, что в эпоху космических тёмных веков, начавшуюся примерно через 380 000 лет после Большого взрыва и продолжавшуюся сотни миллионов лет до появления первых звёзд, существовали лишь гигантские облака</description>
-      <pubDate>Tue, 15 Dec 2026 08:12:15 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120082/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120082</guid>
+      <title>Meta brings Muse to India after forcing Instinct off WhatsApp</title>
+      <link>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</link>
+      <description>Muse app will be available only on iOS in India at launch</description>
+      <pubDate>Wed, 16 Dec 2026 03:42:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Редактирование оснований помогло при серповидноклеточной анемии</title>
+      <link>https://nplus1.ru/news/2026/12/16/scd-base-editing</link>
+      <description>Редактирование оснований помогло при серповидноклеточной анемии</description>
+      <pubDate>Wed, 16 Dec 2026 03:34:00 +0000</pubDate>
+      <guid>https://nplus1.ru/news/2026/12/16/scd-base-editing</guid>
+      <category>N + 1 — главное издание о науке, технике и технологиях</category>
+    </item>
+    <item>
+      <title>Sandflow выпустила семейство локальных моделей Dust для генерации 3D‑объектов кодом</title>
+      <link>https://habr.com/ru/articles/1120620/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120620</link>
+      <description>Разработчики Sandflow представили Dust — семейство локальных моделей на базе Qwen 3.5 для создания 3D‑объектов по текстовому описанию или изображениям‑референсам. Нейросети пишут код на Python, который собирает объекты из отдельных деталей. Читать далее</description>
+      <pubDate>Wed, 16 Dec 2026 03:31:54 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120620/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120620</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Полевое тестирование базовых станций: как мы проверяем то, чего не видно в лаборатории</title>
-      <link>https://habr.com/ru/companies/yadro/articles/1119724/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119724</link>
-      <description>Привет, Хабр! Меня зовут Сергей Корнилов, я ведущий инженер по тестированию в YADRO. В оптимизации мобильных сетей я уже 21 год. За это время успел познакомиться с оборудованием Nokia, Huawei, Ericsson, а сейчас работаю с базовыми станциями YADRO и отвечаю за их полевое тестирование. Эта статья — финальная часть цикла о производстве базовых станций в YADRO . В предыдущих публикациях мои коллеги рассказывали о разработке антенн, радиомодулей (RU) и системных модулей обработки (BBU), а сегодня раз</description>
-      <pubDate>Tue, 15 Dec 2026 08:10:20 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/yadro/articles/1119724/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119724</guid>
+      <title>Выпуск обновления открытого инструментария для конвертации видео, аудио и изображений Shutter Encoder 20.6</title>
+      <link>https://habr.com/ru/articles/1120332/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120332</link>
+      <description>В середине дкабря 2026 года состоялся выпуск обновления открытого мультиплатформенного инструментария для конвертации видео, аудио и изображений Shutter Encoder 20.6 . Разработка проекта ведётся более 20 лет. Исходный код решения написан на Java и опубликован под лицензией GNU General Public License v3.0. Релиз Shutter Encoder 20.0 состоялся в апреле 2026 года. Выпуск Shutter Encoder 19.0 произошёл в мае 2025 года. Версия 18.0 вышла в марте 2024 года. Читать далее</description>
+      <pubDate>Wed, 16 Dec 2026 03:21:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120332/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120332</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Понимание внутреннего устройства React</title>
-      <link>https://habr.com/ru/companies/timeweb/articles/1111016/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1111016</link>
-      <description>Большинство учит React через хуки. useState , useEffect , useMemo и список правил, которым нужно слепо следовать. Но штука в том, что React не про хуки. Хуки — только поверхность, часть, с которой мы взаимодействуем. Поэтому забудьте о них на время. Под «капотом», React — это планировщик (scheduler). Он решает, что рендерить, когда рендерить и что может подождать. Он «общается» с браузером, делит работу на мелкие части (chunks) и приостанавливает выполнение задачи, когда появляется что-то более </description>
-      <pubDate>Tue, 15 Dec 2026 08:05:15 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/timeweb/articles/1111016/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1111016</guid>
+      <title>Реклама в Telegram и YouTube, работа с самозанятыми, потребительская рассрочка, сведения из ЕГРЮЛ</title>
+      <link>https://habr.com/ru/articles/1120602/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120602</link>
+      <description>Реклама в Telegram и YouTube: переходный период заканчивается 14 декабря ФАС России сообщила, что переходный период, в течение которого не применялись меры ответственности за распространение рекламы в Telegram и YouTube, заканчивается 31 декабря 2026 года. С 1 января 2027 года за размещение рекламы на указанных ресурсах будут применяться меры ответственности. При рассмотрении дел ФАС будет учитывать содержание рекламы, даты заключения договора, введения ограничений на работу платформы и публикац</description>
+      <pubDate>Wed, 16 Dec 2026 03:00:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120602/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120602</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Viridian-8B: современная архитектура локальных LLM-моделей</title>
-      <link>https://habr.com/ru/companies/sberbank/articles/1112484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112484</link>
-      <description>Привет, Хабр! Сегодня мы выкладываем preview-версию полностью открытой локальной LLM — Viridian-8B , которая превосходит по основным бенчмаркам открытые модели схожего размера и токен-бюджета и по отдельным показателям сравнима с более крупными и дорогими моделями. Мы выкладываем в открытый доступ pretrain-, midtrain- и SFT-чекпоинты модели, flash-версию с разреженным вниманием, рецепты обучения с нуля на полностью открытых данных, код инференса для Transformers и vLLM, а также фреймворк для изм</description>
-      <pubDate>Tue, 15 Dec 2026 07:55:17 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/sberbank/articles/1112484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112484</guid>
+      <title>CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости</title>
+      <link>https://habr.com/ru/articles/1120618/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120618</link>
+      <description>CommaAI выпустила openpilot 1.0 — обновление открытой системы помощи водителю. Теперь одна нейросеть отвечает за выбор траектории движения, ускорение и торможение. Релиз вышел спустя десять лет после первой альфа‑версии. Читать далее</description>
+      <pubDate>Wed, 16 Dec 2026 02:57:30 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120618/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120618</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Эксперты назвали риски введения лимита на зарубежный интернет‑трафик</title>
-      <link>https://habr.com/ru/articles/1120210/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120210</link>
-      <description>Минцифры планирует обязать взимать плату за зарубежный трафик выше лимита. Документ предполагает, что Минцифры получит право ограничивать такой трафик для российских интернет‑пользователей сверх определённого лимита, размер которого ещё предстоит установить. Обсуждается введение лимита 50 ГБ международного трафика на мобильных сетях всех стандартов. Ещё одной мерой борьбы с нелегальным трафиком станет выделение субсидий Роскомнадзору для системы фильтрации интернета и блокировки запрещённых ресу</description>
-      <pubDate>Tue, 15 Dec 2026 07:50:50 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120210/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120210</guid>
+      <title>Открытый проект all-uncensored-ai сканирует ПК и предлагает поставить подходящую нейросеть без цензуры</title>
+      <link>https://habr.com/ru/articles/1120244/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120244</link>
+      <description>Представлен открытый проект под названием all-uncensored-ai . Это решение сканирует ПК и предлагает поставить подходящую по производительности нейросеть без цензуры. Инструмент сохраняет ИИ-модель локально и настраивает нейросеть. Исходный код проекта написан на Python и опубликован под лицензией MIT. Читать далее</description>
+      <pubDate>Wed, 16 Dec 2026 02:25:58 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120244/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120244</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Петля самоулучшения: почему рекурсия стала главным драйвером эволюции ИИ</title>
-      <link>https://habr.com/ru/companies/bothub/articles/1120204/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120204</link>
-      <description>18 ноября 2026 года Google DeepMind выпустила Gemini 4 Neon . Модель сама по себе не сенсация, но Neon стал четвёртым релизом линейки за семь недель. Перед ним вышли Argon, Carbon (28 октября, флагман с заявленными «long-horizon» возможностями) и Hydrogen. А 29 ноября Financial Times опубликовал интервью с Кораем Кавукчуоглу, который с августа возглавляет DeepMind вместо сооснователя Демиса Хассабиса. Его объяснение ускорения — прогресс в рекурсивном самоулучшении. Модели участвуют в создании сл</description>
-      <pubDate>Tue, 15 Dec 2026 07:43:36 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/bothub/articles/1120204/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120204</guid>
+      <title>Вышла версия FreeBSD 15.2</title>
+      <link>https://habr.com/ru/articles/1120284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120284</link>
+      <description>15 декабря 2026 года состоялся выпуск стабильного релиза FreeBSD 15.2 с большим количеством доработок , а также поддержка постквантовой криптографии и улучшением драйверов. Установочные сборки решения доступны для архитектур amd64, aarch64, armv7, powerpc64, powerpc64le и riscv64. Дополнительно представлены сборки FreeBSD для систем виртуализации (QCOW2, VHD, VMDK, raw) и облачных окружений Amazon EC2, Google Compute Engine и Vagrant. Читать далее</description>
+      <pubDate>Wed, 16 Dec 2026 02:13:00 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120284</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Код превращается в перфокарты. Взгляд сквозь туман</title>
-      <link>https://habr.com/ru/articles/1119464/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119464</link>
-      <description>За выходные можно собрать две винды, десять офисов, пять фотошопов, три хабра - и обнаружить, что это никому не нужно. Место, где мы оказались, зовётся жо… жжöсткий “фазовый переход”, а старые схемы здесь работают на уровне “продай мне ручку”. Двадцать лет мы догоняли фреймворки, писали “Совершенный код” и жонглировали паттернами. Что же сделали нейросети? Грейдером сровняли Python, Rust и машинный код. Эпоха ремесленников завершается: знание синтаксиса и библиотек за два года превратилось в сви</description>
-      <pubDate>Tue, 15 Dec 2026 07:42:12 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119464/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119464</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>ИИ ускорил аналитику в 10–20 раз, но стратегические решения опять тормозит человек. Разбираемся, что идет не так</title>
-      <link>https://habr.com/ru/companies/ru_mts/articles/1106992/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1106992</link>
-      <description>С развитием ИИ появляется все больше исследований о том, что бутылочным горлышком в работе с ним становится сам человек. Особенно это проявляется, когда дело доходит до принятия стратегических решений. В одном из моих предыдущих материалов мы разбирали отчет Anthropic, как ИИ изменил работу внутри компании. Там агенты, которых запускали сотрудники, отработали в среднем в шесть раз больше часов, чем сами люди. При этом в интерактивных сессиях около 80% времени виртуальные сотрудники ничего не дел</description>
-      <pubDate>Tue, 15 Dec 2026 07:31:11 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ru_mts/articles/1106992/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1106992</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Не неделимый, Или Почему задачи тысячелетия, которые решил ИИ — это бессмысленная ерунда</title>
-      <link>https://habr.com/ru/articles/1120194/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120194</link>
-      <description>Это финальная глава всего цикла. И в ней вы узнаете, почему все математические задачи тысячелетия, которые решил ИИ, — это бессмысленная ерунда. Урок труда. Я и несколько моих одноклассников держимся за руки, образуя круг. Мне лет тринадцать, всё это происходит на перемене в классе. Нет, мы не играем в игру и не пытаемся вызвать дьявола. Мы заворожённо смотрим на лампочку. Читать далее</description>
-      <pubDate>Tue, 15 Dec 2026 07:31:03 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120194/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120194</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Sky blue is the future of LG’s RGB LED TVs</title>
+      <link>https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027</link>
+      <description>LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]</description>
+      <pubDate>Wed, 16 Dec 2026 01:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027</guid>
+      <category>The Verge</category>
     </item>
   </channel>
 </rss>
