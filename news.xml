@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:18:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:58:13 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer</title>
-      <link>https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/</link>
-      <description>Marathon Fusion is pivoting to become a "full-stack" fusion startup. But to get there, it'll need a profitable market for its devices.</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/</guid>
+      <title>Lutnick stands by embattled Nvidia CEO Jensen Huang</title>
+      <link>https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/</link>
+      <description>"You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.</description>
+      <pubDate>Thu, 17 Dec 2026 20:52:29 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>The Halide camera app is now faster at capturing photos</title>
-      <link>https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora</link>
-      <description>Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update […]</description>
-      <pubDate>Thu, 17 Dec 2026 15:50:56 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora</guid>
+      <title>Нужно ли нам проектировать интерфейсы под ИИ?</title>
+      <link>https://habr.com/ru/articles/1121672/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121672</link>
+      <description>Сегодня всё больше приложений получают встроенных ИИ-ассистентов, а внешние агенты учатся взаимодействовать с веб-сайтами через браузер. Но возникает вопрос: насколько рационально заставлять искусственный интеллект пользоваться интерфейсами, которые изначально проектировались для человека? Пришло ли время поговорить об AI Accessibility? Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 20:49:57 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121672/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121672</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Hoto’s electric PixelDrive screwdriver is matching its lowest price to date</title>
+      <link>https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale</link>
+      <description>If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally […]</description>
+      <pubDate>Thu, 17 Dec 2026 20:15:00 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Копилот, но не автопилот: ошибки AI-трансформации бизнеса</title>
-      <link>https://habr.com/ru/articles/1121560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121560</link>
-      <description>Внедрение искусственного интеллекта в работу любой компании сегодня уже данность. При этом, многие решаются на эксперименты с ИИ даже раньше, чем формулируют, какую же задачу он призван решить. Генеративные модели доступны любому, отвечают мгновенно, создавая тем самым впечатление, что скорость ответа равна скорости достижения стоящей перед пользователем цели. Но быстрый ответ не значит правильный. Эти тексты - пополняющийся цикл моих наблюдений за ошибками, совершаемыми в процессе внедрения ИИ </description>
-      <pubDate>Thu, 17 Dec 2026 15:50:30 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121560</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Срок действия Office Online Server истекает через две недели</title>
-      <link>https://habr.com/ru/articles/1121526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121526</link>
-      <description>Ещё в октябре 2025 года компания Microsoft объявила о прекращении поддержки Office Online Server, предложив клиентам перейти на облачные решения, такие как Microsoft 365. Этот срок истекает через две недели, и техгигант опубликовал рекомендации относительно дальнейших действий. Читать далее</description>
-      <pubDate>Thu, 17 Dec 2026 15:47:49 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121526</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Spotify will let you stream your own uploaded music and podcast files anywhere</title>
-      <link>https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing</link>
-      <description>Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't […]</description>
-      <pubDate>Thu, 17 Dec 2026 15:41:55 +0000</pubDate>
-      <guid>https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Глава СПЧ заявил, что большинству россиян VPN не нужен</title>
-      <link>https://habr.com/ru/articles/1121558/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121558</link>
-      <description>По мнению председателя Совета по правам человека Валерия Фадеева, пользоваться VPN необходимо в первую очередь IT-специалистам, которым такие сервисы нужны для профессиональной деятельности. Остальным россиянам, которые используют сервисы для доступа к зарубежным СМИ и альтернативным источникам информации, он не видит смысла пользоваться такими технологиями. Фадеев утверждает, что на европейских интернет-ресурсах практически не осталось достоверной информации, а на заблокированных в России площа</description>
-      <pubDate>Thu, 17 Dec 2026 15:41:35 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121558/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121558</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Укрощение строптивого ИИ: какие языки программирования помогают вайб-кодить эффективно</title>
-      <link>https://habr.com/ru/companies/beeline_cloud/articles/1121552/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121552</link>
-      <description>Некоторые называют программирование с помощью систем ИИ «игрой в рулетку с токенами»: нет никакой гарантии, что агент сгенерирует безопасное и рабочее решение — и сможет его повторить. Однако повысить точность генерации способны «скучные» и предсказуемые языки программирования. Сегодня мы в Beeline Cloud обсудим, почему к таким языкам относят Elixir и Go, и что могут предложить специализированные ЯП для вайб-кодинга. Читать далее</description>
-      <pubDate>Thu, 17 Dec 2026 15:38:21 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/beeline_cloud/articles/1121552/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121552</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>WebAssembly изнутри. Часть 1: запускаем Rust в браузере с wasm-bindgen и без него</title>
-      <link>https://habr.com/ru/companies/dalee_group/articles/1118422/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118422</link>
-      <description>Инструменты вроде wasm-bindgen позволяют запустить Rust-код в браузере несколькими командами, но за сгенерированной JavaScript-обвязкой легко упустить, как сам Wasm-модуль взаимодействует со средой исполнения. Я Сергей Маркизов, бэкенд-разработчик в Далее . Этой статьей я начинаю серию о WebAssembly: рассмотрим, где и как применяется технология, каково ее текущее состояние и как развивается экосистема вокруг нее, какие мнения выражает профессиональное сообщество. В первой части кратко разберемся</description>
-      <pubDate>Thu, 17 Dec 2026 15:36:11 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/dalee_group/articles/1118422/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118422</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Cloudflare разработала версии сервисов для работы в инфраструктуре клиентов</title>
-      <link>https://habr.com/ru/articles/1121522/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121522</link>
-      <description>Компания Cloudflare разработала версию ряда своих сервисов, которые могут работать в собственной инфраструктуре клиентов (on‑premise). Новое решение под названием Cloudflare Everywhere позволяет пользователям запускать «базовые компоненты платформы в частном облаке или в собственном центре обработки данных». Читать далее</description>
-      <pubDate>Thu, 17 Dec 2026 15:27:48 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121522/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121522</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Frontier labs aren’t opening up AI chatbots for user safety testing</title>
-      <link>https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/</link>
-      <description>AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.</description>
-      <pubDate>Thu, 17 Dec 2026 15:21:16 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/</guid>
+      <title>Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China</title>
+      <link>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</link>
+      <description>Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.</description>
+      <pubDate>Thu, 17 Dec 2026 19:55:41 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</guid>
       <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить</title>
+      <link>https://habr.com/ru/articles/1121656/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121656</link>
+      <description>Сколько кода в вашем проекте сейчас пишут агенты, и что вы им принципиально не отдаёте? Я автор redb, redb.Route, Tsak и redb.Identity: это библиотеки для .NET, которые выходят на nuget.org . Выкладывать их я начал, когда ими стало можно пользоваться не только внутри компаний, но и снаружи. Код я сначала писал руками целиком. Потом примерно 90% руками, остальное подсказывал ИИ-редактор. Сейчас, по моей оценке, руками я пишу 2–5%, и почти всё это образцы. Остальное пишут агенты. Это не история пр</description>
+      <pubDate>Thu, 17 Dec 2026 19:49:41 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121656/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121656</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Тринадцать новых заказов на Бирже заказов Инфостарта</title>
+      <link>https://habr.com/ru/companies/infostart/articles/1121650/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121650</link>
+      <description>В магазин автозапчастей обращаются с VIN, а найти нужную деталь нужно в учётной системе. Перевозчикам нужна единая форма заказа, а двум продуктовым магазинам — общий справочник товаров. Эти задачи вошли в подборку Биржи заказов Инфостарта за 17 декабря. Есть и проект с ИИ. Заказчик хочет, чтобы сервис разбирал входящие заявки, находил соответствия в номенклатуре 1С и собирал черновик заказа. Если данных не хватает, сервис должен запросить их у клиента. Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 19:35:11 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/infostart/articles/1121650/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121650</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Small pipes could be a big business—if Autofac can automate it</title>
+      <link>https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</link>
+      <description>Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]</description>
+      <pubDate>Thu, 17 Dec 2026 19:30:32 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Кодекс чести специалистов по информационной безопасности</title>
+      <link>https://habr.com/ru/articles/1120588/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120588</link>
+      <description>Специалисты по информационной безопасности могут иметь доступ к охраняемой законом информации, привилегированные права в системе или работать на критически важных объектах. Отсутствие единых принципов этики в работе может приводить к подмене понятий добра и зла, хорошего и плохого, честного и бессовестного, должного и халатного отношения. Такой сумбур в голове может возникать под влиянием внешних воздействий: когнитивных искажений, предрассудков, стереотипов, сплетен, обмана, приукрашенных истор</description>
+      <pubDate>Thu, 17 Dec 2026 19:18:26 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120588/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120588</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>The latest MacBook Air is now as cheap as it was on Black Friday</title>
+      <link>https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale</link>
+      <description>Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]</description>
+      <pubDate>Thu, 17 Dec 2026 19:15:00 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Transactional outbox в PostgreSQL: почему курсор по id пропускает события</title>
+      <link>https://habr.com/ru/articles/1121648/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121648</link>
+      <description>Сервису заказов нужно записать заказ в PostgreSQL и отправить событие в брокер. Если процесс остановится между коммитом и отправкой, заказ останется в базе, а другие сервисы о нём не узнают. В transactional outbox заказ и событие записываются одной транзакцией. Отдельный процесс — релей — забирает события из таблицы и отправляет их в брокер. Если он выбирает строки по условию id &gt; :last_id , конкурентные транзакции могут оставить часть событий позади курсора. Ниже — пример с двумя транзакциями, </description>
+      <pubDate>Thu, 17 Dec 2026 19:10:50 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121648/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121648</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
