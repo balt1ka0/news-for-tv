@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:33:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:18:11 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>DeepSeek Flash 1214 взял 97% токенов из кеша. Почему на остальные 3% ушло 60% платы за ввод?</title>
-      <link>https://habr.com/ru/articles/1121296/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121296</link>
-      <description>Из 5 012 входных токенов DeepSeek Flash 1214 взял из кеша 4 864. За оставшиеся 148 я заплатил больше, чем за все 4 864 вместе. Как так вышло? Я сверил списания по 16 запросам и сравнил два варианта одного промпта на восьми тестовых заявках. Стоило перенести номер заявки за текст инструкции, и вся серия обошлась на 63,7% дешевле. Все восемь ответов остались верными. А потом я посчитал, что будет, если довести долю попаданий в кеш до 99%. В одном сценарии ввод подешевел бы на 39,2%, в другом подор</description>
-      <pubDate>Thu, 17 Dec 2026 09:30:50 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121296/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121296</guid>
+      <title>Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer</title>
+      <link>https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/</link>
+      <description>Marathon Fusion is pivoting to become a "full-stack" fusion startup. But to get there, it'll need a profitable market for its devices.</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>The Halide camera app is now faster at capturing photos</title>
+      <link>https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora</link>
+      <description>Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update […]</description>
+      <pubDate>Thu, 17 Dec 2026 15:50:56 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Копилот, но не автопилот: ошибки AI-трансформации бизнеса</title>
+      <link>https://habr.com/ru/articles/1121560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121560</link>
+      <description>Внедрение искусственного интеллекта в работу любой компании сегодня уже данность. При этом, многие решаются на эксперименты с ИИ даже раньше, чем формулируют, какую же задачу он призван решить. Генеративные модели доступны любому, отвечают мгновенно, создавая тем самым впечатление, что скорость ответа равна скорости достижения стоящей перед пользователем цели. Но быстрый ответ не значит правильный. Эти тексты - пополняющийся цикл моих наблюдений за ошибками, совершаемыми в процессе внедрения ИИ </description>
+      <pubDate>Thu, 17 Dec 2026 15:50:30 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121560</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Почему я выкинул Steam Audio, отказался от WAV‑файлов и написал свой 3D‑аудиодвижок на C++, Faust и Jolt Physics</title>
-      <link>https://habr.com/ru/articles/1121302/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121302</link>
-      <description>Я в одиночку разрабатываю космический 6DoF‑шутер MaxDoF на собственном игровом движке построенном на C++, OGRE‑Next 4, Jolt Physics. Действие происходит в замкнутых и открытых тоннелях и полостях астероидов, где у игрока нет привычного «верха» и «низа» — корабль свободно вращается во всех трёх плоскостях. В такой геометрии обычный стереозвук бесполезен: если в тебя стреляют сверху, снизу или сзади из‑за угла, без честной пространственной акустики невозможно понять, откуда прилетело. Мне нужен бы</description>
-      <pubDate>Thu, 17 Dec 2026 09:29:10 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121302/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121302</guid>
+      <title>Срок действия Office Online Server истекает через две недели</title>
+      <link>https://habr.com/ru/articles/1121526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121526</link>
+      <description>Ещё в октябре 2025 года компания Microsoft объявила о прекращении поддержки Office Online Server, предложив клиентам перейти на облачные решения, такие как Microsoft 365. Этот срок истекает через две недели, и техгигант опубликовал рекомендации относительно дальнейших действий. Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 15:47:49 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121526</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Писать код с AI научились все. Кто же теперь будет востребованным?</title>
-      <link>https://habr.com/ru/articles/1121298/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121298</link>
-      <description>Для кого-то AI это кара небесная. Для меня AI стало благословением. Но как бы то ни было, все мы со страхом поглядываем вперед. Что будет дfльше? Когда нас окончательно заменят? И ладно нас. Кем будут наши дети? У меня нет колоды таро или хрустального шара. Но все же, я хочу изложить вам свои мысли о нашем будущем в мире AI технологий. А вы уж сами решите, согласиться со мной или покрутить пальцем у виска. Читать далее</description>
-      <pubDate>Thu, 17 Dec 2026 09:25:47 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121298/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121298</guid>
+      <title>Spotify will let you stream your own uploaded music and podcast files anywhere</title>
+      <link>https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing</link>
+      <description>Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't […]</description>
+      <pubDate>Thu, 17 Dec 2026 15:41:55 +0000</pubDate>
+      <guid>https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Глава СПЧ заявил, что большинству россиян VPN не нужен</title>
+      <link>https://habr.com/ru/articles/1121558/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121558</link>
+      <description>По мнению председателя Совета по правам человека Валерия Фадеева, пользоваться VPN необходимо в первую очередь IT-специалистам, которым такие сервисы нужны для профессиональной деятельности. Остальным россиянам, которые используют сервисы для доступа к зарубежным СМИ и альтернативным источникам информации, он не видит смысла пользоваться такими технологиями. Фадеев утверждает, что на европейских интернет-ресурсах практически не осталось достоверной информации, а на заблокированных в России площа</description>
+      <pubDate>Thu, 17 Dec 2026 15:41:35 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121558/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121558</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Меньше, но точнее: как мы дообучили 26B-модель и обошли 744B-LLM в анализе клиентской обратной связи</title>
-      <link>https://habr.com/ru/companies/alfa/articles/1120794/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120794</link>
-      <description>При решении сложных задач с помощью LLM естественным выбором часто становится крупная универсальная модель. Большой объём параметров помогает ей работать с неоднозначными формулировками, учитывать длинные инструкции и решать задачу без дополнительного обучения. Однако такой запас возможностей увеличивает вычислительную стоимость решения. Наш исходный подход был построен на 744B-модели GLM-5.2. Она преобразовывала зафиксированные оператором итоги разговора с клиентом в структурированное заключени</description>
-      <pubDate>Thu, 17 Dec 2026 09:23:18 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/alfa/articles/1120794/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120794</guid>
+      <title>Укрощение строптивого ИИ: какие языки программирования помогают вайб-кодить эффективно</title>
+      <link>https://habr.com/ru/companies/beeline_cloud/articles/1121552/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121552</link>
+      <description>Некоторые называют программирование с помощью систем ИИ «игрой в рулетку с токенами»: нет никакой гарантии, что агент сгенерирует безопасное и рабочее решение — и сможет его повторить. Однако повысить точность генерации способны «скучные» и предсказуемые языки программирования. Сегодня мы в Beeline Cloud обсудим, почему к таким языкам относят Elixir и Go, и что могут предложить специализированные ЯП для вайб-кодинга. Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 15:38:21 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/beeline_cloud/articles/1121552/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121552</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Google в США заплатит $1 млрд и создаст поисковик без ИИ для школьных занятий</title>
-      <link>https://habr.com/ru/articles/1121292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121292</link>
-      <description>Google согласилась выплатить $1 млрд и разрешить родителям и школам использовать поисковую систему Google Search без режима искусственного интеллекта, чтобы урегулировать претензии Федеральной торговой комиссии США (FTC). Читать далее</description>
-      <pubDate>Thu, 17 Dec 2026 09:21:33 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121292</guid>
+      <title>WebAssembly изнутри. Часть 1: запускаем Rust в браузере с wasm-bindgen и без него</title>
+      <link>https://habr.com/ru/companies/dalee_group/articles/1118422/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118422</link>
+      <description>Инструменты вроде wasm-bindgen позволяют запустить Rust-код в браузере несколькими командами, но за сгенерированной JavaScript-обвязкой легко упустить, как сам Wasm-модуль взаимодействует со средой исполнения. Я Сергей Маркизов, бэкенд-разработчик в Далее . Этой статьей я начинаю серию о WebAssembly: рассмотрим, где и как применяется технология, каково ее текущее состояние и как развивается экосистема вокруг нее, какие мнения выражает профессиональное сообщество. В первой части кратко разберемся</description>
+      <pubDate>Thu, 17 Dec 2026 15:36:11 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/dalee_group/articles/1118422/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118422</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Как AI меняет инженерную организацию: три трансформации на пути к Product Engineering в EXANTE</title>
-      <link>https://habr.com/ru/articles/1121290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121290</link>
-      <description>Как ИИ меняет роль разработчика? На примере трёх трансформаций в EXANTE рассказываем о переходе к продуктовой инженерии, сокращении cycle time на 27% без роста числа критических инцидентов и новых подходах к разработке и тестированию. Читать далее</description>
-      <pubDate>Thu, 17 Dec 2026 09:16:58 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121290</guid>
+      <title>Cloudflare разработала версии сервисов для работы в инфраструктуре клиентов</title>
+      <link>https://habr.com/ru/articles/1121522/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121522</link>
+      <description>Компания Cloudflare разработала версию ряда своих сервисов, которые могут работать в собственной инфраструктуре клиентов (on‑premise). Новое решение под названием Cloudflare Everywhere позволяет пользователям запускать «базовые компоненты платформы в частном облаке или в собственном центре обработки данных». Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 15:27:48 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121522/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121522</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как я собираю журналы Claude Code, Codex и Devin — и почему ошибся, посчитав сессии</title>
-      <link>https://habr.com/ru/articles/1121288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121288</link>
-      <description>Как сохранить журналы нескольких кодинг-агентов в zstd, разобрать их в Parquet и не ошибиться при подсчёте сессий и ошибок. Устройство локального архива, SQL для проверки повторов и ограничения собранных данных. Читать далее</description>
-      <pubDate>Thu, 17 Dec 2026 09:16:21 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121288</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>У двух из десяти кандидатов в сферы Дайсона по‑прежнему наблюдается необъяснимое инфракрасное излучение</title>
-      <link>https://habr.com/ru/articles/1120976/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120976</link>
-      <description>В 1960 году Фримен Дайсон предложил увлекательную концепцию сооружения, полностью окружающего звезду и преобразующего значительную часть испускаемого ею излучения в полезную энергию. Такая мегаструктура, получившая название «сфера Дайсона», могла бы быть построена только высокоразвитой внеземной цивилизацией, а обнаружить её можно было бы по выделяемому ею отработанному теплу в виде инфракрасного излучения. В рамках первого шведского проекта по поиску внеземного разума (SETI), получившего назван</description>
-      <pubDate>Thu, 17 Dec 2026 09:14:18 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120976/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120976</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Двухфакторная аутентификация для Windows и RDP: что учесть при внедрении</title>
-      <link>https://habr.com/ru/companies/orbsoft/articles/1121100/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121100</link>
-      <description>Двухфакторную аутентификацию (2FA) можно добавить к привычному входу в Windows по доменному паролю. После ввода пароля сотрудник подтверждает вход в мобильном приложении или вводит одноразовый код. При удалённом подключении по RDP второй фактор можно запросить ещё до входа в Windows, на шлюзе удалённых рабочих столов (RD Gateway). Мы в Орбсофт разрабатываем Simple2FA и помогаем компаниям внедрять двухфакторную аутентификацию. Разберём, когда достаточно проверки на шлюзе, как подключить второй фа</description>
-      <pubDate>Thu, 17 Dec 2026 09:10:17 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/orbsoft/articles/1121100/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121100</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Техпис в мире железа: чему не научат за рабочим столом</title>
-      <link>https://habr.com/ru/companies/openyard/articles/1121278/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121278</link>
-      <description>Однажды я провел почти восемь часов на сборочном участке, наблюдая за тем, как сотрудники устанавливают вентиляторы. За всю смену я ни разу не услышал слово «вентилятор». На производстве их привыкли называть фанами. Об этом я узнал после того, как написал свою первую инструкцию по их установке. Я работаю техническим писателем в OpenYard, российском разработчике и производителе серверного оборудования. Занимаюсь документацией для производства и заказчиков, готовлю материалы для сертификации обору</description>
-      <pubDate>Thu, 17 Dec 2026 09:07:06 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/openyard/articles/1121278/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121278</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Frontier labs aren’t opening up AI chatbots for user safety testing</title>
+      <link>https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/</link>
+      <description>AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.</description>
+      <pubDate>Thu, 17 Dec 2026 15:21:16 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/</guid>
+      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
