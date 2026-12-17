@@ -5,11 +5,59 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:54:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:02:56 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Fintech VC Ribbit Capital eyes $1.5B across three new funds</title>
+      <title>Представлен децентрализованный онлайн-кинотеатр Galley</title>
+      <link>https://habr.com/ru/articles/1120646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120646</link>
+      <description>Представлен проект децентрализованного онлайн-кинотеатра Galley . Решение написано на Rust, использует librqbit для загрузки P2P-контента и отдаёт видеопоток внешнему плееру (по умолчанию mpv). Код проекта распространяется подлицензием WTFPL. Есть интерфейс на GTK4/libadwaita и CLI. Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 02:06:27 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120646</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Apple’s Vision Pro “feels like a dead product” to its own retail staff</title>
+      <link>https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/</link>
+      <description>Only 3 of Apple's 269 stores still bother stocking the Vision Pro.</description>
+      <pubDate>Thu, 17 Dec 2026 01:25:21 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Meta’s Muse can now make images and videos, so brace for holiday AI slop</title>
+      <link>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</link>
+      <description>Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.</description>
+      <pubDate>Thu, 17 Dec 2026 01:09:22 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</title>
+      <link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</link>
+      <description>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</description>
+      <pubDate>Thu, 17 Dec 2026 00:21:58 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Psi: мой первый опыт вайб-кодинга</title>
+      <link>https://habr.com/ru/articles/1121026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121026</link>
+      <description>Зачем миру ещё один формат конфигурации, когда уже есть YAML, HOCON и множество других? Я хотел просто перестать угадывать типы значений, примирить любителей скобок и значащих отступов, добавить расширяемые директивы и теги. И заодно проверить, на что способен вайб-кодинг при создании собственного языка. Так появился Psi (Ψ) - не просто формат конфигурации, а основа для декларативных DSL. Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 00:10:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121026</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>CVE-2026-145930 (Dirty Wrap)</title>
+      <link>https://habr.com/ru/articles/1121022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121022</link>
+      <description>Очередной сюрприз от AI в области поиска уязвимостей. Баг в модуле TLS ядра Linux позволяет переписать su в памяти и... ну дальше вы поняли. Получить root</description>
+      <pubDate>Wed, 16 Dec 2026 23:40:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121022</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Fintech VC Ribbit Capital eyes $1.5B across 3 new funds</title>
       <link>https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/</link>
       <description>Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.</description>
       <pubDate>Wed, 16 Dec 2026 22:40:04 +0000</pubDate>
@@ -39,54 +87,6 @@
       <pubDate>Wed, 16 Dec 2026 22:03:12 +0000</pubDate>
       <guid>https://habr.com/ru/companies/aenix/articles/1121008/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121008</guid>
       <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Google launches Titanium, its first dedicated frontier cyber model</title>
-      <link>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</link>
-      <description>Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.</description>
-      <pubDate>Wed, 16 Dec 2026 22:01:11 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Антитела к эболавирусу Заир сохранились через пять лет после вакцинации</title>
-      <link>https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long</link>
-      <description>Антитела к эболавирусу Заир сохранились через пять лет после вакцинации</description>
-      <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
-      <guid>https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long</guid>
-      <category>N + 1 — главное издание о науке, технике и технологиях</category>
-    </item>
-    <item>
-      <title>Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X</title>
-      <link>https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/</link>
-      <description>Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.</description>
-      <pubDate>Wed, 16 Dec 2026 21:51:20 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Как устроен OpenAI Skydive и почему будущее за рилтайм агентами</title>
-      <link>https://habr.com/ru/articles/1121004/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121004</link>
-      <description>OpenAI только что громко выпустили Skydive. Теперь вы можете управлять своим маком голосом в реальном времени. Новшество в том, что всё происходит гораздо быстрее, чем раньше. Вы ещё объясняете, насколько крупнее нужно сделать заголовок, а у вас уже меняется размер шрифта. Можно сказать “ещё чуть-чуть, ещё чуть-чуть, ой, стоп, верни обратно”, и это работает. На практике пользоваться Skydive в разы быстрее, чем всем, что до этого было в computer use. Меня зовут Борис Цейтлин, возможно вы знаете м</description>
-      <pubDate>Wed, 16 Dec 2026 21:49:38 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121004/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121004</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>ИИ-пузырь лопнул: контракт на Polymarket закрыли</title>
-      <link>https://habr.com/ru/companies/bothub/articles/1121002/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121002</link>
-      <description>ИИ-пузырь наконец-то лопнул, а никто и не заметил. 16 декабря на платформе для ставок на прогнозы Polymarket разрешился контракт «AI bubble burst in 2026?». Читать далее</description>
-      <pubDate>Wed, 16 Dec 2026 21:25:23 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/bothub/articles/1121002/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121002</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>State AGs say they don’t need new laws to rein in frontier AI</title>
-      <link>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</link>
-      <description>Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.</description>
-      <pubDate>Wed, 16 Dec 2026 20:48:54 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</guid>
-      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
