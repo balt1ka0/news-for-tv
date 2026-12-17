@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:02:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:33:03 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Представлен децентрализованный онлайн-кинотеатр Galley</title>
-      <link>https://habr.com/ru/articles/1120646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120646</link>
-      <description>Представлен проект децентрализованного онлайн-кинотеатра Galley . Решение написано на Rust, использует librqbit для загрузки P2P-контента и отдаёт видеопоток внешнему плееру (по умолчанию mpv). Код проекта распространяется подлицензием WTFPL. Есть интерфейс на GTK4/libadwaita и CLI. Читать далее</description>
-      <pubDate>Thu, 17 Dec 2026 02:06:27 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120646</guid>
+      <title>DeepSeek Flash 1214 взял 97% токенов из кеша. Почему на остальные 3% ушло 60% платы за ввод?</title>
+      <link>https://habr.com/ru/articles/1121296/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121296</link>
+      <description>Из 5 012 входных токенов DeepSeek Flash 1214 взял из кеша 4 864. За оставшиеся 148 я заплатил больше, чем за все 4 864 вместе. Как так вышло? Я сверил списания по 16 запросам и сравнил два варианта одного промпта на восьми тестовых заявках. Стоило перенести номер заявки за текст инструкции, и вся серия обошлась на 63,7% дешевле. Все восемь ответов остались верными. А потом я посчитал, что будет, если довести долю попаданий в кеш до 99%. В одном сценарии ввод подешевел бы на 39,2%, в другом подор</description>
+      <pubDate>Thu, 17 Dec 2026 09:30:50 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121296/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121296</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Apple’s Vision Pro “feels like a dead product” to its own retail staff</title>
-      <link>https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/</link>
-      <description>Only 3 of Apple's 269 stores still bother stocking the Vision Pro.</description>
-      <pubDate>Thu, 17 Dec 2026 01:25:21 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Meta’s Muse can now make images and videos, so brace for holiday AI slop</title>
-      <link>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</link>
-      <description>Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.</description>
-      <pubDate>Thu, 17 Dec 2026 01:09:22 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</title>
-      <link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</link>
-      <description>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</description>
-      <pubDate>Thu, 17 Dec 2026 00:21:58 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Psi: мой первый опыт вайб-кодинга</title>
-      <link>https://habr.com/ru/articles/1121026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121026</link>
-      <description>Зачем миру ещё один формат конфигурации, когда уже есть YAML, HOCON и множество других? Я хотел просто перестать угадывать типы значений, примирить любителей скобок и значащих отступов, добавить расширяемые директивы и теги. И заодно проверить, на что способен вайб-кодинг при создании собственного языка. Так появился Psi (Ψ) - не просто формат конфигурации, а основа для декларативных DSL. Читать далее</description>
-      <pubDate>Thu, 17 Dec 2026 00:10:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121026</guid>
+      <title>Почему я выкинул Steam Audio, отказался от WAV‑файлов и написал свой 3D‑аудиодвижок на C++, Faust и Jolt Physics</title>
+      <link>https://habr.com/ru/articles/1121302/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121302</link>
+      <description>Я в одиночку разрабатываю космический 6DoF‑шутер MaxDoF на собственном игровом движке построенном на C++, OGRE‑Next 4, Jolt Physics. Действие происходит в замкнутых и открытых тоннелях и полостях астероидов, где у игрока нет привычного «верха» и «низа» — корабль свободно вращается во всех трёх плоскостях. В такой геометрии обычный стереозвук бесполезен: если в тебя стреляют сверху, снизу или сзади из‑за угла, без честной пространственной акустики невозможно понять, откуда прилетело. Мне нужен бы</description>
+      <pubDate>Thu, 17 Dec 2026 09:29:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121302/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121302</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>CVE-2026-145930 (Dirty Wrap)</title>
-      <link>https://habr.com/ru/articles/1121022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121022</link>
-      <description>Очередной сюрприз от AI в области поиска уязвимостей. Баг в модуле TLS ядра Linux позволяет переписать su в памяти и... ну дальше вы поняли. Получить root</description>
-      <pubDate>Wed, 16 Dec 2026 23:40:56 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121022</guid>
+      <title>Писать код с AI научились все. Кто же теперь будет востребованным?</title>
+      <link>https://habr.com/ru/articles/1121298/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121298</link>
+      <description>Для кого-то AI это кара небесная. Для меня AI стало благословением. Но как бы то ни было, все мы со страхом поглядываем вперед. Что будет дfльше? Когда нас окончательно заменят? И ладно нас. Кем будут наши дети? У меня нет колоды таро или хрустального шара. Но все же, я хочу изложить вам свои мысли о нашем будущем в мире AI технологий. А вы уж сами решите, согласиться со мной или покрутить пальцем у виска. Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 09:25:47 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121298/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121298</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Fintech VC Ribbit Capital eyes $1.5B across 3 new funds</title>
-      <link>https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/</link>
-      <description>Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.</description>
-      <pubDate>Wed, 16 Dec 2026 22:40:04 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт</title>
-      <link>https://habr.com/ru/articles/1121014/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121014</link>
-      <description>Привет, Хабр. Мне 15 лет, и я решил проверить, реально ли собрать с нуля небольшой B2B-сервис с легальным приёмом оплат, настроить эквайринг и довести всё до рабочего релиза. Сделал проект «Отзыв30» — Telegram-бота, который собирает отзывы заведения и трёх конкурентов за последние 30 дней с 2ГИС и Яндекс Карт, прогоняет через нейросеть и выдаёт короткую сводку в чат, а чек НПД отправляется туда же отдельным сообщением. По логам моего пайплайна и статистике использования API на разработку, итерац</description>
-      <pubDate>Wed, 16 Dec 2026 22:18:56 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121014/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121014</guid>
+      <title>Меньше, но точнее: как мы дообучили 26B-модель и обошли 744B-LLM в анализе клиентской обратной связи</title>
+      <link>https://habr.com/ru/companies/alfa/articles/1120794/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120794</link>
+      <description>При решении сложных задач с помощью LLM естественным выбором часто становится крупная универсальная модель. Большой объём параметров помогает ей работать с неоднозначными формулировками, учитывать длинные инструкции и решать задачу без дополнительного обучения. Однако такой запас возможностей увеличивает вычислительную стоимость решения. Наш исходный подход был построен на 744B-модели GLM-5.2. Она преобразовывала зафиксированные оператором итоги разговора с клиентом в структурированное заключени</description>
+      <pubDate>Thu, 17 Dec 2026 09:23:18 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/alfa/articles/1120794/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120794</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как найти компромисс при настройке сетки в DCA-стратегии</title>
-      <link>https://habr.com/ru/articles/1121012/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121012</link>
-      <description>Две сетки одной ширины и стоимости могут вести себя совершенно по-разному. Разбираю шаг, количество страховочных ордеров, динамический шаг и мартингейл, показываю на цифрах, что каждый параметр даёт и что забирает, и рассказываю, как ищу компромисс я. Читать далее</description>
-      <pubDate>Wed, 16 Dec 2026 22:12:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121012/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121012</guid>
+      <title>Google в США заплатит $1 млрд и создаст поисковик без ИИ для школьных занятий</title>
+      <link>https://habr.com/ru/articles/1121292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121292</link>
+      <description>Google согласилась выплатить $1 млрд и разрешить родителям и школам использовать поисковую систему Google Search без режима искусственного интеллекта, чтобы урегулировать претензии Федеральной торговой комиссии США (FTC). Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 09:21:33 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121292</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера</title>
-      <link>https://habr.com/ru/companies/aenix/articles/1121008/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121008</link>
-      <description>Инженер, который пришёл в Kubernetes в 2024 году, сразу видит готовые Deployment, Ingress, RBAC и CRD, но не знает, какую проблему решил каждый из этих объектов и чем пользовались до них. Инженер, который начинал в 2016 году, помнит kubectl rolling-update и PetSet, но мог не заметить, как ту же задачу теперь решают Pod Security Admission и правила на языке CEL. Обоим приходится читать инструкции и чужие манифесты, написанные для разных версий, и обновлять кластеры, которые работают вообще на тре</description>
-      <pubDate>Wed, 16 Dec 2026 22:03:12 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/aenix/articles/1121008/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121008</guid>
+      <title>[Перевод] Как AI меняет инженерную организацию: три трансформации на пути к Product Engineering в EXANTE</title>
+      <link>https://habr.com/ru/articles/1121290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121290</link>
+      <description>Как ИИ меняет роль разработчика? На примере трёх трансформаций в EXANTE рассказываем о переходе к продуктовой инженерии, сокращении cycle time на 27% без роста числа критических инцидентов и новых подходах к разработке и тестированию. Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 09:16:58 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121290</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Как я собираю журналы Claude Code, Codex и Devin — и почему ошибся, посчитав сессии</title>
+      <link>https://habr.com/ru/articles/1121288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121288</link>
+      <description>Как сохранить журналы нескольких кодинг-агентов в zstd, разобрать их в Parquet и не ошибиться при подсчёте сессий и ошибок. Устройство локального архива, SQL для проверки повторов и ограничения собранных данных. Читать далее</description>
+      <pubDate>Thu, 17 Dec 2026 09:16:21 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121288</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>У двух из десяти кандидатов в сферы Дайсона по‑прежнему наблюдается необъяснимое инфракрасное излучение</title>
+      <link>https://habr.com/ru/articles/1120976/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120976</link>
+      <description>В 1960 году Фримен Дайсон предложил увлекательную концепцию сооружения, полностью окружающего звезду и преобразующего значительную часть испускаемого ею излучения в полезную энергию. Такая мегаструктура, получившая название «сфера Дайсона», могла бы быть построена только высокоразвитой внеземной цивилизацией, а обнаружить её можно было бы по выделяемому ею отработанному теплу в виде инфракрасного излучения. В рамках первого шведского проекта по поиску внеземного разума (SETI), получившего назван</description>
+      <pubDate>Thu, 17 Dec 2026 09:14:18 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1120976/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120976</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Двухфакторная аутентификация для Windows и RDP: что учесть при внедрении</title>
+      <link>https://habr.com/ru/companies/orbsoft/articles/1121100/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121100</link>
+      <description>Двухфакторную аутентификацию (2FA) можно добавить к привычному входу в Windows по доменному паролю. После ввода пароля сотрудник подтверждает вход в мобильном приложении или вводит одноразовый код. При удалённом подключении по RDP второй фактор можно запросить ещё до входа в Windows, на шлюзе удалённых рабочих столов (RD Gateway). Мы в Орбсофт разрабатываем Simple2FA и помогаем компаниям внедрять двухфакторную аутентификацию. Разберём, когда достаточно проверки на шлюзе, как подключить второй фа</description>
+      <pubDate>Thu, 17 Dec 2026 09:10:17 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/orbsoft/articles/1121100/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121100</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Техпис в мире железа: чему не научат за рабочим столом</title>
+      <link>https://habr.com/ru/companies/openyard/articles/1121278/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121278</link>
+      <description>Однажды я провел почти восемь часов на сборочном участке, наблюдая за тем, как сотрудники устанавливают вентиляторы. За всю смену я ни разу не услышал слово «вентилятор». На производстве их привыкли называть фанами. Об этом я узнал после того, как написал свою первую инструкцию по их установке. Я работаю техническим писателем в OpenYard, российском разработчике и производителе серверного оборудования. Занимаюсь документацией для производства и заказчиков, готовлю материалы для сертификации обору</description>
+      <pubDate>Thu, 17 Dec 2026 09:07:06 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/openyard/articles/1121278/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121278</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
