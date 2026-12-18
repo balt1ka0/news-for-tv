@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:39:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:39:08 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Архитектура Солнечной системы: инженерный аванпроект ядерно-плазменного комплекса «ЯПКРС» — от кипящей серы до 550 а.е</title>
-      <link>https://habr.com/ru/articles/1122124/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122124</link>
-      <description>Почему ядерные буксиры спотыкаются о радиаторы и ксенон — и как кипящая сера с йодом решает эту проблему К середине 2020-х годов многоразовые первые ступени стали рутиной, а сверхтяжёлые носители снизили цену вывода груза на низкую околоземную орбиту. Однако за пределами НОО мировая космонавтика по-прежнему заперта в узком коридоре формулы Циолковского: Δv = Isp · g₀ · ln(m₀ / mₖ) Любой химический двигатель ограничен удельным импульсом I sp ≈ 350–465 с — рабочее тело и источник энергии здесь одн</description>
-      <pubDate>Fri, 18 Dec 2026 18:32:34 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122124/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122124</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>24 декабря 2026 года состоится новогоднее стрим-шоу «НашЫ Игры 2027» подводящее итоги года отечественного геймдейва</title>
-      <link>https://habr.com/ru/articles/1122184/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122184</link>
-      <description>Независимое игровое шоу "НашЫ Игры" (Ы это не опечатка, а "чтоб никто не догадался" ) , созданное для поддержки отечественных разработчиков игр, в очередной раз расширяет свой формат и совместно с VK Play запускает "НАШЫ ИГРЫ 2027: Новогоднее стрим-шоу" , трансляция которого состоится 24 декабря 2026 года в 18:00 по московскому времени . На данном онлайн-мероприятии, организаторы шоу подведут итоги уходящего года для отечественных разработчиков игр, и попробуют узнать что принесет нашей игровой </description>
-      <pubDate>Fri, 18 Dec 2026 18:12:20 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122184/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122184</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Исследователи изучают геном женщины, более 30 лет впадавшей зимой во что‑то вроде спячки</title>
-      <link>https://habr.com/ru/articles/1122178/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122178</link>
-      <description>Зимой многие животные впадают в спячку — состояние пониженной метаболической активности со значительным снижением температуры тела. Эта адаптация помогает им пережить холодную погоду и нехватку пищи. Как правило, приматы, включая человека, в спячку не впадают. Именно поэтому открытие специалистов Медицинского центра Амстердамского университета оказалось столь примечательным. Доцент Чунься И [Chun‑Xia Yi] описала случай пациентки, которая на протяжении всей своей взрослой жизни каждую зиму впадал</description>
-      <pubDate>Fri, 18 Dec 2026 17:55:51 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122178/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122178</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Не забивайте пользователям голову</title>
-      <link>https://habr.com/ru/articles/1122174/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122174</link>
-      <description>Мы привыкли оценивать удобство продукта целиком: раздать опросник после теста, посчитать средний балл и сравнить с прошлым релизом. Но пользователь уходит к конкуренту не от «приложения в целом», а от конкретного сценария, в котором ему пришлось слишком много держать в голове. Теория когнитивной нагрузки (cognitive load theory) позволяет мерить простоту использования именно там — в коротком сценарии, и сразу видеть, что в нём мешает: сама задача или интерфейс. Разберёмся, почему простота вообще </description>
-      <pubDate>Fri, 18 Dec 2026 17:38:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122174/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122174</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Открытая база на 494 кода ошибок бытовой техники, генератор 40 PDF-памяток А4 и два бота-диагноста (Telegram + MAX)</title>
-      <link>https://habr.com/ru/articles/1122168/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122168</link>
-      <description>Когда ночью посудомойка Bosch встаёт с кодом E15 или стиральная машина LG не сливает воду и показывает OE , рефлекс один — вбить код с телефона в поиск. Но вместо короткой таблицы на три строки выдача почти всегда встречает SEO-фермами с заголовком «выезд 0 руб., ремонт от 490 руб.». Суть ошибки там размазана на пять экранов воды, а поверх висят кнопки срочного вызова. Дальше сценарий известен: человек вызывает мастера за 490 рублей, тот разбирает прибор и выкатывает чек на 20 000 рублей — хотя </description>
-      <pubDate>Fri, 18 Dec 2026 17:21:45 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122168/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122168</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’</title>
-      <link>https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/</link>
-      <description>The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.</description>
-      <pubDate>Fri, 18 Dec 2026 17:04:15 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/</guid>
+      <title>Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates</title>
+      <link>https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/</link>
+      <description>In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.</description>
+      <pubDate>Fri, 18 Dec 2026 22:30:13 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года</title>
-      <link>https://habr.com/ru/articles/1122162/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122162</link>
-      <description>Исследователи General Reasoning выпустили Relic‑Y2K-20B‑Chat — языковую модель на 20 млрд параметров с границей знаний до 31 декабря 1999 года. Модель отвечает так, будто XXI век ещё не наступил, а информацию ищет в интернете до 2000 года. Веса модели открыты. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 16:30:27 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122162/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122162</guid>
+      <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
+      <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
+      <description>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.</description>
+      <pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
+      <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
+      <description>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</description>
+      <pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp</title>
+      <link>https://habr.com/ru/companies/raft/articles/1122146/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122146</link>
+      <description>Всем привет! Меня зовут Артем, я DS в RnD команде компании Raft. Сегодня я хотел бы рассказать о sherpa-onnx и LiteRT LM и о том, как мы внедряли эти решения в наши задачи. В частности, речь пойдёт о распознавании русской речи и их обработке локально на CPU и о том, какие модели показали себя лучше. Это больше заметка, чем полноценная статья, и я постарался собрать только то, что может быть полезно. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 19:59:58 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/raft/articles/1122146/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122146</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как же всё-таки хорошо быть безработным, когда у тебя есть Codex</title>
-      <link>https://habr.com/ru/articles/1122160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122160</link>
-      <description>Столько всего нового можно изучить и сделать. А главное — наконец-то добраться до проектов, которые годами откладывал на «когда будет свободное время». Свободное время наступило. Причём сразу в промышленных масштабах 😁 Я продуктовый дизайнер. И, как у любого уважающего себя дизайнера, у меня накопилось изрядное количество идей, которые было бы прикольно реализовать. У некоторых даже были макеты в Фигме. Что, согласитесь, уже довольно серьёзная стадия разработки собственного продукта. Читать дале</description>
-      <pubDate>Fri, 18 Dec 2026 16:27:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122160</guid>
+      <title>Перекидные часы на ESP32</title>
+      <link>https://habr.com/ru/articles/1122220/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122220</link>
+      <description>После того, как мы научились выводить точки и символы на ILI9341 , захотелось что-нибудь на нём нарисовать. Что можно первое нарисовать, после того как написал “Привет, Мир!”? На ум приходят часы. Мой первый смартфон был HTC Desire и мне очень нравились его часы - так что буду рисовать их. Перекидные часы с двумя тёмными карточками, часы и минуты. При смене цифры верхняя половина карточки падала вниз, открывая новую. У перекидных часов карточка падает за две трети секунды и в конце слегка подпры</description>
+      <pubDate>Fri, 18 Dec 2026 19:38:32 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122220/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122220</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Усиление защиты процессов VirtualBox в Windows: версия 2026 года, или что значит один бит между друзьями?</title>
-      <link>https://habr.com/ru/companies/otus/articles/1118066/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118066</link>
-      <description>Даже при наличии нескольких уровней защиты процессов расхождения в логике работы системных компонентов могут привести к серьёзным уязвимостям. Повторное исследование VirtualBox под Windows спустя девять лет показало, что особенности .NET Framework позволяют обойти некоторые механизмы контроля целостности кода. В статье разбираемся, как возникла эта уязвимость, почему проблема вышла за пределы VirtualBox и при чём здесь всего один бит в заголовке PE-файла. Разобрать уязвимость</description>
-      <pubDate>Fri, 18 Dec 2026 16:15:30 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/otus/articles/1118066/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118066</guid>
+      <title>TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt</title>
+      <link>https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/</link>
+      <description>In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.</description>
+      <pubDate>Fri, 18 Dec 2026 19:29:10 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Токсичность как метрика. Можно ли оценить качество общения в чатах? История длиной в 6 лет</title>
+      <link>https://habr.com/ru/articles/1122176/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122176</link>
+      <description>Можно ли получить в чате исчерпывающий ответ на свой вопрос и больше не захотеть туда писать? Искала людей, с которыми мне было бы интересно и комфортно общаться, а в итоге разработала собственный рубрикатор оценки токсичности чата, сравнила 47 чатов по девяти параметрам, потратила на это 6 лет. На первом этапе IT-сообщества получили самые высокие оценки по эпистемической компетентности и самые низкие - по социальной инклюзии. Показатель социальной токсичности в IT-сообществах оказался выше, чем</description>
+      <pubDate>Fri, 18 Dec 2026 19:12:36 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122176/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122176</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Увеличил свои точные часы вчетверо, до 2,31 метра: прошивка осталась общей с маленькими</title>
-      <link>https://habr.com/ru/articles/1122158/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122158</link>
-      <description>mitxela делает точные часы Precision Clock с семисегментными цифрами высотой в дюйм. Сначала он решил собрать такие же вдвое больше, а потом нашёл в продаже пятидюймовые цифры и увеличил часы вчетверо. Прошивку по возможности хотелось не трогать, но сегментам больших цифр нужно 8–10 В, а самым большим 14–18 В, тогда как в исходной схеме яркость задают буферные микросхемы с питанием 1,8–3,6 В. Автор подал выходы этих буферов на затворы MOSFET: чем выше уровень сигнала, тем больше ток через сегмен</description>
-      <pubDate>Fri, 18 Dec 2026 16:14:49 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122158/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122158</guid>
+      <title>[Перевод] Собрал руками плату 10×12 мм с ПЛИС и STM32, а ПЛИС перестала прошиваться по JTAG</title>
+      <link>https://habr.com/ru/articles/1122214/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122214</link>
+      <description>Инженер Эндрю Зоненберг решил проверить, насколько маленькую полезную плату он сможет собрать руками. Получился модуль 10,1 × 12,2 мм: ПЛИС Efinix Trion T20, микроконтроллер STM32L431 и ещё шесть микросхем в корпусах WLCSP, то есть почти голые кристаллы с шариками припоя, а вокруг конденсаторы и резисторы 0201. Пасту он наносил через трафарет, совмещённый под микроскопом, детали ставил пинцетом, а паял в конвекционной печи-тостере. Плата заработала, но пока в ПЛИС выполнялась одна прошивка, загр</description>
+      <pubDate>Fri, 18 Dec 2026 19:09:54 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122214/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122214</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday</title>
+      <link>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</link>
+      <description>Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]</description>
+      <pubDate>Fri, 18 Dec 2026 19:01:12 +0000</pubDate>
+      <guid>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Google выпустила Gemini Helium</title>
+      <link>https://habr.com/ru/companies/bothub/articles/1122206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122206</link>
+      <description>Google представила Gemini Helium. Новая, быстрая и относительно дешевая модель для повседневной работы с большим количеством запросов. Лучше всего походит для разработки, автоматизации процессов и многошаговых задач. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 18:56:45 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/bothub/articles/1122206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122206</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
