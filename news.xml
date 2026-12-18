@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:17:05 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries</title>
-      <link>https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon</link>
-      <description>The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate "last mile deliveries" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]</description>
-      <pubDate>Thu, 17 Dec 2026 23:52:44 +0000</pubDate>
-      <guid>https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Dreame drops out of CES 2027 amid signs of financial trouble</title>
-      <link>https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble</link>
-      <description>At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]</description>
-      <pubDate>Thu, 17 Dec 2026 23:05:35 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Netflix will stream the World Cup in 2030 and 2034</title>
-      <link>https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034</link>
-      <description>Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]</description>
-      <pubDate>Thu, 17 Dec 2026 23:04:20 +0000</pubDate>
-      <guid>https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Tesla Cybercab crash in Texas comes amid robotaxi expansion</title>
-      <link>https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/</link>
-      <description>The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.</description>
-      <pubDate>Thu, 17 Dec 2026 22:55:45 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Grok offered suicide advice to a man who gambled away his savings, lawsuit says</title>
-      <link>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</link>
-      <description>The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.</description>
-      <pubDate>Thu, 17 Dec 2026 22:16:36 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Googlebooks are getting a new Apps Lab for running Linux apps</title>
-      <link>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</link>
-      <description>Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]</description>
-      <pubDate>Thu, 17 Dec 2026 22:00:03 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Congress found a guy they’re madder at than Jensen Huang</title>
-      <link>https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing</link>
-      <description>Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]</description>
-      <pubDate>Thu, 17 Dec 2026 21:56:23 +0000</pubDate>
-      <guid>https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Топ вопросов на собеседовании Frontend‑разработчика в 2027 году</title>
-      <link>https://habr.com/ru/articles/1121692/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121692</link>
-      <description>Подборка вопросов, которые стоит изучить перед техническим собеседованием на позицию Frontend Developer. Вопросы разделены по технологиям и темам: от HTML и CSS до JavaScript, TypeScript, React, Next.js, браузерных API и архитектуры приложений. Читать далее</description>
-      <pubDate>Thu, 17 Dec 2026 21:49:06 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121692/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121692</guid>
+      <title>Операционная система для корпоративного ИИ: разбираем архитектуру «Т1 Сайбокс» по модулям</title>
+      <link>https://habr.com/ru/companies/T1Holding/articles/1121430/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121430</link>
+      <description>Привет, Хабр! Я Валерий Курышев, директор по разработке продукта Т1 Сайбокс, направления «Искусственный интеллект» (ИТ‑холдинг Т1). Сколько ИИ‑пилотов в вашей компании дошли до промышленной эксплуатации? Уверен, что далеко не каждый первый, и наверное, даже не каждый пятый. Кстати, в среднем по рынку , не больше 7–10%.Остальные умирают не потому, что модель плохо отвечает, а потому, что под ней нет инфраструктуры, которую ИБ согласует, эксплуатация примет, а финансисты смогут посчитать. При этом</description>
+      <pubDate>Fri, 18 Dec 2026 06:11:44 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/T1Holding/articles/1121430/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121430</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>VW spinoff Scout Motors will build an off-road Audi for the US market</title>
-      <link>https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/</link>
-      <description>The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.</description>
-      <pubDate>Thu, 17 Dec 2026 21:03:48 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/</guid>
-      <category>TechCrunch</category>
+      <title>Google Play обяжет разработчиков адаптировать игры под складные смартфоны</title>
+      <link>https://habr.com/ru/articles/1121734/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121734</link>
+      <description>С августа 2027 года Google Play начнёт требовать от новых игр и обновлений соответствовать базовому стандарту поддержки складных смартфонов — Tier 3 (Ready). Уже с апреля 2027 года магазин приложений будет просить загружать минимум три скриншота для складных экранов. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 06:11:23 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121734/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121734</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>I’ve tested many Switch 2 controllers, and these are the best</title>
-      <link>https://www.theverge.com/tech/791574/best-switch-2-controllers</link>
-      <description>If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]</description>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/791574/best-switch-2-controllers</guid>
-      <category>The Verge</category>
+      <title>Meta* открыла код Origami Studio — собственного инструмента для создания прототипов приложений</title>
+      <link>https://habr.com/ru/articles/1121732/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121732</link>
+      <description>Meta* открыла исходный код Origami Studio — инструмента для создания интерактивных прототипов приложений. В компании отмечают, что на протяжении десяти лет с помощью Origami создавали продукты внутри Meta* и в других командах. Теперь сообщество может изучать устройство программы и предлагать улучшения. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 05:36:21 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121732/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121732</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Я год платила программисту 1С, а потом сама сделала за месяц то, чего ждала от него</title>
+      <link>https://habr.com/ru/articles/1108378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108378</link>
+      <description>В конце 2024 года мне понадобилась своя 1С. У меня интернет-магазины, продажи идут в переписке, и типовые конфигурации под это не подходили. Мне нужно было, чтобы заказы из CRM сами попадали в учёт, менеджерам считался процент от их заказов, было видно, сколько денег у компании и куда они уходят, а выписка из банка подтягивалась сама. Я нашла программиста, и он начал писать собственную конфигурацию. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 05:13:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1108378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108378</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению</title>
+      <link>https://habr.com/ru/articles/1121730/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121730</link>
+      <description>Apple опубликовала код и веса FLiTo — модели машинного обучения, которая генерирует трёхмерные объекты по одному изображению. Нейросеть работает локально, и на MacBook с чипом M5 одношаговая версия справляется за 3,2 секунды, а на ускорителе Nvidia B200 — за 0,2 секунды. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 04:59:00 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121730/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121730</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Без VPN висит, с VPN тоже: две сетевые ловушки iOS-приложения, которые мы нашли по журналам и записи трафика</title>
+      <link>https://habr.com/ru/articles/1121728/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121728</link>
+      <description>Три дня подряд нам писали одно и то же: «Без VPN приложение не грузится. С VPN всё работает». А когда мы с этим разобрались, выяснилось, что и с VPN не всё гладко: сразу после включения VPN приложение 20–25 секунд стоит намертво, а потом как ни в чём не бывало оживает. Прозвучит как шутка, но для российского разработчика это перевёрнутая картина мира. Обычно жалуются наоборот: с VPN не открывается российский сервер. А тут человек сидит в Москве, на московском операторе, открывает приложение, кот</description>
+      <pubDate>Fri, 18 Dec 2026 04:42:00 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121728/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121728</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Почему уменьшить порцию — проще, чем сесть на диету с изменением рациона</title>
+      <link>https://habr.com/ru/articles/1121726/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121726</link>
+      <description>Объяснение - вполне физиологичное и даже, пожалуй, научное. Не эзотерика и мои домыслы, я лишь в практику похудения переложил.Нашёл я это объяснение в прекрасной книге Джулии Эндерс "Очаровательный кишечник". Кстати, эта книга сильно повлияла на все мои эксперименты с едой и телом, так что рекомендую к прочтению. Т.к. книга про кишечник, то в ней много про микрофлору и энтеральную нервную систему (ЭНС). Микрофлора - это бактерии, которые живут в кишечнике. У всех они разные, и зависят, по больше</description>
+      <pubDate>Fri, 18 Dec 2026 04:28:57 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121726/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121726</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Вышел эмулятор QEMU 11.2</title>
+      <link>https://habr.com/ru/articles/1121414/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121414</link>
+      <description>Во второй половине декабря 2026 года вышел эмулятор QEMU 11.2 . Открытый проект QEMU позволяет запустить приложение, собранное для одной аппаратной платформы, на системе с совершенно иной архитектурой, например, выполнить программу для ARM на x86-совместимом ПК. В режиме виртуализации в QEMU производительность выполнения кода в изолированном окружении близка к аппаратной системе за счёт прямого выполнения инструкций на CPU и задействования гипервизора Xen или модуля KVM. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 04:16:22 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121414/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121414</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Смеялся над волнами банов Claude. Пришлось писать патч для Antigravity CLI</title>
+      <link>https://habr.com/ru/articles/1121718/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121718</link>
+      <description>Лет пятнадцать я писал код руками, и мне это нравилось. Петпроекты почти всегда не стреляли, но куда деваться. Чтобы не сгорать на работе и не застаиваться, я всё время что-то придумывал. До ИИ это было долго. Зато процесс волшебный. Засыпаешь, и в голове крутится, как лучше написать код, чтобы починить баг или докрутить фичу. Кайф. А потом пришёл Клод. И я подсел. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 03:26:38 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121718/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121718</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Промпт вместо профессии? Эффективность программистов в вайбкодинге</title>
+      <link>https://habr.com/ru/articles/1121714/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121714</link>
+      <description>На примере небольшого, но полноценного веб-сервиса попробую честно ответить на вопрос: нужны ли в вайбкодинге программистское образование и опыт, или хватит толкового человека с хорошей ИИ-моделью? Есть ли у профессионала хоть какое-то преимущество? Я собрал сервис вишлистов исключительно вайбкодингом: не выбирал стек, не изучал структуру проекта, не пользовался профессиональными знаниями. По крайней мере сознательно не пользовался. На всё про всё ушло 7 дней, 30 часов работы, 420 реплик и 8 тыс</description>
+      <pubDate>Fri, 18 Dec 2026 02:33:53 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121714/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121714</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
