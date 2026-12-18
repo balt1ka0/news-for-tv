@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:17:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:40:05 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Операционная система для корпоративного ИИ: разбираем архитектуру «Т1 Сайбокс» по модулям</title>
-      <link>https://habr.com/ru/companies/T1Holding/articles/1121430/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121430</link>
-      <description>Привет, Хабр! Я Валерий Курышев, директор по разработке продукта Т1 Сайбокс, направления «Искусственный интеллект» (ИТ‑холдинг Т1). Сколько ИИ‑пилотов в вашей компании дошли до промышленной эксплуатации? Уверен, что далеко не каждый первый, и наверное, даже не каждый пятый. Кстати, в среднем по рынку , не больше 7–10%.Остальные умирают не потому, что модель плохо отвечает, а потому, что под ней нет инфраструктуры, которую ИБ согласует, эксплуатация примет, а финансисты смогут посчитать. При этом</description>
-      <pubDate>Fri, 18 Dec 2026 06:11:44 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/T1Holding/articles/1121430/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121430</guid>
+      <title>Автоматизация тестирования сетевого ПО: Python, pytest и Netmiko на виртуальных и железных стендах</title>
+      <link>https://habr.com/ru/companies/infowatch/articles/1121898/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121898</link>
+      <description>Привет, Хабр! Меня зовут Даниил Игнатьев, я инженер по автоматизированному тестированию в InfoWatch ARMA, до этого успел поработать и в других сферах. В этой статье расскажу, как мы автоматизировали тестирование межсетевого экрана: какой инструмент выбрали для работы по SSH, как построили поверх него собственную библиотеку, как работаем с сетевым трафиком и чем отличается тестирование на виртуальных машинах от тестирования на железе. Что мы тестируем и зачем вообще нужен межсетевой экран Наше по</description>
+      <pubDate>Fri, 18 Dec 2026 13:32:24 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/infowatch/articles/1121898/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121898</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Google Play обяжет разработчиков адаптировать игры под складные смартфоны</title>
-      <link>https://habr.com/ru/articles/1121734/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121734</link>
-      <description>С августа 2027 года Google Play начнёт требовать от новых игр и обновлений соответствовать базовому стандарту поддержки складных смартфонов — Tier 3 (Ready). Уже с апреля 2027 года магазин приложений будет просить загружать минимум три скриншота для складных экранов. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 06:11:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121734/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121734</guid>
+      <title>Как синтетические данные помогают в исследованиях лекарств</title>
+      <link>https://habr.com/ru/companies/astrazeneca/articles/1122026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122026</link>
+      <description>Можно ли сделать клинические исследования быстрее, не снижая достоверности их результатов? Для фармацевтической индустрии сегодня это один из ключевых вопросов: разработка нового лекарства занимает годы, а около 80% клинических исследований не укладываются в запланированные сроки набора пациентов. Особенно остро проблема стоит в исследованиях терапии редких заболеваний, когда найти достаточное количество участников, в том числе для контрольной группы, бывает непросто. В результате затягивается п</description>
+      <pubDate>Fri, 18 Dec 2026 13:32:04 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/astrazeneca/articles/1122026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122026</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Meta* открыла код Origami Studio — собственного инструмента для создания прототипов приложений</title>
-      <link>https://habr.com/ru/articles/1121732/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121732</link>
-      <description>Meta* открыла исходный код Origami Studio — инструмента для создания интерактивных прототипов приложений. В компании отмечают, что на протяжении десяти лет с помощью Origami создавали продукты внутри Meta* и в других командах. Теперь сообщество может изучать устройство программы и предлагать улучшения. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 05:36:21 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121732/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121732</guid>
+      <title>Можно ли сэкономить 25% токенов на проектной документации и научить ИИ‑агента запоминать контекст между чатами</title>
+      <link>https://habr.com/ru/articles/1122060/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122060</link>
+      <description>Известно, что русский текст зачастую занимает больше токенов, чем английский (зависит от токенизатора). Моя проблема в том, что с английским у меня отношения «на вы», бегло читать на нём я не могу, а писать промпты тем более. Но очевидно, что постоянное использование переводчика существенно замедлит работу. Поэтому со своими ИИ‑агентами общаюсь по‑русски. Но я подумал, зачем тратить токены, чтобы агент писал по‑русски самому себе? В статье рассказываю, сколько реально получилось сэкономить и сто</description>
+      <pubDate>Fri, 18 Dec 2026 13:31:31 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122060/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122060</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Я год платила программисту 1С, а потом сама сделала за месяц то, чего ждала от него</title>
-      <link>https://habr.com/ru/articles/1108378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108378</link>
-      <description>В конце 2024 года мне понадобилась своя 1С. У меня интернет-магазины, продажи идут в переписке, и типовые конфигурации под это не подходили. Мне нужно было, чтобы заказы из CRM сами попадали в учёт, менеджерам считался процент от их заказов, было видно, сколько денег у компании и куда они уходят, а выписка из банка подтягивалась сама. Я нашла программиста, и он начал писать собственную конфигурацию. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 05:13:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1108378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108378</guid>
+      <title>Новый год в Apache Superset: снег, гирлянда и Санта одним файлом</title>
+      <link>https://habr.com/ru/articles/1122056/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122056</link>
+      <description>С чего всё началось В декабре у меня появилось немного свободного времени, и я решил поднять коллегам настроение перед Новым годом. Нашим Superset каждый день пользуются почти все отделы: смотрят заказы, сборку, склад. Конец года, все устали, и мне захотелось добавить в рабочий инструмент немного праздника. Открываешь отчёт, а там идёт снег. Сначала я думал, что управлюсь за полчаса: в Superset есть CSS-шаблоны, накидаю стилей и готово. Но быстро понял, что CSS-шаблон работает только внутри одно</description>
+      <pubDate>Fri, 18 Dec 2026 13:29:50 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122056/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122056</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению</title>
-      <link>https://habr.com/ru/articles/1121730/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121730</link>
-      <description>Apple опубликовала код и веса FLiTo — модели машинного обучения, которая генерирует трёхмерные объекты по одному изображению. Нейросеть работает локально, и на MacBook с чипом M5 одношаговая версия справляется за 3,2 секунды, а на ускорителе Nvidia B200 — за 0,2 секунды. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 04:59:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121730/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121730</guid>
+      <title>Linux-одиссея. Как Service Desk приручал пингвинов в мире Windows</title>
+      <link>https://habr.com/ru/companies/kaspersky/articles/1121882/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121882</link>
+      <description>Когда меня перевели из стажера в администраторы ко мне подошел руководитель: — Теперь ты занимаешься Linux. Отлично, по рукам! Только до этого момента я ни разу самостоятельно не устанавливал Linux на компьютер. Вся наша пользовательская инфраструктура была построена преимущественно вокруг Windows. Если с Windows-машиной было понятно, что делать, то подготовка рабочего места разработчика на Linux могла превратиться в отдельный исследовательский проект с привлечением специалистов из нескольких от</description>
+      <pubDate>Fri, 18 Dec 2026 13:27:30 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/kaspersky/articles/1121882/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121882</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Без VPN висит, с VPN тоже: две сетевые ловушки iOS-приложения, которые мы нашли по журналам и записи трафика</title>
-      <link>https://habr.com/ru/articles/1121728/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121728</link>
-      <description>Три дня подряд нам писали одно и то же: «Без VPN приложение не грузится. С VPN всё работает». А когда мы с этим разобрались, выяснилось, что и с VPN не всё гладко: сразу после включения VPN приложение 20–25 секунд стоит намертво, а потом как ни в чём не бывало оживает. Прозвучит как шутка, но для российского разработчика это перевёрнутая картина мира. Обычно жалуются наоборот: с VPN не открывается российский сервер. А тут человек сидит в Москве, на московском операторе, открывает приложение, кот</description>
-      <pubDate>Fri, 18 Dec 2026 04:42:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121728/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121728</guid>
+      <title>DevOps и автотестирование в 1С: как встроить ИИ в процесс разработки</title>
+      <link>https://habr.com/ru/companies/infostart/articles/1122054/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122054</link>
+      <description>ИИ-агенты уже могут писать код, участвовать в код-ревью и составлять сценарии тестирования. Перед командами разработки встаёт вопрос: как проверять предложенные искусственным интеллектом изменения и встроить эти проверки в существующий процесс выпуска релизов? В 2027 году ИТ-лаборатория Инфостарта обновит программы двух курсов: «AI DevOps-инженер по 1С» и «Автоматизированное тестирование в 1С» . В обоих появятся материалы о работе с ИИ-агентами. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 13:26:58 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/infostart/articles/1122054/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122054</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Почему уменьшить порцию — проще, чем сесть на диету с изменением рациона</title>
-      <link>https://habr.com/ru/articles/1121726/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121726</link>
-      <description>Объяснение - вполне физиологичное и даже, пожалуй, научное. Не эзотерика и мои домыслы, я лишь в практику похудения переложил.Нашёл я это объяснение в прекрасной книге Джулии Эндерс "Очаровательный кишечник". Кстати, эта книга сильно повлияла на все мои эксперименты с едой и телом, так что рекомендую к прочтению. Т.к. книга про кишечник, то в ней много про микрофлору и энтеральную нервную систему (ЭНС). Микрофлора - это бактерии, которые живут в кишечнике. У всех они разные, и зависят, по больше</description>
-      <pubDate>Fri, 18 Dec 2026 04:28:57 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121726/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121726</guid>
+      <title>Рабочее место без границ: VDI и ВКС как единая система</title>
+      <link>https://habr.com/ru/companies/spacevm/articles/1122034/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122034</link>
+      <description>Когда компания внедряет виртуальные рабочие места, основное внимание обычно уделяют безопасности, управлению и централизованной инфраструктуре. Видеосвязь при этом часто воспринимается как уже привычный сервис, который должен без проблем работать и в новой среде. На первый взгляд всё просто: перенёс клиент в виртуальную машину — и готово. Но на практике именно здесь нередко возникают первые сложности. Через некоторое время после запуска VDI начинают появляться жалобы: на встречах тормозит видео,</description>
+      <pubDate>Fri, 18 Dec 2026 13:25:33 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/spacevm/articles/1122034/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122034</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Вышел эмулятор QEMU 11.2</title>
-      <link>https://habr.com/ru/articles/1121414/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121414</link>
-      <description>Во второй половине декабря 2026 года вышел эмулятор QEMU 11.2 . Открытый проект QEMU позволяет запустить приложение, собранное для одной аппаратной платформы, на системе с совершенно иной архитектурой, например, выполнить программу для ARM на x86-совместимом ПК. В режиме виртуализации в QEMU производительность выполнения кода в изолированном окружении близка к аппаратной системе за счёт прямого выполнения инструкций на CPU и задействования гипервизора Xen или модуля KVM. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 04:16:22 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121414/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121414</guid>
+      <title>CI на двух домашних ПК: как задания перестали ждать раннер, а браузерные тесты пошли вдвое быстрее</title>
+      <link>https://habr.com/ru/articles/1122050/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122050</link>
+      <description>Сборки и тесты CI нашего сайта объявлений идут не в облаке, а на двух домашних ПК. Код параллельно пишут несколько ИИ-агентов, и каждый гоняет свои проверки. Однажды сводка показала, что задание идёт 2 минуты, а раннера ждёт 22. Расскажу, как я раздаю задания между машинами, как считаю их память и почему браузерные тесты шли вдвое дольше, чем могли. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 13:22:01 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122050/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122050</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Смеялся над волнами банов Claude. Пришлось писать патч для Antigravity CLI</title>
-      <link>https://habr.com/ru/articles/1121718/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121718</link>
-      <description>Лет пятнадцать я писал код руками, и мне это нравилось. Петпроекты почти всегда не стреляли, но куда деваться. Чтобы не сгорать на работе и не застаиваться, я всё время что-то придумывал. До ИИ это было долго. Зато процесс волшебный. Засыпаешь, и в голове крутится, как лучше написать код, чтобы починить баг или докрутить фичу. Кайф. А потом пришёл Клод. И я подсел. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 03:26:38 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121718/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121718</guid>
+      <title>«ИИ обретёт сознание — но не случайно»: Сергей Марков о вайб-кодинге, агентах и Нобелевских открытиях</title>
+      <link>https://habr.com/ru/articles/1122048/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122048</link>
+      <description>Пока одни спорят, заменят ли нейросети программистов, а другие уже строят «фабрики» моделей, вопросы становятся всё острее: если искусственный интеллект научился писать код, зачем человеку годами учиться программированию? Кто сегодня находится под большей угрозой – джун, который растёт вместе с Claude, или мидл, привыкший работать по-старому? Могут ли сто ИИ-агентов действительно заменить отдел компании, почему чат-боту опасно бездумно отдавать документы и чувствительные данные и что случится, е</description>
+      <pubDate>Fri, 18 Dec 2026 13:19:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122048/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122048</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Промпт вместо профессии? Эффективность программистов в вайбкодинге</title>
-      <link>https://habr.com/ru/articles/1121714/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121714</link>
-      <description>На примере небольшого, но полноценного веб-сервиса попробую честно ответить на вопрос: нужны ли в вайбкодинге программистское образование и опыт, или хватит толкового человека с хорошей ИИ-моделью? Есть ли у профессионала хоть какое-то преимущество? Я собрал сервис вишлистов исключительно вайбкодингом: не выбирал стек, не изучал структуру проекта, не пользовался профессиональными знаниями. По крайней мере сознательно не пользовался. На всё про всё ушло 7 дней, 30 часов работы, 420 реплик и 8 тыс</description>
-      <pubDate>Fri, 18 Dec 2026 02:33:53 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121714/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121714</guid>
+      <title>SWCHECK. Как мы автоматизировали проверку коммутации ПАК</title>
+      <link>https://habr.com/ru/companies/rubytech/articles/1121544/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121544</link>
+      <description>Привет, Хабр! Меня зовут Мансур, я инженер в Техническом центре Группы Rubytech. Моя команда отвечает за настройку сетевого оборудования в программно-аппаратных комплексах (ПАК) и участвует в ПНР (пуско-наладочных работах) сетевой инфраструктуры. В этой статье я расскажу, что такое SWCHECK, и как он помогает нам в работе. Бытует мнение, что, если линк поднялся, пакеты бегают туда-сюда, и все выглядит так, будто все хорошо — значит, все хорошо. Но это не так. Даже при поднятом линке совсем не фак</description>
+      <pubDate>Fri, 18 Dec 2026 13:16:05 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/rubytech/articles/1121544/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121544</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
