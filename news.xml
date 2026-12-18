@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:40:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:39:38 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Автоматизация тестирования сетевого ПО: Python, pytest и Netmiko на виртуальных и железных стендах</title>
-      <link>https://habr.com/ru/companies/infowatch/articles/1121898/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121898</link>
-      <description>Привет, Хабр! Меня зовут Даниил Игнатьев, я инженер по автоматизированному тестированию в InfoWatch ARMA, до этого успел поработать и в других сферах. В этой статье расскажу, как мы автоматизировали тестирование межсетевого экрана: какой инструмент выбрали для работы по SSH, как построили поверх него собственную библиотеку, как работаем с сетевым трафиком и чем отличается тестирование на виртуальных машинах от тестирования на железе. Что мы тестируем и зачем вообще нужен межсетевой экран Наше по</description>
-      <pubDate>Fri, 18 Dec 2026 13:32:24 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/infowatch/articles/1121898/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121898</guid>
+      <title>Архитектура Солнечной системы: инженерный аванпроект ядерно-плазменного комплекса «ЯПКРС» — от кипящей серы до 550 а.е</title>
+      <link>https://habr.com/ru/articles/1122124/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122124</link>
+      <description>Почему ядерные буксиры спотыкаются о радиаторы и ксенон — и как кипящая сера с йодом решает эту проблему К середине 2020-х годов многоразовые первые ступени стали рутиной, а сверхтяжёлые носители снизили цену вывода груза на низкую околоземную орбиту. Однако за пределами НОО мировая космонавтика по-прежнему заперта в узком коридоре формулы Циолковского: Δv = Isp · g₀ · ln(m₀ / mₖ) Любой химический двигатель ограничен удельным импульсом I sp ≈ 350–465 с — рабочее тело и источник энергии здесь одн</description>
+      <pubDate>Fri, 18 Dec 2026 18:32:34 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122124/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122124</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как синтетические данные помогают в исследованиях лекарств</title>
-      <link>https://habr.com/ru/companies/astrazeneca/articles/1122026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122026</link>
-      <description>Можно ли сделать клинические исследования быстрее, не снижая достоверности их результатов? Для фармацевтической индустрии сегодня это один из ключевых вопросов: разработка нового лекарства занимает годы, а около 80% клинических исследований не укладываются в запланированные сроки набора пациентов. Особенно остро проблема стоит в исследованиях терапии редких заболеваний, когда найти достаточное количество участников, в том числе для контрольной группы, бывает непросто. В результате затягивается п</description>
-      <pubDate>Fri, 18 Dec 2026 13:32:04 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/astrazeneca/articles/1122026/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122026</guid>
+      <title>24 декабря 2026 года состоится новогоднее стрим-шоу «НашЫ Игры 2027» подводящее итоги года отечественного геймдейва</title>
+      <link>https://habr.com/ru/articles/1122184/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122184</link>
+      <description>Независимое игровое шоу "НашЫ Игры" (Ы это не опечатка, а "чтоб никто не догадался" ) , созданное для поддержки отечественных разработчиков игр, в очередной раз расширяет свой формат и совместно с VK Play запускает "НАШЫ ИГРЫ 2027: Новогоднее стрим-шоу" , трансляция которого состоится 24 декабря 2026 года в 18:00 по московскому времени . На данном онлайн-мероприятии, организаторы шоу подведут итоги уходящего года для отечественных разработчиков игр, и попробуют узнать что принесет нашей игровой </description>
+      <pubDate>Fri, 18 Dec 2026 18:12:20 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122184/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122184</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Можно ли сэкономить 25% токенов на проектной документации и научить ИИ‑агента запоминать контекст между чатами</title>
-      <link>https://habr.com/ru/articles/1122060/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122060</link>
-      <description>Известно, что русский текст зачастую занимает больше токенов, чем английский (зависит от токенизатора). Моя проблема в том, что с английским у меня отношения «на вы», бегло читать на нём я не могу, а писать промпты тем более. Но очевидно, что постоянное использование переводчика существенно замедлит работу. Поэтому со своими ИИ‑агентами общаюсь по‑русски. Но я подумал, зачем тратить токены, чтобы агент писал по‑русски самому себе? В статье рассказываю, сколько реально получилось сэкономить и сто</description>
-      <pubDate>Fri, 18 Dec 2026 13:31:31 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122060/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122060</guid>
+      <title>Исследователи изучают геном женщины, более 30 лет впадавшей зимой во что‑то вроде спячки</title>
+      <link>https://habr.com/ru/articles/1122178/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122178</link>
+      <description>Зимой многие животные впадают в спячку — состояние пониженной метаболической активности со значительным снижением температуры тела. Эта адаптация помогает им пережить холодную погоду и нехватку пищи. Как правило, приматы, включая человека, в спячку не впадают. Именно поэтому открытие специалистов Медицинского центра Амстердамского университета оказалось столь примечательным. Доцент Чунься И [Chun‑Xia Yi] описала случай пациентки, которая на протяжении всей своей взрослой жизни каждую зиму впадал</description>
+      <pubDate>Fri, 18 Dec 2026 17:55:51 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122178/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122178</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Новый год в Apache Superset: снег, гирлянда и Санта одним файлом</title>
-      <link>https://habr.com/ru/articles/1122056/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122056</link>
-      <description>С чего всё началось В декабре у меня появилось немного свободного времени, и я решил поднять коллегам настроение перед Новым годом. Нашим Superset каждый день пользуются почти все отделы: смотрят заказы, сборку, склад. Конец года, все устали, и мне захотелось добавить в рабочий инструмент немного праздника. Открываешь отчёт, а там идёт снег. Сначала я думал, что управлюсь за полчаса: в Superset есть CSS-шаблоны, накидаю стилей и готово. Но быстро понял, что CSS-шаблон работает только внутри одно</description>
-      <pubDate>Fri, 18 Dec 2026 13:29:50 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122056/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122056</guid>
+      <title>Не забивайте пользователям голову</title>
+      <link>https://habr.com/ru/articles/1122174/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122174</link>
+      <description>Мы привыкли оценивать удобство продукта целиком: раздать опросник после теста, посчитать средний балл и сравнить с прошлым релизом. Но пользователь уходит к конкуренту не от «приложения в целом», а от конкретного сценария, в котором ему пришлось слишком много держать в голове. Теория когнитивной нагрузки (cognitive load theory) позволяет мерить простоту использования именно там — в коротком сценарии, и сразу видеть, что в нём мешает: сама задача или интерфейс. Разберёмся, почему простота вообще </description>
+      <pubDate>Fri, 18 Dec 2026 17:38:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122174/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122174</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Linux-одиссея. Как Service Desk приручал пингвинов в мире Windows</title>
-      <link>https://habr.com/ru/companies/kaspersky/articles/1121882/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121882</link>
-      <description>Когда меня перевели из стажера в администраторы ко мне подошел руководитель: — Теперь ты занимаешься Linux. Отлично, по рукам! Только до этого момента я ни разу самостоятельно не устанавливал Linux на компьютер. Вся наша пользовательская инфраструктура была построена преимущественно вокруг Windows. Если с Windows-машиной было понятно, что делать, то подготовка рабочего места разработчика на Linux могла превратиться в отдельный исследовательский проект с привлечением специалистов из нескольких от</description>
-      <pubDate>Fri, 18 Dec 2026 13:27:30 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/kaspersky/articles/1121882/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121882</guid>
+      <title>Открытая база на 494 кода ошибок бытовой техники, генератор 40 PDF-памяток А4 и два бота-диагноста (Telegram + MAX)</title>
+      <link>https://habr.com/ru/articles/1122168/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122168</link>
+      <description>Когда ночью посудомойка Bosch встаёт с кодом E15 или стиральная машина LG не сливает воду и показывает OE , рефлекс один — вбить код с телефона в поиск. Но вместо короткой таблицы на три строки выдача почти всегда встречает SEO-фермами с заголовком «выезд 0 руб., ремонт от 490 руб.». Суть ошибки там размазана на пять экранов воды, а поверх висят кнопки срочного вызова. Дальше сценарий известен: человек вызывает мастера за 490 рублей, тот разбирает прибор и выкатывает чек на 20 000 рублей — хотя </description>
+      <pubDate>Fri, 18 Dec 2026 17:21:45 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122168/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122168</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>DevOps и автотестирование в 1С: как встроить ИИ в процесс разработки</title>
-      <link>https://habr.com/ru/companies/infostart/articles/1122054/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122054</link>
-      <description>ИИ-агенты уже могут писать код, участвовать в код-ревью и составлять сценарии тестирования. Перед командами разработки встаёт вопрос: как проверять предложенные искусственным интеллектом изменения и встроить эти проверки в существующий процесс выпуска релизов? В 2027 году ИТ-лаборатория Инфостарта обновит программы двух курсов: «AI DevOps-инженер по 1С» и «Автоматизированное тестирование в 1С» . В обоих появятся материалы о работе с ИИ-агентами. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 13:26:58 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/infostart/articles/1122054/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122054</guid>
+      <title>AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’</title>
+      <link>https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/</link>
+      <description>The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.</description>
+      <pubDate>Fri, 18 Dec 2026 17:04:15 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года</title>
+      <link>https://habr.com/ru/articles/1122162/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122162</link>
+      <description>Исследователи General Reasoning выпустили Relic‑Y2K-20B‑Chat — языковую модель на 20 млрд параметров с границей знаний до 31 декабря 1999 года. Модель отвечает так, будто XXI век ещё не наступил, а информацию ищет в интернете до 2000 года. Веса модели открыты. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 16:30:27 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122162/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122162</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Рабочее место без границ: VDI и ВКС как единая система</title>
-      <link>https://habr.com/ru/companies/spacevm/articles/1122034/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122034</link>
-      <description>Когда компания внедряет виртуальные рабочие места, основное внимание обычно уделяют безопасности, управлению и централизованной инфраструктуре. Видеосвязь при этом часто воспринимается как уже привычный сервис, который должен без проблем работать и в новой среде. На первый взгляд всё просто: перенёс клиент в виртуальную машину — и готово. Но на практике именно здесь нередко возникают первые сложности. Через некоторое время после запуска VDI начинают появляться жалобы: на встречах тормозит видео,</description>
-      <pubDate>Fri, 18 Dec 2026 13:25:33 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/spacevm/articles/1122034/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122034</guid>
+      <title>Как же всё-таки хорошо быть безработным, когда у тебя есть Codex</title>
+      <link>https://habr.com/ru/articles/1122160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122160</link>
+      <description>Столько всего нового можно изучить и сделать. А главное — наконец-то добраться до проектов, которые годами откладывал на «когда будет свободное время». Свободное время наступило. Причём сразу в промышленных масштабах 😁 Я продуктовый дизайнер. И, как у любого уважающего себя дизайнера, у меня накопилось изрядное количество идей, которые было бы прикольно реализовать. У некоторых даже были макеты в Фигме. Что, согласитесь, уже довольно серьёзная стадия разработки собственного продукта. Читать дале</description>
+      <pubDate>Fri, 18 Dec 2026 16:27:23 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122160/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122160</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>CI на двух домашних ПК: как задания перестали ждать раннер, а браузерные тесты пошли вдвое быстрее</title>
-      <link>https://habr.com/ru/articles/1122050/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122050</link>
-      <description>Сборки и тесты CI нашего сайта объявлений идут не в облаке, а на двух домашних ПК. Код параллельно пишут несколько ИИ-агентов, и каждый гоняет свои проверки. Однажды сводка показала, что задание идёт 2 минуты, а раннера ждёт 22. Расскажу, как я раздаю задания между машинами, как считаю их память и почему браузерные тесты шли вдвое дольше, чем могли. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 13:22:01 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122050/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122050</guid>
+      <title>[Перевод] Усиление защиты процессов VirtualBox в Windows: версия 2026 года, или что значит один бит между друзьями?</title>
+      <link>https://habr.com/ru/companies/otus/articles/1118066/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118066</link>
+      <description>Даже при наличии нескольких уровней защиты процессов расхождения в логике работы системных компонентов могут привести к серьёзным уязвимостям. Повторное исследование VirtualBox под Windows спустя девять лет показало, что особенности .NET Framework позволяют обойти некоторые механизмы контроля целостности кода. В статье разбираемся, как возникла эта уязвимость, почему проблема вышла за пределы VirtualBox и при чём здесь всего один бит в заголовке PE-файла. Разобрать уязвимость</description>
+      <pubDate>Fri, 18 Dec 2026 16:15:30 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/otus/articles/1118066/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1118066</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>«ИИ обретёт сознание — но не случайно»: Сергей Марков о вайб-кодинге, агентах и Нобелевских открытиях</title>
-      <link>https://habr.com/ru/articles/1122048/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122048</link>
-      <description>Пока одни спорят, заменят ли нейросети программистов, а другие уже строят «фабрики» моделей, вопросы становятся всё острее: если искусственный интеллект научился писать код, зачем человеку годами учиться программированию? Кто сегодня находится под большей угрозой – джун, который растёт вместе с Claude, или мидл, привыкший работать по-старому? Могут ли сто ИИ-агентов действительно заменить отдел компании, почему чат-боту опасно бездумно отдавать документы и чувствительные данные и что случится, е</description>
-      <pubDate>Fri, 18 Dec 2026 13:19:10 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122048/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122048</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>SWCHECK. Как мы автоматизировали проверку коммутации ПАК</title>
-      <link>https://habr.com/ru/companies/rubytech/articles/1121544/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121544</link>
-      <description>Привет, Хабр! Меня зовут Мансур, я инженер в Техническом центре Группы Rubytech. Моя команда отвечает за настройку сетевого оборудования в программно-аппаратных комплексах (ПАК) и участвует в ПНР (пуско-наладочных работах) сетевой инфраструктуры. В этой статье я расскажу, что такое SWCHECK, и как он помогает нам в работе. Бытует мнение, что, если линк поднялся, пакеты бегают туда-сюда, и все выглядит так, будто все хорошо — значит, все хорошо. Но это не так. Даже при поднятом линке совсем не фак</description>
-      <pubDate>Fri, 18 Dec 2026 13:16:05 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/rubytech/articles/1121544/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121544</guid>
+      <title>[Перевод] Увеличил свои точные часы вчетверо, до 2,31 метра: прошивка осталась общей с маленькими</title>
+      <link>https://habr.com/ru/articles/1122158/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122158</link>
+      <description>mitxela делает точные часы Precision Clock с семисегментными цифрами высотой в дюйм. Сначала он решил собрать такие же вдвое больше, а потом нашёл в продаже пятидюймовые цифры и увеличил часы вчетверо. Прошивку по возможности хотелось не трогать, но сегментам больших цифр нужно 8–10 В, а самым большим 14–18 В, тогда как в исходной схеме яркость задают буферные микросхемы с питанием 1,8–3,6 В. Автор подал выходы этих буферов на затворы MOSFET: чем выше уровень сигнала, тем больше ток через сегмен</description>
+      <pubDate>Fri, 18 Dec 2026 16:14:49 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122158/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122158</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
