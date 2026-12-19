@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:52:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:07:57 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Элизабет Холмс пытается добиться отмены обвинительного приговора по делу о мошенничестве в Theranos</title>
-      <link>https://habr.com/ru/articles/1122378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122378</link>
-      <description>Основательница биотехнологической компании Theranos Элизабет Холмс добивается отмены приговора по делу о мошенничестве или проведения нового слушания по представлению доказательств. Адвокаты заключённой подали соответствующее ходатайство. Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 13:41:58 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122378</guid>
+      <title>Конец эпохи транспортных средств с ДВС?</title>
+      <link>https://habr.com/ru/articles/1119164/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119164</link>
+      <description>В интервью Bloomberg в 2012 г. Илону Маску задали вопрос о том, считает ли он китайских автопроизводителей конкурентом Tesla. Маск рассмеялся… В пост собрана информация о развитии рынка электрокаров. Тренды, технологии, много графиков. Читать далее</description>
+      <pubDate>Sat, 19 Dec 2026 18:05:34 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119164/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119164</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Заикающийся бот-интервьюер, собеседования посреди ночи и другие странные примеры того, как ИИ меняет наем</title>
-      <link>https://habr.com/ru/companies/profi_ru/articles/1122222/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122222</link>
-      <description>В индустрии сейчас активно спорят, разрешать ли соискателям пользоваться ИИ-помощниками при выполнении тестовых заданий. То, как относится к этому бизнес, и где проходит граница между допустимой помощью и обманом, мы обсуждали в прошлом материале . Однако компании и сами доверяют системам ИИ все больше этапов найма: от разбора резюме до проведения собеседований. С одной стороны, виртуальный рекрутер не спит, отвечает за секунды и может в разы сокращать путь до оффера. С другой стороны, он может </description>
-      <pubDate>Sat, 19 Dec 2026 13:40:50 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/profi_ru/articles/1122222/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122222</guid>
+      <title>[Перевод] Редакторы задолбались: манифест против ИИ в научных публикациях</title>
+      <link>https://habr.com/ru/articles/1122458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122458</link>
+      <description>Перевод редакционной статьи журнала Learning, Media and Technology, где описываются проблемы, с которыми сталкивается гуманитарный журнал, заваленный "научными" ИИ-рукописями, и разные проблемы, вызванные массовым использованием генеративного ИИ для научной работы. Авторы: Ben Williamson, Felicitas Macgilchrist, John Potter, Luci Pangrazio Перевод выполнен с помощью гугл-транслейта, вычитан и отредактирован человеком. Смешные картинки отсутствуют в оригинальной публикации и добавлены в перевод д</description>
+      <pubDate>Sat, 19 Dec 2026 18:03:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122458</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>BB изнутри и снаружи: зачем нужна открытая IDE для агентов</title>
-      <link>https://habr.com/ru/companies/bothub/articles/1122376/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122376</link>
-      <description>К нашему 2026 году все популярнее становятся мультиагентные системы. В одном терминале правит код Claude Code, во втором Codex гоняет тесты, где-то рядом открыт Cursor со своим агентом, Gemini CLI подхватывает мелочи. История тредов размазана по всему этому хозяйству — часть лежит в одной IDE, часть в логах терминала, который вы вчера случайно закрыли. И само переключение между агентами стало отдельной работой, съедающей кусок дня. Рынок это заметил и предложил крышу — проприетарные IDE вроде Cu</description>
-      <pubDate>Sat, 19 Dec 2026 13:37:04 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/bothub/articles/1122376/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122376</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Snap или Flatpak: я выбрал Flatpak, и дело не в скорости</title>
-      <link>https://habr.com/ru/articles/1119516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119516</link>
-      <description>Stable-канал snap отдал мне VLC 3.0.24-rc1. Не beta, не edge, а stable. Я поставил его на десктоп, чтобы просто открыть видео, а в итоге полез смотреть версии, права и рантаймы. Спор о snap и Flatpak обычно скатывается к логотипам: Canonical против сообщества, Ubuntu против Fedora. Мне это надоело. На десктопе разница не в том, кто из них кто, а в том, какие права получает приложение, откуда берёт библиотеки, где хранит данные и что происходит при обновлении. Чтобы не сравнивать разные приложени</description>
-      <pubDate>Sat, 19 Dec 2026 13:30:15 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1119516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119516</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Obsidian для специалиста поддержки: как подобрать инструкцию по симптому и версии программы прямо с главной страницы</title>
-      <link>https://habr.com/ru/articles/1122368/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122368</link>
-      <description>Пользователь пишет в поддержку, что отчёт не выгружается в Excel. В базе знаний есть несколько инструкций на этот случай. Для одной важна версия программы, для другой - операционная система. Если эти оговорки встречаются только в тексте, специалисту придётся открыть инструкции по очереди, чтобы выбрать подходящую. Я собираю персональные системы в Obsidian на заказ. Для специалиста поддержки я вынес подбор инструкций на главную страницу. Рядом с каждой инструкцией видно, можно ли её применить и ч</description>
-      <pubDate>Sat, 19 Dec 2026 13:26:19 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122368/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122368</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Уже доказано, что ИИ скоро заменит 21 фундаментальную профессию</title>
-      <link>https://habr.com/ru/articles/1122370/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122370</link>
-      <description>Аналитики Нациаонального австралийского центра исследования искуственного интеллекта (Australian National Centre for Artificial Intelligence Research) завершили проведение масштабного исследования о том, какие профессии профессии в до 2035 года заменит искусственный интеллект. Исследование шло более трех лет и включало в себя опрос 250.000 респондентов из 150 стран мира, а также изучение трендов развития искуственного интеллекта. Пора уже переучиваться и что делать нам и будущем? Ознакомиться с </description>
-      <pubDate>Sat, 19 Dec 2026 13:21:11 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122370/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122370</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>[Перевод] Как внедрить ИИ-агентов в инфраструктуру и не сломать продакшен</title>
-      <link>https://habr.com/ru/companies/otus/articles/1116068/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116068</link>
-      <description>Как доверить ИИ-агентам работу с инфраструктурой и при этом сохранить контроль над продакшеном? Команде инфраструктурных инженеров удалось автоматизировать обработку почти половины заявок, переложив контроль за действиями агентов на общую платформу. В статье разбираем её архитектуру и 11 защитных механизмов, которые срабатывают независимо от решений LLM. Разобрать механизмы защиты</description>
-      <pubDate>Sat, 19 Dec 2026 13:12:14 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/otus/articles/1116068/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116068</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Может ли мой продукт развиваться без моего участия? Как AI-агенты меняют архитектуру SaaS</title>
-      <link>https://habr.com/ru/articles/1122154/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122154</link>
-      <description>«А у кого остался скрипт, которым мы в прошлый раз собирали отчёт?» Пока вы ищете старый скрипт в переписке, AI-агент успевает написать новый. Допустим, для проверки вы запускаете его на той же выгрузке из трекера. В старом отчёте за ноябрь — 47 закрытых багов. В новом — 52. Пять багов за месяц успели закрыть, переоткрыть и закрыть ещё раз. Старый скрипт считал уникальные задачи, новый — переходы в статус «Закрыто». В прошлый раз вы с коллегами уже договорились, как считать. Теперь эту договорён</description>
-      <pubDate>Sat, 19 Dec 2026 13:06:34 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122154/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122154</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>SAFe Coaches Handbook — Глава 7. Ежедневная деятельность Релизного Поезда</title>
-      <link>https://habr.com/ru/articles/1122356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122356</link>
-      <description>Всем приветы! Немного почитать вам на выходных;‑) Продолжаю делиться переводом книги SAFe Coaches Handbook — Darren Wilmshurst. Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 13:00:12 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122356</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Our favorite Installer things of 2026</title>
-      <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
-      <description>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]</description>
-      <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1059462/best-things-installer-2026</guid>
+      <title>These are our favorite on-sale gifts you can still grab ahead of Christmas</title>
+      <link>https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026</link>
+      <description>With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]</description>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026</guid>
       <category>The Verge</category>
+    </item>
+    <item>
+      <title>The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free</title>
+      <link>https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/</link>
+      <description>For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.</description>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>От анализа данных к клиническому решению: как трансформируется безопасность лазерной коррекции зрения</title>
+      <link>https://habr.com/ru/articles/1122456/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122456</link>
+      <description>Современные технологии быстро меняют офтальмологию: ежегодно в арсенале появляются новые лазеры и диагностические системы. Маркетинг обещает все более быстрые и предсказуемые методики: ReLEx SMILE, SmartSight, SMILE Pro. Но стала ли наша коррекция гораздо более безопасной благодаря им? Я — Александр Родин, офтальмолог, лазерный хирург и магистр медицинской информатики. Я нередко слышу от пациента: «Хотел год назад делать операцию по коррекции зрения, но мне отказали из-за того, что у меня тонкая</description>
+      <pubDate>Sat, 19 Dec 2026 17:54:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122456/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122456</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Почему бенчмарки LLM обманчивы, но смотреть в них всё равно надо</title>
+      <link>https://habr.com/ru/articles/1122454/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122454</link>
+      <description>Одни чуть ли не молятся на бенчмарки, другие считают их чуть ли не бесполезными. Лично я в них регулярно заглядываю. И регулярно пользуюсь моделями, которые по тому же рейтингу Artificial Analysis уступают тем, что у меня и так есть под рукой. Вот, например, Gemini 4 Neon в рейтинге выше Gemini 4 Carbon. Я плотно сижу на обеих, и если мне нужно сесть и что-то обстоятельно обдумать, я открою Carbon. А из двух последних версий GPT Sol для работы с кодом я в зависимости от задачи могу выбрать как н</description>
+      <pubDate>Sat, 19 Dec 2026 17:53:09 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122454/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122454</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Числовой алгоритм: нейтронная поправка к массе протона с точностью 0,000017 %. Формула, которая не просит объяснения</title>
+      <link>https://habr.com/ru/articles/1122444/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122444</link>
+      <description>В истории физики есть класс результатов, которые принимаются не за обоснование, а за факт. Формула Бальмера 1885 года воспроизводила спектр водорода без всякой теории — и тридцать лет жила в статусе «эмпирический закон с необъяснённым происхождением», пока не стала дверью, в которую вошла квантовая механика. Формула Коиде для масс лептонов держится точностью 10^−5 уже сорок лет, и стандартная теория её до сих пор не вывела — но и не отбросила: числовой факт, который обязан быть объяснён. Настоящ</description>
+      <pubDate>Sat, 19 Dec 2026 17:13:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122444/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122444</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Почему 2 + 2 + 1 не давали пяти. Как мы теряли события между запусками планировщика в Java</title>
+      <link>https://habr.com/ru/articles/1122438/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122438</link>
+      <description>Сервер получил все пять событий, но уведомление не сработало. Стоило передать те же потери одной пачкой – и тест проходил. Разбираем на примере Around, куда исчезал остаток между запусками обработчика на Java и как поймать ошибку без таймеров и случайной нагрузки. Разобрать сбой счётчика</description>
+      <pubDate>Sat, 19 Dec 2026 17:06:20 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122438/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122438</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>AI‑разработка. Пробуем повысить скорость и снизить когнитивную нагрузку на разработчика</title>
+      <link>https://habr.com/ru/articles/1122432/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122432</link>
+      <description>Hi! Нейросети научились писать код быстрее, чем мы успеваем его осмысливать. Spec‑Driven Development отчасти решает эту проблему, но что делать, когда уже сами спецификации становятся источником когнитивной нагрузки? Можно ли сократить время исследования проекта агентами, сохранить контекст между моделями и при этом не потерять понимание собственного продукта? Узнать больше</description>
+      <pubDate>Sat, 19 Dec 2026 16:57:55 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122432/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122432</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Локальный ИИ-сервер на V100. Собирание шишек</title>
+      <link>https://habr.com/ru/articles/1122430/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122430</link>
+      <description>История сборки домашнего ИИ-сервера на Tesla V100 и кросс-плате SXM2 с NVLink на четыре карты. В ходе поэтапной сборки и использования пришлось столкнуться с множеством проблем, здесь я расскажу о самых "железных" из них. Читать далее</description>
+      <pubDate>Sat, 19 Dec 2026 16:53:33 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122430/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122430</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
