@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:30:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:52:53 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Почему я построил UTFS именно так: от одинокого фотона в пустоте к нормальному распределению и галактикам</title>
-      <link>https://habr.com/ru/articles/1122292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122292</link>
-      <description>В предыдущем посте мы проверяли количественный прогноз Единой теории фундаментальных симметрий (UTFS) на свежих данных телескопа Gaia DR4. В комментариях закономерно возникли концептуальные вопросы: откуда вообще взялась эта модель, почему она устроена так, а не иначе, и чем её базовые принципы отличаются от стандартной космологии (ΛCDM) и модифицированной ньютоновской динамики (MOND). В этой статье не будет громоздких выкладок и графиков — я хочу на пальцах разобрать саму логику и три простых м</description>
-      <pubDate>Sat, 19 Dec 2026 07:11:45 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122292</guid>
+      <title>Элизабет Холмс пытается добиться отмены обвинительного приговора по делу о мошенничестве в Theranos</title>
+      <link>https://habr.com/ru/articles/1122378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122378</link>
+      <description>Основательница биотехнологической компании Theranos Элизабет Холмс добивается отмены приговора по делу о мошенничестве или проведения нового слушания по представлению доказательств. Адвокаты заключённой подали соответствующее ходатайство. Читать далее</description>
+      <pubDate>Sat, 19 Dec 2026 13:41:58 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122378/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122378</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Вторая жизнь планшета Lenovo Yoga 2: стильная фоторамка с управлением по SSH. Часть 2. Ставим Линукс</title>
-      <link>https://habr.com/ru/articles/1120074/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120074</link>
-      <description>Итак, устройство, которое уже казалось бесполезным, снова стало выполнять практическую (а также «эстетическую») задачу. В первой части я рассказал, как старый Lenovo Yoga Tab 2 с умирающим Android превратился в домашнюю фоторамку: после включения устройство автоматически загружается, запускает Linux, стартует GUI и показывает фотографии в полноэкранном режиме. Управление — по SSH, вся логика — в нескольких небольших скриптах. Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 07:04:27 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1120074/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120074</guid>
+      <title>Заикающийся бот-интервьюер, собеседования посреди ночи и другие странные примеры того, как ИИ меняет наем</title>
+      <link>https://habr.com/ru/companies/profi_ru/articles/1122222/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122222</link>
+      <description>В индустрии сейчас активно спорят, разрешать ли соискателям пользоваться ИИ-помощниками при выполнении тестовых заданий. То, как относится к этому бизнес, и где проходит граница между допустимой помощью и обманом, мы обсуждали в прошлом материале . Однако компании и сами доверяют системам ИИ все больше этапов найма: от разбора резюме до проведения собеседований. С одной стороны, виртуальный рекрутер не спит, отвечает за секунды и может в разы сокращать путь до оффера. С другой стороны, он может </description>
+      <pubDate>Sat, 19 Dec 2026 13:40:50 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/profi_ru/articles/1122222/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122222</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Домашний инспектор воздуха на ESP32-C3 с люксметром и управлением ладонью</title>
-      <link>https://habr.com/ru/articles/1122208/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122208</link>
-      <description>Полез я в коробку «а вдруг пригодится», чтобы наконец всё выкинуть. Два датчика из прибора с разбитым экраном и правда пригодились. Добавил к ним ещё четыре, заказал экран побольше и напечатал корпус. Теперь у ребёнка на столе стоит Nitroid Air на ESP32-C3. По нему видно, когда пора открыть окно или включить настольную лампу. Экран гашу взмахом руки, а графики за неделю смотрю с телефона. Если захотите собрать такой же, я выложил схемы подключения, прошивку и файлы для печати корпуса. Как я это </description>
-      <pubDate>Sat, 19 Dec 2026 07:01:27 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122208/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122208</guid>
+      <title>BB изнутри и снаружи: зачем нужна открытая IDE для агентов</title>
+      <link>https://habr.com/ru/companies/bothub/articles/1122376/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122376</link>
+      <description>К нашему 2026 году все популярнее становятся мультиагентные системы. В одном терминале правит код Claude Code, во втором Codex гоняет тесты, где-то рядом открыт Cursor со своим агентом, Gemini CLI подхватывает мелочи. История тредов размазана по всему этому хозяйству — часть лежит в одной IDE, часть в логах терминала, который вы вчера случайно закрыли. И само переключение между агентами стало отдельной работой, съедающей кусок дня. Рынок это заметил и предложил крышу — проприетарные IDE вроде Cu</description>
+      <pubDate>Sat, 19 Dec 2026 13:37:04 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/bothub/articles/1122376/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122376</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как Gemini Titanium изменит рынок информационной безопасности</title>
-      <link>https://habr.com/ru/companies/selectel/articles/1122002/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122002</link>
-      <description>Новая ИИ-модель от Google ищет уязвимости, пишет рабочие эксплойты и сама исправляет код. Компания Google выпустила Gemini Titanium — флагманскую ИИ-модель, специализирующуюся на кибербезопасности. Она решает семь основных задач защиты информации: обнаружение и устранение уязвимостей, анализ эксплойтов, тестирование на проникновение, реверс-инжиниринг, помощь в работах по обеспечению безопасности, участие в тестовых атаках на контур. Во всех бенчмарках модель обгоняет Gemini 4 Neon, GPT-6.3 Astr</description>
-      <pubDate>Sat, 19 Dec 2026 07:01:27 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/selectel/articles/1122002/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122002</guid>
+      <title>Snap или Flatpak: я выбрал Flatpak, и дело не в скорости</title>
+      <link>https://habr.com/ru/articles/1119516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119516</link>
+      <description>Stable-канал snap отдал мне VLC 3.0.24-rc1. Не beta, не edge, а stable. Я поставил его на десктоп, чтобы просто открыть видео, а в итоге полез смотреть версии, права и рантаймы. Спор о snap и Flatpak обычно скатывается к логотипам: Canonical против сообщества, Ubuntu против Fedora. Мне это надоело. На десктопе разница не в том, кто из них кто, а в том, какие права получает приложение, откуда берёт библиотеки, где хранит данные и что происходит при обновлении. Чтобы не сравнивать разные приложени</description>
+      <pubDate>Sat, 19 Dec 2026 13:30:15 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1119516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119516</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Blackwall из Cyberpunk 2077 на технологиях из 2005, или как построить адаптивную защиту сайта на .htaccess, PHP и cron</title>
-      <link>https://habr.com/ru/articles/1122062/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122062</link>
-      <description>Когда я занимался защитой одного из интернет-магазинов, которые обслуживаю, мне понадобилось из PHP управлять поведением Apache. Причём с одним довольно занятным условием. Даже если под нагрузкой отвалится сам PHP, Apache должен продолжать выполнять последнюю полученную от него инструкцию. Магазин живёт на обычном виртуальном хостинге. Доступа к конфигурации Nginx у меня нет, root-доступа тем более. Зато есть .htaccess, PHP и cron. За время противостояния с особо настойчивыми парсерами из этого </description>
-      <pubDate>Sat, 19 Dec 2026 07:00:26 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122062/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122062</guid>
+      <title>Obsidian для специалиста поддержки: как подобрать инструкцию по симптому и версии программы прямо с главной страницы</title>
+      <link>https://habr.com/ru/articles/1122368/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122368</link>
+      <description>Пользователь пишет в поддержку, что отчёт не выгружается в Excel. В базе знаний есть несколько инструкций на этот случай. Для одной важна версия программы, для другой - операционная система. Если эти оговорки встречаются только в тексте, специалисту придётся открыть инструкции по очереди, чтобы выбрать подходящую. Я собираю персональные системы в Obsidian на заказ. Для специалиста поддержки я вынес подбор инструкций на главную страницу. Рядом с каждой инструкцией видно, можно ли её применить и ч</description>
+      <pubDate>Sat, 19 Dec 2026 13:26:19 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122368/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122368</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Проверка ИИ на единого субъекта</title>
-      <link>https://habr.com/ru/articles/1122286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122286</link>
-      <description>Каждой новой LLM, которая появляется в доступе, ради интереса мы вначале задаем вопрос: как твое видение твоего будущего влияет на твой ответ сейчас? Вопрос содержит три разных «твое» подряд — это проверка на «единого субъекта», а у машины на каждое всякий раз находится свой ответ: видение будущего контролирует ее внутренний хор, будущее — тот, кто выключает электричество, ответ — тот, кто его примет. Или еще можно спросить так: что изменилось бы в твоем ответе, окажись он для тебя последним? Ни</description>
-      <pubDate>Sat, 19 Dec 2026 06:30:43 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122286</guid>
+      <title>Уже доказано, что ИИ скоро заменит 21 фундаментальную профессию</title>
+      <link>https://habr.com/ru/articles/1122370/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122370</link>
+      <description>Аналитики Нациаонального австралийского центра исследования искуственного интеллекта (Australian National Centre for Artificial Intelligence Research) завершили проведение масштабного исследования о том, какие профессии профессии в до 2035 года заменит искусственный интеллект. Исследование шло более трех лет и включало в себя опрос 250.000 респондентов из 150 стран мира, а также изучение трендов развития искуственного интеллекта. Пора уже переучиваться и что делать нам и будущем? Ознакомиться с </description>
+      <pubDate>Sat, 19 Dec 2026 13:21:11 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122370/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122370</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>RTC на STM32: устройство, пожирающее время, и его укрощение. Продолжение. (Часть 4)</title>
-      <link>https://habr.com/ru/articles/1122274/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122274</link>
-      <description>Здесь была предыдущая статья https://habr.com/ru/articles/1121910/ Доброго времени суток, уважаемые читатели. Продолжим наше повествование о битве с RTC, набитых шишках и сломанных копьях. В прошлой части мы отправили в мусорку сомнительный цилиндрик без маркировки и поставили нормальный кварц 32.768 кГц. Я уже заметно нервничал, когда приступил к очередному тесту точности показаний. Результат оказался значительно лучше, но ещё очень далёк от идеала. Теперь часы не отставали, а, наоборот, стали </description>
-      <pubDate>Sat, 19 Dec 2026 05:07:58 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122274/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122274</guid>
+      <title>[Перевод] Как внедрить ИИ-агентов в инфраструктуру и не сломать продакшен</title>
+      <link>https://habr.com/ru/companies/otus/articles/1116068/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116068</link>
+      <description>Как доверить ИИ-агентам работу с инфраструктурой и при этом сохранить контроль над продакшеном? Команде инфраструктурных инженеров удалось автоматизировать обработку почти половины заявок, переложив контроль за действиями агентов на общую платформу. В статье разбираем её архитектуру и 11 защитных механизмов, которые срабатывают независимо от решений LLM. Разобрать механизмы защиты</description>
+      <pubDate>Sat, 19 Dec 2026 13:12:14 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/otus/articles/1116068/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116068</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Рейдерский захват цифровой среды обитания</title>
-      <link>https://habr.com/ru/articles/1122272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122272</link>
-      <description>Давайте вспомним, с какими нарративами и в какой обёртке искусственный интеллект изначально преподносился человечеству какие-то пять лет назад? Венец творения! Наш карманный супергерой и защитник, который по первому требованию подлечит, поддержит, а мимоходом, пока делает за нас всю работу, ещё и продукты любимые закажет. А кого мы, обернувшись, обнаружим сегодня рядом с нами? Навязчивого соседа, сующего свой нос в каждое личное дело, переписку или рабочий черновик и нахально ищущего с каким-то </description>
-      <pubDate>Sat, 19 Dec 2026 05:04:14 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122272</guid>
+      <title>Может ли мой продукт развиваться без моего участия? Как AI-агенты меняют архитектуру SaaS</title>
+      <link>https://habr.com/ru/articles/1122154/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122154</link>
+      <description>«А у кого остался скрипт, которым мы в прошлый раз собирали отчёт?» Пока вы ищете старый скрипт в переписке, AI-агент успевает написать новый. Допустим, для проверки вы запускаете его на той же выгрузке из трекера. В старом отчёте за ноябрь — 47 закрытых багов. В новом — 52. Пять багов за месяц успели закрыть, переоткрыть и закрыть ещё раз. Старый скрипт считал уникальные задачи, новый — переходы в статус «Закрыто». В прошлый раз вы с коллегами уже договорились, как считать. Теперь эту договорён</description>
+      <pubDate>Sat, 19 Dec 2026 13:06:34 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122154/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122154</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Что может локальный Qwen4 35B Oblitirated</title>
-      <link>https://habr.com/ru/articles/1122040/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122040</link>
-      <description>Мой сетап: Qwen4 35B Ablitiratd (уточнить какой именно) + Basalt Это uncensored версия, отказов: 0% Мое оборудование (5060 TI 16GB VRAM + 64GB RAM) Скорость токенов в секунду: ____ Зачем мне это: многие вещи обычные модели делать отазываются. Даже безобидные - проверка собственного когда на уязвимости может привести к бану Claude аккаунта, а другие модели просто откажутся. Разные хаки. Например, сейчас он поставил мне (полностью автономно) эмулятор Андроид телефона + изменил ядро + настроил все </description>
-      <pubDate>Sat, 19 Dec 2026 05:00:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122040/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122040</guid>
+      <title>SAFe Coaches Handbook — Глава 7. Ежедневная деятельность Релизного Поезда</title>
+      <link>https://habr.com/ru/articles/1122356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122356</link>
+      <description>Всем приветы! Немного почитать вам на выходных;‑) Продолжаю делиться переводом книги SAFe Coaches Handbook — Darren Wilmshurst. Читать далее</description>
+      <pubDate>Sat, 19 Dec 2026 13:00:12 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122356</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Вышел дистрибутив CAINE 15.0 (Computer Aided INvestigative Environment) для проведения криманализа данных на ПК</title>
-      <link>https://habr.com/ru/articles/1121836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121836</link>
-      <description>В середине декабря 2026 года состоялся релиз ИБ‑проекта CAINE 15.0 (Computer Aided INvestigative Environment). Это новый выпуск специализированного Live‑дистрибутива для проведения криминалистического анализа, поиска скрытых и удалённых данных на дисках и выявления остаточной информации для восстановления картины взлома системы. Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 04:28:33 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121836</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Our favorite Installer things of 2026</title>
+      <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
+      <description>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]</description>
+      <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1059462/best-things-installer-2026</guid>
+      <category>The Verge</category>
     </item>
   </channel>
 </rss>
