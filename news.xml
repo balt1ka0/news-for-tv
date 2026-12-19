@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:39:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:55:01 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates</title>
-      <link>https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/</link>
-      <description>In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.</description>
-      <pubDate>Fri, 18 Dec 2026 22:30:13 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
-      <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
-      <description>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.</description>
-      <pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
-      <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
-      <description>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</description>
-      <pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp</title>
-      <link>https://habr.com/ru/companies/raft/articles/1122146/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122146</link>
-      <description>Всем привет! Меня зовут Артем, я DS в RnD команде компании Raft. Сегодня я хотел бы рассказать о sherpa-onnx и LiteRT LM и о том, как мы внедряли эти решения в наши задачи. В частности, речь пойдёт о распознавании русской речи и их обработке локально на CPU и о том, какие модели показали себя лучше. Это больше заметка, чем полноценная статья, и я постарался собрать только то, что может быть полезно. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 19:59:58 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/raft/articles/1122146/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122146</guid>
+      <title>Хаос в «железной» логике</title>
+      <link>https://habr.com/ru/articles/1121482/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121482</link>
+      <description>Принято считать, что генерация фракталов на ПЛИС (FPGA) не обходится без тяжеловесной арифметики с плавающей запятой (float), готовых IP-ядер памяти и видеоконтроллеров. В этой публикации мы разрушим этот миф и пройдем весь путь с самого нуля: • разберемся в математике хаоса на пальцах — от простой параболы и «странных» репеллеров до комплексной плоскости; • проверим алгоритмы на Java и подберем компактную разрядную сетку с фиксированной точкой (sQ3.16); • напишем на SystemVerilog вычислительное</description>
+      <pubDate>Sat, 19 Dec 2026 01:47:15 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121482/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121482</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Перекидные часы на ESP32</title>
-      <link>https://habr.com/ru/articles/1122220/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122220</link>
-      <description>После того, как мы научились выводить точки и символы на ILI9341 , захотелось что-нибудь на нём нарисовать. Что можно первое нарисовать, после того как написал “Привет, Мир!”? На ум приходят часы. Мой первый смартфон был HTC Desire и мне очень нравились его часы - так что буду рисовать их. Перекидные часы с двумя тёмными карточками, часы и минуты. При смене цифры верхняя половина карточки падала вниз, открывая новую. У перекидных часов карточка падает за две трети секунды и в конце слегка подпры</description>
-      <pubDate>Fri, 18 Dec 2026 19:38:32 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122220/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122220</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt</title>
-      <link>https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/</link>
-      <description>In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.</description>
-      <pubDate>Fri, 18 Dec 2026 19:29:10 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/</guid>
+      <title>What Colossal didn’t say about its dire wolves</title>
+      <link>https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/</link>
+      <description>The dire wolf story is coming apart.</description>
+      <pubDate>Sat, 19 Dec 2026 01:10:18 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Токсичность как метрика. Можно ли оценить качество общения в чатах? История длиной в 6 лет</title>
-      <link>https://habr.com/ru/articles/1122176/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122176</link>
-      <description>Можно ли получить в чате исчерпывающий ответ на свой вопрос и больше не захотеть туда писать? Искала людей, с которыми мне было бы интересно и комфортно общаться, а в итоге разработала собственный рубрикатор оценки токсичности чата, сравнила 47 чатов по девяти параметрам, потратила на это 6 лет. На первом этапе IT-сообщества получили самые высокие оценки по эпистемической компетентности и самые низкие - по социальной инклюзии. Показатель социальной токсичности в IT-сообществах оказался выше, чем</description>
-      <pubDate>Fri, 18 Dec 2026 19:12:36 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122176/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122176</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>[Перевод] Собрал руками плату 10×12 мм с ПЛИС и STM32, а ПЛИС перестала прошиваться по JTAG</title>
-      <link>https://habr.com/ru/articles/1122214/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122214</link>
-      <description>Инженер Эндрю Зоненберг решил проверить, насколько маленькую полезную плату он сможет собрать руками. Получился модуль 10,1 × 12,2 мм: ПЛИС Efinix Trion T20, микроконтроллер STM32L431 и ещё шесть микросхем в корпусах WLCSP, то есть почти голые кристаллы с шариками припоя, а вокруг конденсаторы и резисторы 0201. Пасту он наносил через трафарет, совмещённый под микроскопом, детали ставил пинцетом, а паял в конвекционной печи-тостере. Плата заработала, но пока в ПЛИС выполнялась одна прошивка, загр</description>
-      <pubDate>Fri, 18 Dec 2026 19:09:54 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122214/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122214</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday</title>
-      <link>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</link>
-      <description>Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]</description>
-      <pubDate>Fri, 18 Dec 2026 19:01:12 +0000</pubDate>
-      <guid>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</guid>
+      <title>Linux app support fixes one of the Googlebooks’ biggest problems</title>
+      <link>https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab</link>
+      <description>Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]</description>
+      <pubDate>Fri, 18 Dec 2026 23:47:42 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Google выпустила Gemini Helium</title>
-      <link>https://habr.com/ru/companies/bothub/articles/1122206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122206</link>
-      <description>Google представила Gemini Helium. Новая, быстрая и относительно дешевая модель для повседневной работы с большим количеством запросов. Лучше всего походит для разработки, автоматизации процессов и многошаговых задач. Читать далее</description>
-      <pubDate>Fri, 18 Dec 2026 18:56:45 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/bothub/articles/1122206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122206</guid>
+      <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
+      <link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</link>
+      <description>Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.</description>
+      <pubDate>Fri, 18 Dec 2026 23:43:27 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1</title>
+      <link>https://habr.com/ru/articles/1121674/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121674</link>
+      <description>Создание моделей генерации изображений "Text-to-Image" зачастую ассоциируется с крупными моделями уровня FLUX или Stable Diffusion на миллиарды параметров, где обучение с нуля может длиться месяцами на огромных датасетах и вычислительных кластерах из сотен H100. Но для небольших узкоспециализированных генераторов изображений, как и для сверхмалых языковых моделей, работают схожие принципы уплотнения ёмкости, например отказ от универсальности модели включающей все на свете в пользу узкого домена </description>
+      <pubDate>Fri, 18 Dec 2026 23:39:50 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121674/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121674</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>АИ: конец математики, программирования, науки: и о сингулярности</title>
+      <link>https://habr.com/ru/articles/1122260/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122260</link>
+      <description>Личные соображения об убивании науки, программирования и человечества со стороны AI. Кажется все озвучиваемые на каждом шагу опасения реализованы уже давно и без всякого AI. Читать далее</description>
+      <pubDate>Fri, 18 Dec 2026 23:37:27 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122260/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122260</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Операционная система — от начала до конца</title>
+      <link>https://habr.com/ru/articles/1122258/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122258</link>
+      <description>Ну вот я наконец смог выделить немного времени на подготовку очередной короткой статьи. Сразу отвечу на вопрос: Нет, я не планирую «лить воду», просто попробую собрать как можно больше информации связанной с Операционными Системами, при этом придётся отводить каждую статью отдельной теме. Собственно, на Хабре была статья про ошибку «знания». Кому интересно — найдёте оригинал. Я лишь напомню что за частую некоторая информация в пересказах опускается из предположения что остальные знают столько же</description>
+      <pubDate>Fri, 18 Dec 2026 23:23:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122258/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122258</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Если получаете больше 174 тысяч на руки, с 2027 года налог на прибыль от акций для вас вырастет</title>
+      <link>https://habr.com/ru/articles/1122256/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122256</link>
+      <description>С 1 января 2027 года начинает действовать закон 363-ФЗ . Для тех, кто держит акции, облигации или паи на брокерском счете, в нем главное одно изменение: прибыль от продажи бумаг перестанут считать отдельно от зарплаты. Сейчас с нее берут 13%, пока вся такая прибыль за год не больше 2,4 млн ₽, и зарплата на это не влияет. С 2027 года прибыль прибавят к зарплате и обложат по общей шкале от 13 до 22% . Я посчитал, с какой зарплаты это начинает стоить денег. Граница проходит на 174 000 ₽ в месяц на </description>
+      <pubDate>Fri, 18 Dec 2026 23:20:03 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122256/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122256</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>ChatGPT’s Skydive voice control is now on Windows</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
+      <description>OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]</description>
+      <pubDate>Fri, 18 Dec 2026 23:04:08 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Данные без противоречий: HL7 через три больницы</title>
+      <link>https://habr.com/ru/articles/1122254/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122254</link>
+      <description>31 декабря, 20:15, гололёд, перелом шейки бедра. Назавтра пациентку по ошибке выписывают и через час с небольшим отменяют выписку, потом переводят в другую больницу, где у неё уже другой номер карты. Настоящих людей тут нет: это синтетика, и таких историй десять миллионов. Разбираю, как описать путь пациента одним конфигом, получить поток HL7 v2 и проверить, что ни одна больница не противоречит другой. Для тех, кто наполняет тестовые базы, тестирует интеграции или держит данные, связанные во вре</description>
+      <pubDate>Fri, 18 Dec 2026 22:43:23 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122254/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122254</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
