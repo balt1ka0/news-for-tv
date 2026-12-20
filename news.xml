@@ -5,23 +5,71 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:55:28 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Убрал из топа новинок GitHub проекты с ИИ-тегами. Ответ на главный вопрос — 42%</title>
+      <link>https://habr.com/ru/articles/1122516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122516</link>
+      <description>ИИИИИИИИИИИИИИ. Понимаю, что вы от него устали, особенно под Новый год. Но давайте перед концом года выясним, насколько всё плохо на GitHub. И плохо ли вообще. Я взял 5 542 самых популярных репозитория, созданных в 2026 году, и убрал все, у которых есть хотя бы один из 40 тегов про ИИ. Осталось 3 527 проектов. Сколько из них всё равно сделаны для ИИ, а не с его помощью? Я прочитал их README с помощью модели, а 200 случайных проверил руками. Заодно узнаете, как чековый принтер обогнал NASA и заче</description>
+      <pubDate>Sun, 20 Dec 2026 05:12:15 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122516</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Восстановление ТВ-бокса на Amlogic S905X: из полного кирпича до Armbian</title>
+      <link>https://habr.com/ru/articles/1122556/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122556</link>
+      <description>Всех приветствую. В этой статье я поделюсь своим опытом восстановления окирпиченной ТВ-приставки Eltex NV-711-Wac: от стертых загрузочных разделов, до работающего домашнего сервера на Armbian. Мне понадобился USB-TTL переходник (подошел на чипе CH340) и компьютер с Amlogic USB Burning Tool. Читать далее</description>
+      <pubDate>Sun, 20 Dec 2026 04:54:11 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122556/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122556</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Релиз стабильной версии systemd 263</title>
+      <link>https://habr.com/ru/articles/1122410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122410</link>
+      <description>В декабре 2026 года состоялся релиз стабильной версии подсистемы инициализации и управления службами в Linux systemd 263 . Среди примечательных нововведений — добавление брокера псевдотерминалов (pseudo-TTY broker), возможность ограничивать отображение пунктов меню загрузки с помощью профилей UKI в systemd-boot, новые поставщики метрик для systemd-report и многое другое. В этом выпуске также реализован ряд удалений функциональности и внесены изменения, нарушающие обратную совместимость; кроме то</description>
+      <pubDate>Sun, 20 Dec 2026 04:37:29 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122410</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>[Перевод] Учителя велели снова писать от руки, и я построил плоттер, который пишет моим почерком</title>
+      <link>https://habr.com/ru/articles/1122554/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122554</link>
+      <description>Daniel Yordanov построил перьевой плоттер, который пишет на бумаге почерком своего создателя. Шрифтов в нём нет: нейросеть учится движениям пера, записанным с графического планшета, и каждый раз выводит буквы немного по-разному. Вторая сеть перечитывает каждую строку, и если прочитанное не совпало с заданным текстом, строка рисуется заново; на почерке автора годными признаны 98 слов из 100 против прежних 91. В переводе рассказа автора — что ломалось по дороге. Планшет записывал только целые пикс</description>
+      <pubDate>Sun, 20 Dec 2026 04:13:31 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122554/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122554</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>UUIDv4, UUIDv7 и bigint в PostgreSQL: сравниваем индекс и WAL</title>
+      <link>https://habr.com/ru/articles/1122352/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122352</link>
+      <description>UUID позволяет выдать идентификатор до записи в базу и получать ключи из нескольких систем без общей последовательности. Для B-tree важен и порядок появления ключей: от него зависит, куда попадёт следующая вставка. Случайные UUIDv4 распределяют новые записи по всему индексу. UUIDv7 содержит время генерации, поэтому близкие по времени ключи обычно оказываются рядом. Проверим, что это меняет для вставки, размера индекса и журнала PostgreSQL. Для сравнения возьмём и bigint identity . В опыте на Pos</description>
+      <pubDate>Sun, 20 Dec 2026 04:01:11 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122352/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122352</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Как померить температуру и потом горько не жалеть об этом. Продолжение. (Часть 6. Печальная…)</title>
+      <link>https://habr.com/ru/articles/1122548/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122548</link>
+      <description>Если в прошлой части я рассказывал, как сознательно выделил по пину на каждый DS18B20, чтобы система не падала целиком, то сейчас будет “печальная” часть: те самые проблемы, из‑за которых даже с отдельными шинами можно получить неверную температуру, “мусорные” данные или полный отказ канала. И да, это именно те моменты, когда ты смотришь на экран, видишь “СЕРВЕР НЕ ОТВЕЧАЕТ” (или просто странные цифры) и понимаешь: “Вот тут‑то я и пожалел, что не проверил…” Ниже — практический разбор: саморазогр</description>
+      <pubDate>Sun, 20 Dec 2026 03:45:02 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122548/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122548</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>[Перевод] Карты Уордли. Глава 4 «Доктрина»</title>
+      <link>https://habr.com/ru/articles/1122540/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122540</link>
+      <description>Саймон Уордли руководил прибыльной компанией, но не понимал, куда она движется и на правильном ли вообще пути. Поиск ответа привёл его к картам. В книге он показывает, как топографическая разведка помогает компании использовать в своих интересах условия, в которых она действует. Работая с картами, вы разбираетесь в том, как меняются эти условия, находите способы влиять на них с помощью имеющихся ресурсов и постоянно учитесь на результатах своих действий. Карта не скажет, какой путь выбрать, но п</description>
+      <pubDate>Sun, 20 Dec 2026 01:28:13 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122540/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122540</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
     <item>
       <title>Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090</title>
       <link>https://habr.com/ru/articles/1122532/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122532</link>
       <description>Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному. Методологии Spec Driven Development этому только помогают: спека, план, список задач, и всё это на каждую user story. А уж если отдать модели с домашней видеокарты целое приложение за один раз, то это вообще несерьёзно… Я решил проверить, где находится этот предел: какого размера story ещё можно отдать локальной модели, а </description>
       <pubDate>Sat, 19 Dec 2026 23:30:09 +0000</pubDate>
       <guid>https://habr.com/ru/articles/1122532/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122532</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Как я искал свои изображения в чужих карточках на Wildberries</title>
-      <link>https://habr.com/ru/articles/1122528/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122528</link>
-      <description>Я хотел узнать, где ещё на Wildberries встречаются изображения из наших карточек. В выгрузке с первых ста наших карточек было 1 039 изображений. Для эксперимента я поручил ИИ-агенту с браузером искать похожие товары, открывать карточки и сравнивать галереи с нашими. Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 23:04:53 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122528/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122528</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
@@ -38,54 +86,6 @@
       <description>Знакомая ситуация: вечер, диван, два свободных часа. Сорок минут уходит на то, чтобы листать каталоги и отвечать друг другу «ну не знаю, а ты что хочешь?». Фильм в итоге выбирается уже за полночь или не выбирается совсем. Так я решил навайбкодить Cozy Movie: домашняя кинотека для двоих. У каждого своя коллекция «хочу посмотреть», а выбирает фильм «капсульный автомат» из вашей коллекции. Читать далее</description>
       <pubDate>Sat, 19 Dec 2026 22:25:50 +0000</pubDate>
       <guid>https://habr.com/ru/articles/1122520/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122520</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Боты, боты и еще раз боты</title>
-      <link>https://habr.com/ru/articles/1122518/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122518</link>
-      <description>Поясняю, почему стандартной веб-аналитике не всегда удаётся отличить живого пользователя от автоматизации. Рассказываю, как я подошел к обнаружению ботов через совокупность поведенческих сигналов, browser fingerprinting,, анализ окружения и историю посещений. Заодно показываю, как из небольшого PoC вырос собственный проект с системой аналитикой на Go и ClickHouse. Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 22:19:25 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122518/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122518</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>WebView2 вместо Selenium и Playwright. А что, так можно было?</title>
-      <link>https://habr.com/ru/articles/1122514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122514</link>
-      <description>Прошло почти шесть лет с моего последнего поста на Хабре, но что-то дёрнуло меня сегодня написать небольшую статью. Как автоматизация одной рутинной задачи привела к разработке десктопного приложения на C++ и почему вместо Selenium и Playwright я посмотрел в сторону WebView2. Сразу предисловие: никакой рекламы, ссылок на скачивание и даже названия приложения здесь не будет. И не просите, не дам. Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 22:13:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122514</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Где деньги, Лебовски? Термодинамический стандарт и вторая цифра рядом с ценой</title>
-      <link>https://habr.com/ru/articles/1122512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122512</link>
-      <description>концептуально-методологическая рамка «Рад сообщить, что начинаю новую главу». Человек, с которым ты в нулевых перекидывал Linkin Park с одного Sony Ericsson на другой, рассуждает в подкасте о венчурном капитале. У одноклассницы в сторис ключи и панорамный вид. Ты зумишь чужую бетонную коробку за утренним кофе, открываешь банковское приложение и видишь предодобренный кредитный лимит: алгоритм скоринга первым заметил твоё статусное отставание и любезно предложил профинансировать разрыв. Хоть кто-т</description>
-      <pubDate>Sat, 19 Dec 2026 22:08:30 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122512</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер</title>
-      <link>https://habr.com/ru/articles/1122508/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122508</link>
-      <description>Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX 3090. Рядом с ней новый путь декодирования, 256-канальная цепочка U1 → D256: на 73 песнях она оставляет в 2,3 раза меньше провалов в середине, чем наши прежние декодеры x3. Внутри: замеры пяти декодеров на одних и тех же латентах, что поменялось в Студии, как попробовать без установ</description>
-      <pubDate>Sat, 19 Dec 2026 21:45:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122508/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122508</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Лицевой счёт замазал дважды. Откуда сканер взял все восемь цифр?</title>
-      <link>https://habr.com/ru/articles/1122506/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122506</link>
-      <description>Здорова, перец! Допустим, приспичило тебе выложить в Сеть квитанцию за коммуналку. Мало ли, вдруг решил похвастаться, сколько стоила водичка в далёком 2017-м. :) Ты, как человек, знакомый с азами конспирации, запускаешь любимую рисовалку, жирным чёрным маркером замазываешь фамилию, адрес и лицевой счёт. Ну всё, теперь-то можно палить бумажку на весь интернет? А вот хрен там! Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 21:40:07 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122506/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122506</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>RDBPulse 0.3.0 — умные устройства под контролем, группировка проверок и Microsoft SQL Server</title>
-      <link>https://habr.com/ru/articles/1122502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122502</link>
-      <description>Умных устройств дома становится всё больше, а вместе с ними растёт и количество сервисов, за которыми хочется следить. Для контроля их доступности я использую REST API, а для проверки поступления и актуальности данных — SQL-запросы. Всё это объединил в кроссплатформенном приложении RDBPulse на Kotlin Multiplatform. В версии 0.3.0 к MySQL и PostgreSQL добавилась поддержка Microsoft SQL Server. В статье расскажу о новых возможностях мониторинга, группировке проверок, работе с REST API и особенност</description>
-      <pubDate>Sat, 19 Dec 2026 21:36:24 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122502</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
