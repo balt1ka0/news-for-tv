@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:54:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:28:41 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Я доверил нейросети выбрать телевизор. А доверите ли вы ей оплатить покупку?</title>
-      <link>https://habr.com/ru/companies/ru_mts/articles/1115270/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115270</link>
-      <description>Начну с небольшой личной истории. Так уж получилось, что у меня внезапно появилась необходимость обновить основной телевизор в гостиной. И тут совершенно точно ни при чем релиз GTA VI. Да-да. Последний раз я делал это в 2021 году, и тогда мой товарищ снабдил меня информацией о линейке LG NanoCell, представитель которой гордо отработал свои пять лет. В общем, пора двигаться дальше. Понимая, что рынок за это время успел заметно измениться, а OLED-панели неприятно подорожали, я решил изучить, что п</description>
-      <pubDate>Sun, 20 Dec 2026 16:52:03 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ru_mts/articles/1115270/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115270</guid>
+      <title>Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?</title>
+      <link>https://habr.com/ru/articles/1122756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122756</link>
+      <description>Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ. Сколько заказов увидел агент? Ни одного. Сервис отклонил все три запроса. А эталонный агент успел прочитать три страницы и обнаружил, что следующая ссылка ведёт по кругу. Этот случай я нашёл в логах Agent Reliability Benchmark . Когда я пересчитал результаты двумя способами, оба дали ровно 418 зачётов из 480 . Если бы я ограничился сводной</description>
+      <pubDate>Sun, 20 Dec 2026 20:00:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122756</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Формальная верификация ПО стала почти автоматической</title>
-      <link>https://habr.com/ru/companies/globalsign/articles/1122704/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122704</link>
-      <description>Сотрудники научно-исследовательского подразделения DeepMind представили мультиагентный фреймворк AlphaProof Code для формальной верификации ПО. И сразу показали его в действии на конкретном примере протокола Signal (библиотека libsignal ), с гарантией безопасности на уровне машинного кода . Математическая проверка сложных программ — очень трудоёмкая процедура. Например, верификация микроядра seL4 когда-то заняла двадцать человеко-лет. А с протоколом Signal справились пять человек с командой аген</description>
-      <pubDate>Sun, 20 Dec 2026 16:38:34 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/globalsign/articles/1122704/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122704</guid>
+      <title>8.8.8.8 из России: NXDOMAIN на YouTube и WhatsApp приходит от MSK-IX</title>
+      <link>https://habr.com/ru/articles/1122314/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122314</link>
+      <description>Если из российской сети спросить у 8.8.8.8 адрес youtube.com или whatsapp.com, в 41% случаев придет NXDOMAIN, «такого домена нет». Отвечает при этом вовсе не Google. В подписи ответа стоят серверы ix.ru, а узлы MSK-IX с адресов 195.208.4.1 и 195.208.5.1 откликаются за пару миллисекунд, хотя до настоящего Google десятки. С 1.1.1.1, 1.0.0.1 и 208.67.222.222 то же самое. Quad9, TCP, DoT и DoH никто не трогает. Я снял это на 386 пробах RIPE Atlas из 265 AS, тремя прогонами 18 и 19 декабря 2026 года,</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:54 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122314/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122314</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Использование AI при проектировании хардвера требует формальной верификации. Это создает возможность для разработчиков</title>
-      <link>https://habr.com/ru/articles/1122698/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122698</link>
-      <description>На днях мы с Егором Лагуновым записали видео , в котором речь шла о всякой всячине (программирование в СССР, первый вирус в МФТИ, стартапы в Silicon Valley 1990-х), но по ходу возник некий экспромпт, который я записал ниже. Тест я написал без использования ИИ, картинка с использованием Клода, промпт в конце: Российские разработчики могли бы выйти на мировой рынок через открытый проект на стыке ИИ и формальной верификации цифровых аппаратных блоков Читать далее</description>
-      <pubDate>Sun, 20 Dec 2026 16:29:51 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122698/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122698</guid>
+      <title>Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу</title>
+      <link>https://habr.com/ru/articles/1122746/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122746</link>
+      <description>Сегодня, 21 декабря 2026 года, я прочитал статью на 3DNews (источник — Axios): с июня из Google, OpenAI и Anthropic ушли минимум 24 специалиста по безопасности ИИ. Десять уволились сами, прямо указав на проблемы с безопасностью. Jacob Coxon из Anthropic оценил вероятность уничтожения человечества ИИ в ближайшие 10 лет в 10%. Neel Nanda из Google DeepMind предупредил об угрозе «ИИ-Чернобыля». Параллельно Anthropic объявила: начиная с Claude Fable 5.2, модели намеренно делают глупее в области созд</description>
+      <pubDate>Sun, 20 Dec 2026 19:13:58 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122746/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122746</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M</title>
-      <link>https://habr.com/ru/articles/1122692/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122692</link>
-      <description>В первой статье я собрал домашний сервер на двух серверных ускорителях AMD Instinct MI50 16 ГБ (прошитых в Radeon VII) за 32 000 рублей подружил их со свежей Ubuntu 26.04 через Distrobox и запустил MoE-модель Qwen4-35B-A3B (UD-Q4_K_XL) на контексте 131K со скоростью ~61 ток/с. Публикация собрала больше 21 тысячи просмотров и 35 предметных комментариев — а дальше произошло любопытное совпадение (хочется верить, что не без «эффекта Хабра»): на Авито последний свободный лот MI50 16 ГБ по 15 400 ₽ у</description>
-      <pubDate>Sun, 20 Dec 2026 16:20:20 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122692/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122692</guid>
+      <title>Загадочный объект пролетевший рядом с Солнцем, вряд ли можно считать НЛО</title>
+      <link>https://habr.com/ru/articles/1122744/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122744</link>
+      <description>Необычный светящийся объект, появившийся на снимках космической обсерватории SOHO 15 декабря, вызвал обсуждения в социальных сетях и таблоидах . Из‑за его яркости, странной формы и резкого изменения направления движения некоторые сразу окрестили его «НЛО». Однако анализ наблюдений , проведённый специалистами научно‑популярного издания EarthSky, даёт этому явлению другое объяснение. Гелиофизик Алекс Янг обратил внимание на снимок коронографа, сделанный за 12 минут до появления загадочного объекта</description>
+      <pubDate>Sun, 20 Dec 2026 19:06:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122744/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122744</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld</title>
-      <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
-      <description>Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.</description>
-      <pubDate>Sun, 20 Dec 2026 16:10:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</guid>
+      <title>Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5</title>
+      <link>https://habr.com/ru/articles/1122736/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122736</link>
+      <description>Это очередная статья о MyXterm — свободном (Apache-2.0) менеджере подключений и терминале для Linux, Windows и macOS, который я делаю как замену MobaXterm. В прошлых статьях я рассказывал, зачем он появился и какие ошибки пользователи нашли в первую неделю ( прошлая статья ). Сегодня вышла версия 0.1.5, и в ней три решения, о которых хочется рассказать подробно: как дать локальному ИИ-агенту выполнять команды на серверах, как сделать общий ввод на несколько хостов так, чтобы набранное никогда не</description>
+      <pubDate>Sun, 20 Dec 2026 18:34:41 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122736/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122736</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Google Antigravity на своих моделях: локальный прокси вместо Cloud Code, перевод Gemini API и маршрутизация субагентов</title>
+      <link>https://habr.com/ru/articles/1122732/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122732</link>
+      <description>Google Antigravity из коробки работает только с теми моделями, которые предлагает сам Google. Я написал дополнение, которое добавляет в Antigravity свои модели: любые OpenAI-совместимые API (DeepSeek, OpenRouter и десятки других, в приложении 37 готовых пресетов), Anthropic, Gemini API по ключу и локальные модели через Ollama, LM Studio или vLLM. Свои модели появляются в обычном списке моделей чата рядом с родными, и на них можно переключиться посреди работы. Субагентов, которых Antigravity запу</description>
+      <pubDate>Sun, 20 Dec 2026 18:18:25 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122732/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122732</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Пять багов в функции, которая переводит ошибки нейросетей на человеческий</title>
+      <link>https://habr.com/ru/articles/1122712/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122712</link>
+      <description>Сервис, который ходит в чужие нейросети, получает чужие ошибки. Одна модель отвечает JSON с кодом, другая присылает абзац от юристов, третья молчит полторы минуты и возвращает Internal Error. Показывать это человеку нельзя, и где-то в проекте появляется функция humanizeError() : на входе строка от провайдера, на выходе понятная фраза. Выглядит как задача на двадцать минут. Ниже пять багов, которые жили в такой функции у нас. Ни один не ронял сервис, поэтому мониторинг молчал, а находились они по</description>
+      <pubDate>Sun, 20 Dec 2026 17:36:38 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122712/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122712</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>STM32 + ESP32 + AI. Как я изобретал имитатор автомобильного ЭБУ со встроенным модулем диагностики на базе ИИ</title>
+      <link>https://habr.com/ru/articles/1122718/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122718</link>
+      <description>Вступление. Лето уходящего года выдалось непростым. Я переживал переезд в другой регион необъятной нашей матушки России, находился в некоторой прострации, и в поисках новой работы одновременно. Как-то сентябрьским вечером, выгуливая своего японского волкодава породы «чихуахуа», я встретил соседа, с которым вскоре после переезда познакомился. Разговорились. Сосед узнал, что я много лет занимался программированием микроконтроллеров, задумался, и неожиданно изрёк: «Так это.. Ты, получается, можешь </description>
+      <pubDate>Sun, 20 Dec 2026 17:29:57 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122718/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122718</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
+      <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
+      <description>Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.</description>
+      <pubDate>Sun, 20 Dec 2026 17:26:34 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика?</title>
-      <link>https://habr.com/ru/articles/1122670/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122670</link>
-      <description>Лет десять назад, когда в Сбере при участии McKinsey начиналась Agile-трансформация, мало кто, думаю, предполагал, что спустя несколько лет трайбы, скрам-мастера и владельцы продуктов станут привычным явлением в российском корпоративном IT. И вот спустя десять лет у меня некоторое дежавю. Gartner публикует своё видение будущего IT-профессий, в котором 12 привычных нам ролей превращаются в 6 новых, а в том же Сбере уже рассказывают о первых результатах подобных экспериментов с ИИ. Только если в п</description>
-      <pubDate>Sun, 20 Dec 2026 14:54:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122670/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122670</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Веб-фреймворк и AI-харнесс на C++26</title>
-      <link>https://habr.com/ru/articles/1122666/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122666</link>
-      <description>Недавно на Хабре активно обсуждали две статьи о состоянии современного C++: перевод эссе Винни Фалько «C++ нужно наверстать упущенное — и быстро» и разбор от Kelbon «С чем вы столкнётесь, если решите написать на С++ фреймворк» . Решил проверить на практике, что по этой теме можно реализовать на C++26 ( P2996 + P3394 в GCC 16 ) с помощью DSH . За несколько дней получились два проекта: taipan-cpp/taipan — zero-dependency веб-микрофреймворк на C++26 (потоковый JSON без DOM, Fail-Fast валидация, реа</description>
-      <pubDate>Sun, 20 Dec 2026 14:33:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122666/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122666</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Sonos’ original Ace headphones are a great buy at $120 off</title>
-      <link>https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale</link>
-      <description>The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]</description>
-      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Claude Code и Claude Desktop на своих моделях: что приходится переводить между API Anthropic, OpenAI и Gemini</title>
-      <link>https://habr.com/ru/articles/1122660/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122660</link>
-      <description>Claude Code и Claude Desktop умеют работать через шлюз (gateway): в настройках можно указать свой адрес API, и клиент будет отправлять запросы туда, а не в Anthropic. Я написал такой шлюз, чтобы запускать оба клиента на DeepSeek, на Qwen через Ollama, на Gemini, на моделях OpenAI и других. Клиенты при этом говорят только на языке Anthropic Messages API, а у каждого провайдера свой формат. В статье разберу, как устроен перевод между форматами: сообщения, вызовы инструментов, потоковые ответы, под</description>
-      <pubDate>Sun, 20 Dec 2026 13:56:59 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122660/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122660</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Один GoRouter на два клиента. Как мы разделили навигацию во Flutter</title>
-      <link>https://habr.com/ru/articles/1122658/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122658</link>
-      <description>В «КапиПаре» у студента и преподавателя по пять вкладок. Три совпадают, а за одинаковой кнопкой «Расписание» скрываются два разных экрана. Что произойдёт, если преподаватель откроет ссылку на скрытые занятия, которые есть только у студента? Мы в Цифровой кафедре КНИТУ-КАИ собрали два интерфейса в одном Flutter-приложении. Расскажу, почему выбрали две навигационные оболочки, как зарегистрировали общие модули в одном GoRouter и где проверка роли перестаёт помогать при смене аккаунта. Разобрать арх</description>
-      <pubDate>Sun, 20 Dec 2026 13:53:33 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122658/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122658</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>TechCrunch Mobility: From a beer run to a driverless truck business</title>
+      <link>https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</link>
+      <description>Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.</description>
+      <pubDate>Sun, 20 Dec 2026 17:05:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</guid>
+      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
