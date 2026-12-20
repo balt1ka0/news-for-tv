@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:42:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:54:27 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Как устроена память моего ИИ-ассистента на Markdown и SQLite</title>
-      <link>https://habr.com/ru/articles/1122608/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122608</link>
-      <description>Переводим экспорт на новый формат после проверки миграции на копии. Через две недели открываю сводку по той же теме, а там уже просто переводим экспорт на новый формат . Проверку провели или решили без неё обойтись? Я бы открыл исходную заметку и посмотрел, но ссылка на неё тоже пропала. Пример с экспортом условный. Сама неприятность обнаружилась в Чароите, моём локальном ассистенте для созвонов. В заметке о встрече условие осталось на месте. Потеряла его модель, которая по ночам обновляла сводк</description>
-      <pubDate>Sun, 20 Dec 2026 11:35:24 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122608/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122608</guid>
+      <title>Я доверил нейросети выбрать телевизор. А доверите ли вы ей оплатить покупку?</title>
+      <link>https://habr.com/ru/companies/ru_mts/articles/1115270/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115270</link>
+      <description>Начну с небольшой личной истории. Так уж получилось, что у меня внезапно появилась необходимость обновить основной телевизор в гостиной. И тут совершенно точно ни при чем релиз GTA VI. Да-да. Последний раз я делал это в 2021 году, и тогда мой товарищ снабдил меня информацией о линейке LG NanoCell, представитель которой гордо отработал свои пять лет. В общем, пора двигаться дальше. Понимая, что рынок за это время успел заметно измениться, а OLED-панели неприятно подорожали, я решил изучить, что п</description>
+      <pubDate>Sun, 20 Dec 2026 16:52:03 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ru_mts/articles/1115270/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115270</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Не ешьте розовый снег</title>
-      <link>https://habr.com/ru/articles/1122542/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122542</link>
-      <description>В прошлом году мы впервые взяли с собой в горный поход свою дочь, и, преодолевая снежник на одном из перевалов, она заметила, что наши следы постепенно становятся розово-красными, а вокруг распространяется лёгкий арбузный запах. Чуть позже мы увидели и обширные розовые участки на наиболее прогреваемых солнцем склонах. Что это такое: заражение химикатами, улики, оставленные горным маньяком, инопланетное вмешательство или пролитый предыдущей группой туристов борщ? Читать далее</description>
-      <pubDate>Sun, 20 Dec 2026 11:20:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122542/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122542</guid>
+      <title>Формальная верификация ПО стала почти автоматической</title>
+      <link>https://habr.com/ru/companies/globalsign/articles/1122704/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122704</link>
+      <description>Сотрудники научно-исследовательского подразделения DeepMind представили мультиагентный фреймворк AlphaProof Code для формальной верификации ПО. И сразу показали его в действии на конкретном примере протокола Signal (библиотека libsignal ), с гарантией безопасности на уровне машинного кода . Математическая проверка сложных программ — очень трудоёмкая процедура. Например, верификация микроядра seL4 когда-то заняла двадцать человеко-лет. А с протоколом Signal справились пять человек с командой аген</description>
+      <pubDate>Sun, 20 Dec 2026 16:38:34 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/globalsign/articles/1122704/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122704</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Один бинарник, два ответа. Изобретаем бинарный формат</title>
-      <link>https://habr.com/ru/articles/1122604/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122604</link>
-      <description>Одна и та же последовательность байтов может оказаться числом, текстом или машинным кодом. Все зависит от того, по каким правилам ее читать. При исследовании незнакомого бинарного файла эти правила далеко не всегда вам заранее известны. А еще бывает, что два инструмента читают один и тот же файл по-разному, причем даже ошибочный результат выглядит вполне убедительно. В статье «Как программа попадает в память: от execve до main» я рассказывал о том, как Linux подготавливает программу к выполнению</description>
-      <pubDate>Sun, 20 Dec 2026 11:18:39 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122604/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122604</guid>
+      <title>Использование AI при проектировании хардвера требует формальной верификации. Это создает возможность для разработчиков</title>
+      <link>https://habr.com/ru/articles/1122698/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122698</link>
+      <description>На днях мы с Егором Лагуновым записали видео , в котором речь шла о всякой всячине (программирование в СССР, первый вирус в МФТИ, стартапы в Silicon Valley 1990-х), но по ходу возник некий экспромпт, который я записал ниже. Тест я написал без использования ИИ, картинка с использованием Клода, промпт в конце: Российские разработчики могли бы выйти на мировой рынок через открытый проект на стыке ИИ и формальной верификации цифровых аппаратных блоков Читать далее</description>
+      <pubDate>Sun, 20 Dec 2026 16:29:51 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122698/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122698</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Луна, вампиры и их фамильяры, или волшебная таблетка ИИ</title>
-      <link>https://habr.com/ru/articles/1122600/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122600</link>
-      <description>Буквально неделю назад, на переливающихся всеми оттенками стенках моего личного информационного пузыря, появился новый термин: «лунные миллиардеры» (moonshot billionaries). Именно так экономист Джоэл Мокир, лауреат Нобелевской премии по экономике за 2025, назвал на страницах доклада , выпущенного швейцарским банком UBS, группу из 440 предпринимателей, уже обладающих огромным состоянием, но продолжающим направлять немалые деньги в амбициозные и рискованные (moonshot, дословно — выстрел на луну) т</description>
-      <pubDate>Sun, 20 Dec 2026 11:06:27 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122600/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122600</guid>
+      <title>Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M</title>
+      <link>https://habr.com/ru/articles/1122692/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122692</link>
+      <description>В первой статье я собрал домашний сервер на двух серверных ускорителях AMD Instinct MI50 16 ГБ (прошитых в Radeon VII) за 32 000 рублей подружил их со свежей Ubuntu 26.04 через Distrobox и запустил MoE-модель Qwen4-35B-A3B (UD-Q4_K_XL) на контексте 131K со скоростью ~61 ток/с. Публикация собрала больше 21 тысячи просмотров и 35 предметных комментариев — а дальше произошло любопытное совпадение (хочется верить, что не без «эффекта Хабра»): на Авито последний свободный лот MI50 16 ГБ по 15 400 ₽ у</description>
+      <pubDate>Sun, 20 Dec 2026 16:20:20 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122692/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122692</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Во Франции бастуют техники трёх дата-центров OVHcloud</title>
-      <link>https://habr.com/ru/articles/1122594/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122594</link>
-      <description>Во Франции бастуют техники трёх дата-центров OVHcloud 10 декабря 39 техников OVHcloud в Гравлине объявили забастовку . Через четыре дня к ним присоединились коллеги из Рубе и Страсбурга. Техники жалуются, что людей не хватает, а летом в серверных слишком жарко. Они требуют нанять ещё сотрудников, поднять зарплату на 200 евро в месяц и выплатить по 1000 евро за работу в жару этим летом. Из забавного. 17 декабря в Рубе у штаб-квартиры OVHcloud бастующие развели костры. В 11:11 руководство прислало</description>
-      <pubDate>Sun, 20 Dec 2026 10:25:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122594/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122594</guid>
+      <title>a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld</title>
+      <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
+      <description>Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.</description>
+      <pubDate>Sun, 20 Dec 2026 16:10:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика?</title>
+      <link>https://habr.com/ru/articles/1122670/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122670</link>
+      <description>Лет десять назад, когда в Сбере при участии McKinsey начиналась Agile-трансформация, мало кто, думаю, предполагал, что спустя несколько лет трайбы, скрам-мастера и владельцы продуктов станут привычным явлением в российском корпоративном IT. И вот спустя десять лет у меня некоторое дежавю. Gartner публикует своё видение будущего IT-профессий, в котором 12 привычных нам ролей превращаются в 6 новых, а в том же Сбере уже рассказывают о первых результатах подобных экспериментов с ИИ. Только если в п</description>
+      <pubDate>Sun, 20 Dec 2026 14:54:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122670/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122670</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Microsoft теперь просит $20 в год за пасьянсы без рекламы</title>
-      <link>https://habr.com/ru/articles/1122592/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122592</link>
-      <description>Microsoft теперь просит $20 ежегодно за доступ к сборнику стандартных игр Microsoft Solitaire Collection без рекламы, пишет Windows Latest. Корпорация выпустила карточный пасьянс «Косынка» (Klondike) в 1990 году для демонстрации возможностей интерфейса операционной системы Windows 3.0. По состоянию на 2020 год игра имела 35 млн ежемесячных пользователей. Читать далее</description>
-      <pubDate>Sun, 20 Dec 2026 10:22:04 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122592/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122592</guid>
+      <title>Веб-фреймворк и AI-харнесс на C++26</title>
+      <link>https://habr.com/ru/articles/1122666/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122666</link>
+      <description>Недавно на Хабре активно обсуждали две статьи о состоянии современного C++: перевод эссе Винни Фалько «C++ нужно наверстать упущенное — и быстро» и разбор от Kelbon «С чем вы столкнётесь, если решите написать на С++ фреймворк» . Решил проверить на практике, что по этой теме можно реализовать на C++26 ( P2996 + P3394 в GCC 16 ) с помощью DSH . За несколько дней получились два проекта: taipan-cpp/taipan — zero-dependency веб-микрофреймворк на C++26 (потоковый JSON без DOM, Fail-Fast валидация, реа</description>
+      <pubDate>Sun, 20 Dec 2026 14:33:23 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122666/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122666</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>«Мать всех игр»: Scorched Earch на сопроцессоре 2С87-10</title>
-      <link>https://habr.com/ru/companies/timeweb/articles/1112388/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112388</link>
-      <description>Здравствуйте, уважаемые читатели! Так уж повелось, что в то время, когда мир живо интересуется GTA 6, кто-то шурухтит «железками» 38-летней давности. Почему было не сделать этого в «то, давно прошедшее время»? Ответ прост — тогда у меня не было и не могло быть тех «железок», о которых пойдёт речь в этом очерке. Сегодня мы увидим в работе советскую персональную ЭВМ ЕС-1849 с процессором Harris 80C286 в паре с математическим сопроцессором 2C87 компании IIT, выпущенным в далёком 1988 году. В качест</description>
-      <pubDate>Sun, 20 Dec 2026 10:10:34 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/timeweb/articles/1112388/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112388</guid>
+      <title>Sonos’ original Ace headphones are a great buy at $120 off</title>
+      <link>https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale</link>
+      <description>The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]</description>
+      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Claude Code и Claude Desktop на своих моделях: что приходится переводить между API Anthropic, OpenAI и Gemini</title>
+      <link>https://habr.com/ru/articles/1122660/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122660</link>
+      <description>Claude Code и Claude Desktop умеют работать через шлюз (gateway): в настройках можно указать свой адрес API, и клиент будет отправлять запросы туда, а не в Anthropic. Я написал такой шлюз, чтобы запускать оба клиента на DeepSeek, на Qwen через Ollama, на Gemini, на моделях OpenAI и других. Клиенты при этом говорят только на языке Anthropic Messages API, а у каждого провайдера свой формат. В статье разберу, как устроен перевод между форматами: сообщения, вызовы инструментов, потоковые ответы, под</description>
+      <pubDate>Sun, 20 Dec 2026 13:56:59 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122660/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122660</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Суд США одобрил продажу обанкротившейся Character.ai за $32 млн, включая базу флирта и интимных переписок пользователей</title>
-      <link>https://habr.com/ru/articles/1122584/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122584</link>
-      <description>Американский суд одобрил продажу обанкротившейся компании Character Technologies за $32 млн. Новому владельцу, Smirks and Pangs Acquisition, перейдёт платформа чат‑ботов на искусственном интеллекте Character.ai, сайт, мобильные приложения, ИИ‑модели и некоторые другие активы Character Technologies. Помимо прочего, в сделку войдут база флирта и интимные переписки пользователей. Читать далее</description>
-      <pubDate>Sun, 20 Dec 2026 09:46:07 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122584/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122584</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Как я научил ИИ слушать мои собеседования и подсказывать в реальном времени</title>
-      <link>https://habr.com/ru/articles/1122580/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122580</link>
-      <description>История о том, как обычный поиск работы превратился в полноценный Open Source проект Дорогие читатели, как у вас обстоят дела с поиском работы? Давно ли проходили собеседования? Сколько откликов пришлось отправить, прежде чем с вами пообщался живой человек? И как вообще изменились требования к специалистам с момента массового пришествия искуственного интеллекта? Вот ведь парадокс. Ещё пару лет назад мы со скепсисом наблюдали за тем, как нейронки учатся рисовать, сочинять стихи и писать код, гене</description>
-      <pubDate>Sun, 20 Dec 2026 09:41:35 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122580/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122580</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Palm Zire 71 — первый Palm со встроенной камерой: как это было устроено</title>
-      <link>https://habr.com/ru/companies/ru_mts/articles/1121556/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121556</link>
-      <description>Минимальный набор камер у современного смартфона — основная и фронтальная. Если посмотреть на устройства средней ценовой категории, то там будет блок камер, где каждая имеет свое фокусное расстояние и выполняет определенную задачу. Сверхширокоугольный объектив нужен для пейзажей, архитектуры и съемки в стесненных условиях. Телевик помогает приближать объекты вдали и делать портреты с мягким размытием фона. Макро позволяет снимать с очень близкого расстояния, а целая гора дополнительных датчиков,</description>
-      <pubDate>Sun, 20 Dec 2026 09:29:33 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ru_mts/articles/1121556/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121556</guid>
+      <title>Один GoRouter на два клиента. Как мы разделили навигацию во Flutter</title>
+      <link>https://habr.com/ru/articles/1122658/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122658</link>
+      <description>В «КапиПаре» у студента и преподавателя по пять вкладок. Три совпадают, а за одинаковой кнопкой «Расписание» скрываются два разных экрана. Что произойдёт, если преподаватель откроет ссылку на скрытые занятия, которые есть только у студента? Мы в Цифровой кафедре КНИТУ-КАИ собрали два интерфейса в одном Flutter-приложении. Расскажу, почему выбрали две навигационные оболочки, как зарегистрировали общие модули в одном GoRouter и где проверка роли перестаёт помогать при смене аккаунта. Разобрать арх</description>
+      <pubDate>Sun, 20 Dec 2026 13:53:33 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122658/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122658</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
