@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:55:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:42:40 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Убрал из топа новинок GitHub проекты с ИИ-тегами. Ответ на главный вопрос — 42%</title>
-      <link>https://habr.com/ru/articles/1122516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122516</link>
-      <description>ИИИИИИИИИИИИИИ. Понимаю, что вы от него устали, особенно под Новый год. Но давайте перед концом года выясним, насколько всё плохо на GitHub. И плохо ли вообще. Я взял 5 542 самых популярных репозитория, созданных в 2026 году, и убрал все, у которых есть хотя бы один из 40 тегов про ИИ. Осталось 3 527 проектов. Сколько из них всё равно сделаны для ИИ, а не с его помощью? Я прочитал их README с помощью модели, а 200 случайных проверил руками. Заодно узнаете, как чековый принтер обогнал NASA и заче</description>
-      <pubDate>Sun, 20 Dec 2026 05:12:15 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122516</guid>
+      <title>Как устроена память моего ИИ-ассистента на Markdown и SQLite</title>
+      <link>https://habr.com/ru/articles/1122608/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122608</link>
+      <description>Переводим экспорт на новый формат после проверки миграции на копии. Через две недели открываю сводку по той же теме, а там уже просто переводим экспорт на новый формат . Проверку провели или решили без неё обойтись? Я бы открыл исходную заметку и посмотрел, но ссылка на неё тоже пропала. Пример с экспортом условный. Сама неприятность обнаружилась в Чароите, моём локальном ассистенте для созвонов. В заметке о встрече условие осталось на месте. Потеряла его модель, которая по ночам обновляла сводк</description>
+      <pubDate>Sun, 20 Dec 2026 11:35:24 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122608/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122608</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Восстановление ТВ-бокса на Amlogic S905X: из полного кирпича до Armbian</title>
-      <link>https://habr.com/ru/articles/1122556/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122556</link>
-      <description>Всех приветствую. В этой статье я поделюсь своим опытом восстановления окирпиченной ТВ-приставки Eltex NV-711-Wac: от стертых загрузочных разделов, до работающего домашнего сервера на Armbian. Мне понадобился USB-TTL переходник (подошел на чипе CH340) и компьютер с Amlogic USB Burning Tool. Читать далее</description>
-      <pubDate>Sun, 20 Dec 2026 04:54:11 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122556/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122556</guid>
+      <title>Не ешьте розовый снег</title>
+      <link>https://habr.com/ru/articles/1122542/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122542</link>
+      <description>В прошлом году мы впервые взяли с собой в горный поход свою дочь, и, преодолевая снежник на одном из перевалов, она заметила, что наши следы постепенно становятся розово-красными, а вокруг распространяется лёгкий арбузный запах. Чуть позже мы увидели и обширные розовые участки на наиболее прогреваемых солнцем склонах. Что это такое: заражение химикатами, улики, оставленные горным маньяком, инопланетное вмешательство или пролитый предыдущей группой туристов борщ? Читать далее</description>
+      <pubDate>Sun, 20 Dec 2026 11:20:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122542/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122542</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Релиз стабильной версии systemd 263</title>
-      <link>https://habr.com/ru/articles/1122410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122410</link>
-      <description>В декабре 2026 года состоялся релиз стабильной версии подсистемы инициализации и управления службами в Linux systemd 263 . Среди примечательных нововведений — добавление брокера псевдотерминалов (pseudo-TTY broker), возможность ограничивать отображение пунктов меню загрузки с помощью профилей UKI в systemd-boot, новые поставщики метрик для systemd-report и многое другое. В этом выпуске также реализован ряд удалений функциональности и внесены изменения, нарушающие обратную совместимость; кроме то</description>
-      <pubDate>Sun, 20 Dec 2026 04:37:29 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122410</guid>
+      <title>Один бинарник, два ответа. Изобретаем бинарный формат</title>
+      <link>https://habr.com/ru/articles/1122604/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122604</link>
+      <description>Одна и та же последовательность байтов может оказаться числом, текстом или машинным кодом. Все зависит от того, по каким правилам ее читать. При исследовании незнакомого бинарного файла эти правила далеко не всегда вам заранее известны. А еще бывает, что два инструмента читают один и тот же файл по-разному, причем даже ошибочный результат выглядит вполне убедительно. В статье «Как программа попадает в память: от execve до main» я рассказывал о том, как Linux подготавливает программу к выполнению</description>
+      <pubDate>Sun, 20 Dec 2026 11:18:39 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122604/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122604</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Учителя велели снова писать от руки, и я построил плоттер, который пишет моим почерком</title>
-      <link>https://habr.com/ru/articles/1122554/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122554</link>
-      <description>Daniel Yordanov построил перьевой плоттер, который пишет на бумаге почерком своего создателя. Шрифтов в нём нет: нейросеть учится движениям пера, записанным с графического планшета, и каждый раз выводит буквы немного по-разному. Вторая сеть перечитывает каждую строку, и если прочитанное не совпало с заданным текстом, строка рисуется заново; на почерке автора годными признаны 98 слов из 100 против прежних 91. В переводе рассказа автора — что ломалось по дороге. Планшет записывал только целые пикс</description>
-      <pubDate>Sun, 20 Dec 2026 04:13:31 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122554/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122554</guid>
+      <title>Луна, вампиры и их фамильяры, или волшебная таблетка ИИ</title>
+      <link>https://habr.com/ru/articles/1122600/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122600</link>
+      <description>Буквально неделю назад, на переливающихся всеми оттенками стенках моего личного информационного пузыря, появился новый термин: «лунные миллиардеры» (moonshot billionaries). Именно так экономист Джоэл Мокир, лауреат Нобелевской премии по экономике за 2025, назвал на страницах доклада , выпущенного швейцарским банком UBS, группу из 440 предпринимателей, уже обладающих огромным состоянием, но продолжающим направлять немалые деньги в амбициозные и рискованные (moonshot, дословно — выстрел на луну) т</description>
+      <pubDate>Sun, 20 Dec 2026 11:06:27 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122600/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122600</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>UUIDv4, UUIDv7 и bigint в PostgreSQL: сравниваем индекс и WAL</title>
-      <link>https://habr.com/ru/articles/1122352/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122352</link>
-      <description>UUID позволяет выдать идентификатор до записи в базу и получать ключи из нескольких систем без общей последовательности. Для B-tree важен и порядок появления ключей: от него зависит, куда попадёт следующая вставка. Случайные UUIDv4 распределяют новые записи по всему индексу. UUIDv7 содержит время генерации, поэтому близкие по времени ключи обычно оказываются рядом. Проверим, что это меняет для вставки, размера индекса и журнала PostgreSQL. Для сравнения возьмём и bigint identity . В опыте на Pos</description>
-      <pubDate>Sun, 20 Dec 2026 04:01:11 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122352/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122352</guid>
+      <title>Во Франции бастуют техники трёх дата-центров OVHcloud</title>
+      <link>https://habr.com/ru/articles/1122594/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122594</link>
+      <description>Во Франции бастуют техники трёх дата-центров OVHcloud 10 декабря 39 техников OVHcloud в Гравлине объявили забастовку . Через четыре дня к ним присоединились коллеги из Рубе и Страсбурга. Техники жалуются, что людей не хватает, а летом в серверных слишком жарко. Они требуют нанять ещё сотрудников, поднять зарплату на 200 евро в месяц и выплатить по 1000 евро за работу в жару этим летом. Из забавного. 17 декабря в Рубе у штаб-квартиры OVHcloud бастующие развели костры. В 11:11 руководство прислало</description>
+      <pubDate>Sun, 20 Dec 2026 10:25:00 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122594/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122594</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как померить температуру и потом горько не жалеть об этом. Продолжение. (Часть 6. Печальная…)</title>
-      <link>https://habr.com/ru/articles/1122548/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122548</link>
-      <description>Если в прошлой части я рассказывал, как сознательно выделил по пину на каждый DS18B20, чтобы система не падала целиком, то сейчас будет “печальная” часть: те самые проблемы, из‑за которых даже с отдельными шинами можно получить неверную температуру, “мусорные” данные или полный отказ канала. И да, это именно те моменты, когда ты смотришь на экран, видишь “СЕРВЕР НЕ ОТВЕЧАЕТ” (или просто странные цифры) и понимаешь: “Вот тут‑то я и пожалел, что не проверил…” Ниже — практический разбор: саморазогр</description>
-      <pubDate>Sun, 20 Dec 2026 03:45:02 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122548/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122548</guid>
+      <title>Microsoft теперь просит $20 в год за пасьянсы без рекламы</title>
+      <link>https://habr.com/ru/articles/1122592/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122592</link>
+      <description>Microsoft теперь просит $20 ежегодно за доступ к сборнику стандартных игр Microsoft Solitaire Collection без рекламы, пишет Windows Latest. Корпорация выпустила карточный пасьянс «Косынка» (Klondike) в 1990 году для демонстрации возможностей интерфейса операционной системы Windows 3.0. По состоянию на 2020 год игра имела 35 млн ежемесячных пользователей. Читать далее</description>
+      <pubDate>Sun, 20 Dec 2026 10:22:04 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122592/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122592</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Карты Уордли. Глава 4 «Доктрина»</title>
-      <link>https://habr.com/ru/articles/1122540/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122540</link>
-      <description>Саймон Уордли руководил прибыльной компанией, но не понимал, куда она движется и на правильном ли вообще пути. Поиск ответа привёл его к картам. В книге он показывает, как топографическая разведка помогает компании использовать в своих интересах условия, в которых она действует. Работая с картами, вы разбираетесь в том, как меняются эти условия, находите способы влиять на них с помощью имеющихся ресурсов и постоянно учитесь на результатах своих действий. Карта не скажет, какой путь выбрать, но п</description>
-      <pubDate>Sun, 20 Dec 2026 01:28:13 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122540/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122540</guid>
+      <title>«Мать всех игр»: Scorched Earch на сопроцессоре 2С87-10</title>
+      <link>https://habr.com/ru/companies/timeweb/articles/1112388/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112388</link>
+      <description>Здравствуйте, уважаемые читатели! Так уж повелось, что в то время, когда мир живо интересуется GTA 6, кто-то шурухтит «железками» 38-летней давности. Почему было не сделать этого в «то, давно прошедшее время»? Ответ прост — тогда у меня не было и не могло быть тех «железок», о которых пойдёт речь в этом очерке. Сегодня мы увидим в работе советскую персональную ЭВМ ЕС-1849 с процессором Harris 80C286 в паре с математическим сопроцессором 2C87 компании IIT, выпущенным в далёком 1988 году. В качест</description>
+      <pubDate>Sun, 20 Dec 2026 10:10:34 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/timeweb/articles/1112388/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1112388</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090</title>
-      <link>https://habr.com/ru/articles/1122532/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122532</link>
-      <description>Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному. Методологии Spec Driven Development этому только помогают: спека, план, список задач, и всё это на каждую user story. А уж если отдать модели с домашней видеокарты целое приложение за один раз, то это вообще несерьёзно… Я решил проверить, где находится этот предел: какого размера story ещё можно отдать локальной модели, а </description>
-      <pubDate>Sat, 19 Dec 2026 23:30:09 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122532/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122532</guid>
+      <title>Суд США одобрил продажу обанкротившейся Character.ai за $32 млн, включая базу флирта и интимных переписок пользователей</title>
+      <link>https://habr.com/ru/articles/1122584/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122584</link>
+      <description>Американский суд одобрил продажу обанкротившейся компании Character Technologies за $32 млн. Новому владельцу, Smirks and Pangs Acquisition, перейдёт платформа чат‑ботов на искусственном интеллекте Character.ai, сайт, мобильные приложения, ИИ‑модели и некоторые другие активы Character Technologies. Помимо прочего, в сделку войдут база флирта и интимные переписки пользователей. Читать далее</description>
+      <pubDate>Sun, 20 Dec 2026 09:46:07 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122584/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122584</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Изотопный треугольник. Один нейтрон между жизнью и слепотой</title>
-      <link>https://habr.com/ru/articles/1122526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122526</link>
-      <description>Не хочется занудных формул, но хочется обсудить свойства дейтериевого метанола. О моменте, в котором он тот самый треугольник. Если дейтерировать и яд, и антидот, изотопные эффекты умножаются на отрезок времени, но конкуренция двух молекул за АДГ остаётся изотопно-нейтральной. Один и тот же квантовый тормоз работает на двух ролях сразу — и не мешает сам себе. На этом треугольник замкнут: яд, антидот и изотоп — три стороны одной задачи о переносе гидрида. В 100 мл суррогатного алкоголя — 79 грамм</description>
-      <pubDate>Sat, 19 Dec 2026 22:54:26 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122526</guid>
+      <title>Как я научил ИИ слушать мои собеседования и подсказывать в реальном времени</title>
+      <link>https://habr.com/ru/articles/1122580/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122580</link>
+      <description>История о том, как обычный поиск работы превратился в полноценный Open Source проект Дорогие читатели, как у вас обстоят дела с поиском работы? Давно ли проходили собеседования? Сколько откликов пришлось отправить, прежде чем с вами пообщался живой человек? И как вообще изменились требования к специалистам с момента массового пришествия искуственного интеллекта? Вот ведь парадокс. Ещё пару лет назад мы со скепсисом наблюдали за тем, как нейронки учатся рисовать, сочинять стихи и писать код, гене</description>
+      <pubDate>Sun, 20 Dec 2026 09:41:35 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122580/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122580</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Cozy Movie: автомат, который выбирает кино на вечер вдвоём</title>
-      <link>https://habr.com/ru/articles/1122520/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122520</link>
-      <description>Знакомая ситуация: вечер, диван, два свободных часа. Сорок минут уходит на то, чтобы листать каталоги и отвечать друг другу «ну не знаю, а ты что хочешь?». Фильм в итоге выбирается уже за полночь или не выбирается совсем. Так я решил навайбкодить Cozy Movie: домашняя кинотека для двоих. У каждого своя коллекция «хочу посмотреть», а выбирает фильм «капсульный автомат» из вашей коллекции. Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 22:25:50 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122520/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122520</guid>
+      <title>Palm Zire 71 — первый Palm со встроенной камерой: как это было устроено</title>
+      <link>https://habr.com/ru/companies/ru_mts/articles/1121556/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121556</link>
+      <description>Минимальный набор камер у современного смартфона — основная и фронтальная. Если посмотреть на устройства средней ценовой категории, то там будет блок камер, где каждая имеет свое фокусное расстояние и выполняет определенную задачу. Сверхширокоугольный объектив нужен для пейзажей, архитектуры и съемки в стесненных условиях. Телевик помогает приближать объекты вдали и делать портреты с мягким размытием фона. Макро позволяет снимать с очень близкого расстояния, а целая гора дополнительных датчиков,</description>
+      <pubDate>Sun, 20 Dec 2026 09:29:33 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ru_mts/articles/1121556/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121556</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
