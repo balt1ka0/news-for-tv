@@ -5,9 +5,65 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:54:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:30:08 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090</title>
+      <link>https://habr.com/ru/articles/1122532/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122532</link>
+      <description>Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному. Методологии Spec Driven Development этому только помогают: спека, план, список задач, и всё это на каждую user story. А уж если отдать модели с домашней видеокарты целое приложение за один раз, то это вообще несерьёзно… Я решил проверить, где находится этот предел: какого размера story ещё можно отдать локальной модели, а </description>
+      <pubDate>Sat, 19 Dec 2026 23:30:09 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122532/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122532</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Как я искал свои изображения в чужих карточках на Wildberries</title>
+      <link>https://habr.com/ru/articles/1122528/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122528</link>
+      <description>Я хотел узнать, где ещё на Wildberries встречаются изображения из наших карточек. В выгрузке с первых ста наших карточек было 1 039 изображений. Для эксперимента я поручил ИИ-агенту с браузером искать похожие товары, открывать карточки и сравнивать галереи с нашими. Читать далее</description>
+      <pubDate>Sat, 19 Dec 2026 23:04:53 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122528/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122528</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Изотопный треугольник. Один нейтрон между жизнью и слепотой</title>
+      <link>https://habr.com/ru/articles/1122526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122526</link>
+      <description>Не хочется занудных формул, но хочется обсудить свойства дейтериевого метанола. О моменте, в котором он тот самый треугольник. Если дейтерировать и яд, и антидот, изотопные эффекты умножаются на отрезок времени, но конкуренция двух молекул за АДГ остаётся изотопно-нейтральной. Один и тот же квантовый тормоз работает на двух ролях сразу — и не мешает сам себе. На этом треугольник замкнут: яд, антидот и изотоп — три стороны одной задачи о переносе гидрида. В 100 мл суррогатного алкоголя — 79 грамм</description>
+      <pubDate>Sat, 19 Dec 2026 22:54:26 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122526</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Cozy Movie: автомат, который выбирает кино на вечер вдвоём</title>
+      <link>https://habr.com/ru/articles/1122520/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122520</link>
+      <description>Знакомая ситуация: вечер, диван, два свободных часа. Сорок минут уходит на то, чтобы листать каталоги и отвечать друг другу «ну не знаю, а ты что хочешь?». Фильм в итоге выбирается уже за полночь или не выбирается совсем. Так я решил навайбкодить Cozy Movie: домашняя кинотека для двоих. У каждого своя коллекция «хочу посмотреть», а выбирает фильм «капсульный автомат» из вашей коллекции. Читать далее</description>
+      <pubDate>Sat, 19 Dec 2026 22:25:50 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122520/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122520</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Боты, боты и еще раз боты</title>
+      <link>https://habr.com/ru/articles/1122518/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122518</link>
+      <description>Поясняю, почему стандартной веб-аналитике не всегда удаётся отличить живого пользователя от автоматизации. Рассказываю, как я подошел к обнаружению ботов через совокупность поведенческих сигналов, browser fingerprinting,, анализ окружения и историю посещений. Заодно показываю, как из небольшого PoC вырос собственный проект с системой аналитикой на Go и ClickHouse. Читать далее</description>
+      <pubDate>Sat, 19 Dec 2026 22:19:25 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122518/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122518</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>WebView2 вместо Selenium и Playwright. А что, так можно было?</title>
+      <link>https://habr.com/ru/articles/1122514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122514</link>
+      <description>Прошло почти шесть лет с моего последнего поста на Хабре, но что-то дёрнуло меня сегодня написать небольшую статью. Как автоматизация одной рутинной задачи привела к разработке десктопного приложения на C++ и почему вместо Selenium и Playwright я посмотрел в сторону WebView2. Сразу предисловие: никакой рекламы, ссылок на скачивание и даже названия приложения здесь не будет. И не просите, не дам. Читать далее</description>
+      <pubDate>Sat, 19 Dec 2026 22:13:23 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122514</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Где деньги, Лебовски? Термодинамический стандарт и вторая цифра рядом с ценой</title>
+      <link>https://habr.com/ru/articles/1122512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122512</link>
+      <description>концептуально-методологическая рамка «Рад сообщить, что начинаю новую главу». Человек, с которым ты в нулевых перекидывал Linkin Park с одного Sony Ericsson на другой, рассуждает в подкасте о венчурном капитале. У одноклассницы в сторис ключи и панорамный вид. Ты зумишь чужую бетонную коробку за утренним кофе, открываешь банковское приложение и видишь предодобренный кредитный лимит: алгоритм скоринга первым заметил твоё статусное отставание и любезно предложил профинансировать разрыв. Хоть кто-т</description>
+      <pubDate>Sat, 19 Dec 2026 22:08:30 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122512</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
     <item>
       <title>Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер</title>
       <link>https://habr.com/ru/articles/1122508/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122508</link>
@@ -30,62 +86,6 @@
       <description>Умных устройств дома становится всё больше, а вместе с ними растёт и количество сервисов, за которыми хочется следить. Для контроля их доступности я использую REST API, а для проверки поступления и актуальности данных — SQL-запросы. Всё это объединил в кроссплатформенном приложении RDBPulse на Kotlin Multiplatform. В версии 0.3.0 к MySQL и PostgreSQL добавилась поддержка Microsoft SQL Server. В статье расскажу о новых возможностях мониторинга, группировке проверок, работе с REST API и особенност</description>
       <pubDate>Sat, 19 Dec 2026 21:36:24 +0000</pubDate>
       <guid>https://habr.com/ru/articles/1122502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122502</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban</title>
-      <link>https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/</link>
-      <description>NYC passed a separate ban on December 12.</description>
-      <pubDate>Sat, 19 Dec 2026 21:26:42 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Однобитный ЦАП из SPI-трансивера на STM32</title>
-      <link>https://habr.com/ru/articles/1122492/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122492</link>
-      <description>В этом тексте я показал как сделать однобитный ЦАП из SPI на STM32. Это полезный трюк, который может кому-нибудь пригодится. У меня есть PCB JZ-F407VET6 c микроконтроллером STM32F407VE. Буду делать эксперименты на ней. Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 21:25:24 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122492/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122492</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Что же там с биткоином: атакуем Taproot-ключи с нуля</title>
-      <link>https://habr.com/ru/articles/1122500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122500</link>
-      <description>11 декабря 2026 года мне попалась весьма интересная научная работа, посвящённая проблемам генерации цифровых подписей в различных криптографических системах. В частности, авторы исследовали реальные транзакции в блокчейне Bitcoin и последствия ошибок, допущенных разработчиками Ledger при реализации криптографических алгоритмов в своих продуктах. Прочитал её, немного подумал и решил, что было бы круто провести собственное исследование. Благо блокчейн у нас публичный, руки есть, а вычислительные м</description>
-      <pubDate>Sat, 19 Dec 2026 21:17:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122500</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Почему в real‑time face swap лицо «плавает» и как я это чинил</title>
-      <link>https://habr.com/ru/articles/1122494/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122494</link>
-      <description>Я сделал бесплатную программу для Windows, которая в реальном времени меняет лицо на веб‑камере и отдаёт картинку в OBS Virtual Camera. Дальше её можно выбрать как обычную камеру в OBS, Discord, Telegram или Zoom. Сама замена лица — давно решённая задача. Готовых программ много: Deep‑Live‑Cam, FaceFusion, DeepFaceLive, и почти все они работают на одной и той же нейросети, inswapper_128 от InsightFace. Самое интересное началось после того, как лицо впервые появилось на экране. Оно дрожало, отстав</description>
-      <pubDate>Sat, 19 Dec 2026 20:57:26 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122494/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122494</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
-      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
-      <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</description>
-      <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Эталон один, вариантов много</title>
-      <link>https://habr.com/ru/articles/1122484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122484</link>
-      <description>Обзор одноплатных компьютеров формата Raspberry Pi 4 в 2027 году Этот обзор о готовых компьютерах размером с Raspberry Pi 4. Точка отсчета — сама Raspberry Pi 4 Model B: каждый участник сравнивается с ней, в чем он ей уступает и в чем превосходит. Термины, чтобы не путаться. Одноплатный компьютер — готовый компьютер на одной плате: процессор, память и все разъемы уже распаяны. Формат Raspberry Pi 4 — плата примерно 85×56 мм с 40-контактным разъемом GPIO. Сборка — процессорный модуль, установленн</description>
-      <pubDate>Sat, 19 Dec 2026 20:18:34 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122484</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Хотел просто посмотреть кино, а написал свой плеер</title>
-      <link>https://habr.com/ru/articles/1122482/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122482</link>
-      <description>Первый коммит Cinebox я сделал 29 августа. Сейчас их 226, а программа работает на Windows, Linux, Android TV и телефонах. Задача у неё одна: найти фильм или сериал и посмотреть его в том же окне, без браузера и без отдельного плеера. Это мой первый плеер и первое такое большое нативное приложение. По дороге я засунул mpv под egui, а потом выкинул его на телевизоре, потому что приставка перезагружалась от моих экспериментов с декодером. Читать далее</description>
-      <pubDate>Sat, 19 Dec 2026 20:12:09 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122482/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122482</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
