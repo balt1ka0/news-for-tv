@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:55:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:40:32 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Релиз Linux 7.4</title>
-      <link>https://habr.com/ru/articles/1122834/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122834</link>
-      <description>20 декабря 2026 года Линус Торвальдс представил первый стабильный релиз ядра Linux 7.4 . Выпуск новой версии ядра Linux вышел в соответствии с графиком, спустя два месяца после выхода предыдущей стабильной версии Linux 7.3 в октябре этого года. Читать далее</description>
-      <pubDate>Mon, 21 Dec 2026 06:51:19 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122834/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122834</guid>
+      <title>Как проверить стартап с рынком на 5 млрд за 900 рублей</title>
+      <link>https://habr.com/ru/articles/1123216/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123216</link>
+      <description>Реальный кейс проверки ИИ-администратора для подологов: от КП на 100 000 рублей и 50 живых переписок до 30+ интервью и одной встречи в поле, после которой я закрыл проект. Лонгридмибейбиванмортайм</description>
+      <pubDate>Mon, 21 Dec 2026 16:36:02 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123216/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123216</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>DS18B20. И с чем его едят… (Часть 7. Веселая)</title>
-      <link>https://habr.com/ru/articles/1122832/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122832</link>
-      <description>В двух предыдущих постах я писал о тех проблемах, с которыми мне пришлось столкнуться, когда я осваивал этот датчик. В результате многих мучений и бессонных ночей мы с ним договорились: не будем терзать друг друга, а будем дружить, извлекая максимум пользы. Придя к мирному соглашению, под датчик я написал под датчик собственную библиотечку с простыми и понятными функциями, которыми я пользуюсь и поныне… Дальше — сама библиотека и разбор каждой функции. Оговорка: код может кому-то не понравиться </description>
-      <pubDate>Mon, 21 Dec 2026 06:33:56 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122832/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122832</guid>
+      <title>На Хабре поспорили, сможет ли ИИ найти ошибки в вёрстке на 20 разрешениях экрана. Я решил проверить</title>
+      <link>https://habr.com/ru/articles/1123196/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123196</link>
+      <description>Три модели, двадцать размеров экрана, десять заранее известных ошибок и 33 независимые сессии Codex. Необходимо было выяснить, насколько хорошо современные нейросети справляются с тестированием адаптивной вёрстки. Заодно посчитал, сколько времени, токенов и денег на это потребуется. Посмотреть результаты</description>
+      <pubDate>Mon, 21 Dec 2026 16:30:03 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123196/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123196</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>От Kafka до Keycloak: что изучить бэкенд‑разработчику на этой неделе</title>
-      <link>https://habr.com/ru/companies/otus/articles/1122126/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122126</link>
-      <description>Задачи бэкенд-разработчика часто выходят за рамки бизнес-логики: приходится разбираться в архитектуре распределённых систем, оптимизировать работу сервисов и обеспечивать их безопасность. При этом найти время на самостоятельное освоение смежных технологий бывает непросто. Собрали открытые уроки недели, которые помогут углубиться в актуальные инженерные задачи — от сериализации данных в Kafka до настройки доступа к API с помощью Keycloak. Смотреть расписание</description>
-      <pubDate>Mon, 21 Dec 2026 06:05:55 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/otus/articles/1122126/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122126</guid>
+      <title>[Перевод] DeepSeek-R1 в картинках</title>
+      <link>https://habr.com/ru/articles/1123210/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123210</link>
+      <description>DeepSeek-R1 – новый громкий релиз в непрерывном потоке достижений ИИ. Для сообщества исследователей и разработчиков в области машинного обучения он важен, в том числе потому, что: это модель с открытыми весами, у которой есть дистиллированные версии меньшего размера вместе с ней опубликован и разобран метод обучения, позволяющий воспроизвести рассуждающую модель (reasoning model) наподобие OpenAI o1 В этой статье мы разберемся, как она была создана. От переводчика: у этой статьи на Хабре уже ест</description>
+      <pubDate>Mon, 21 Dec 2026 16:25:25 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123210/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123210</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Одна голова хорошо, а две лучше? Шахматы, дипломатия и предательства ИИ‑агентов</title>
-      <link>https://habr.com/ru/articles/1122386/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122386</link>
-      <description>Все мы видели эти красивые схемы: десяток ИИ‑агентов делят задачу, спорят, проверяют друг друга, и на выходе рождается коллективный гений, который умнее любого из них. Звучит как мечта (особенно если продаешь подписку на агентов). Только работает ли это где‑нибудь, кроме слайдов? Я делаю DreamTeam — опенсорс‑фреймворк, где ИИ‑агенты работают роем без начальника: сами ставят задачи через общую доску, сами их выполняют и перепроверяют друг друга. Мне давно было интересно, умнее ли такой рой одного</description>
-      <pubDate>Mon, 21 Dec 2026 06:01:54 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122386/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122386</guid>
+      <title>Zabbix в Docker + Windows Server 2025: Мой путь в IT и золотое правило Мёрфи</title>
+      <link>https://habr.com/ru/articles/1123206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123206</link>
+      <description>Дамы и господа, здравствуйте. Материал создан на моих наблюдениях и желании докапываться до самой сути. Речь пойдет о том, как настроить и наладить две операционных системы таких как Windows и Linux и о инструментах мониторинга. Заранее, хочу предупредить что администрированием Windows, я занимаюсь не более 2 лет, а Linux не больше 2-3недель. Итак, мы начинаем. Все началось с того, что во время учебы на администратора Windows я услышал закон Мёрфи: «Если что-то плохое может произойти, это обязат</description>
+      <pubDate>Mon, 21 Dec 2026 16:18:07 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123206</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Помощник для работодателей: учим ИИ искать кандидатов и общаться с ними</title>
-      <link>https://habr.com/ru/companies/hh/articles/1122038/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122038</link>
-      <description>На hh работодатели благодаря ИИ-помощнику могут быстрее найти подходящих кандидатов, написать им, ответить на вопросы о вакансии и провести первичный отбор. Но при этом важно, чтобы помощник не запутался в сценариях, не начал настойчиво впаривать вакансию или рассказывать соискателям про своего племянника. Привет, Хабр! Меня зовут Коля Безносов, я руководитель AI-лаборатории hh.ru. Мы работаем над одной из самых амбициозных задач применения ИИ — учим алгоритмы понимать людей, а не просто сопоста</description>
-      <pubDate>Mon, 21 Dec 2026 05:30:51 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/hh/articles/1122038/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122038</guid>
+      <title>Кратко о видах бенчмаркинга ИИ</title>
+      <link>https://habr.com/ru/companies/bothub/articles/1123200/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123200</link>
+      <description>Выбрать модель сегодня — та ещё задачка. Одних только флагманских LLM наберётся с десяток, и у каждой ведь свой прайс, свой контекст и собственная страница «мы №1 в X и Y». Маркетинг утверждает одно, практика в вашем пайплайне показывает порой совсем другое, и разрыв бывает обидный. Слово «лучше» само по себе пустое — лучше для чего? Для генерации кода в большом репозитории, для разбора сканов счетов, для ночного прогона агента с доступом к терминалу? Под каждый сценарий существуют стандартизиро</description>
+      <pubDate>Mon, 21 Dec 2026 16:08:05 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/bothub/articles/1123200/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123200</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как спроектировать пилот мультиагентной системы для разработки ПО</title>
-      <link>https://habr.com/ru/companies/codesrc_it/articles/1120624/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120624</link>
-      <description>Привет, Хабр! На связи Илья Новиков , технический директор « Исходный код ». При проектировании мультиагентной системы для разработки ПО возникает ряд инженерных вопросов: каких агентов и для каких задач использовать , как организовать их взаимодействие, обеспечить безопасность и контролировать качество результата. В этой статье разберем, из каких компонентов должна состоять такая система, с чего начать ее реализацию и как оценивать эффективность добавления новых агентов. В качестве примера расс</description>
-      <pubDate>Mon, 21 Dec 2026 05:30:50 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/codesrc_it/articles/1120624/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120624</guid>
+      <title>Как я собрал новостной сервис на LLM менее чем за $5 в месяц</title>
+      <link>https://habr.com/ru/articles/1123188/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123188</link>
+      <description>Всем приветы!) 👋 Далеко не секрет, что источников новостей у разработчика сотни, и читать их все нереально. Как будто хочется, чтобы это делал какой‑то сервис, но с виду кажется, что реализация дорогая и что тут нужен отдельный суперопыт...🤷‍♂️ Меня зовут Рома, я Senior Frontend Engineer LLM Operator, и я собрал такой сервис и могу сразу ответить на оба вопроса: собрать его можно одному на TypeScript, и все вместе будет стоить около $5 в месяц. В век AI‑нейрослопа, субъективно, хочется получать </description>
+      <pubDate>Mon, 21 Dec 2026 15:55:03 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123188/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123188</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Делаю офлайн-тренажёр узбекского на Android: Split SQLite, 8 600 аудиофайлов и странный баг Azure TTS на шипящих</title>
-      <link>https://habr.com/ru/articles/1122706/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122706</link>
-      <description>Живу в Ташкенте и в какой-то момент решил системно подтянуть узбекский. В Duolingo его нет, в Google Play в основном карточки и разговорники. С третьей попытки собрал свой офлайн-тренажёр под Android (Uzby): курс с нуля до B2, 722 юнита, 23 136 заданий и 8 614 аудиофайлов в пакете на ~98 МБ без регистрации и интернета. Внутри рассказываю, почему отказался от генерации упражнений через LLM на лету, как разделение SQLite на course.db и user.db сократило первый запуск с 40 секунд до 0,3 с, как лови</description>
-      <pubDate>Mon, 21 Dec 2026 05:12:31 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122706/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122706</guid>
+      <title>More Xbox Elite 3 controller leaks reveal customizable faceplates</title>
+      <link>https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate</link>
+      <description>New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by "verified sources unauthorized to share Microsoft's plans" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates […]</description>
+      <pubDate>Mon, 21 Dec 2026 15:45:26 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>The AirPods Max 2 are still down to their lowest price</title>
+      <link>https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale</link>
+      <description>It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]</description>
+      <pubDate>Mon, 21 Dec 2026 15:42:24 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Алерт есть, а толку нет: как обновление Prometheus Operator может сломать мониторинг в Kubernetes</title>
+      <link>https://habr.com/ru/articles/1123128/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123128</link>
+      <description>В декабрьском релизе Prometheus Operator обновили парсер PromQL для проверки правил в Kubernetes. Казалось бы, какое дело до этого дежурному? Но если развернуть две версии Prometheus и выкатить на обе одно и то же правило, то за четыре итерации дежурный должен был получить восемь писем, а получил семь. Куда делось восьмое - давайте разбираться. Читать далее</description>
+      <pubDate>Mon, 21 Dec 2026 15:36:36 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123128/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123128</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Топ-10 ИИ-агентов для бизнеса в 2027 году</title>
-      <link>https://habr.com/ru/articles/1122824/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122824</link>
-      <description>Если вы делаете ИИ-агентов на заказ или у вас свой бизнес и вы никак не решите, с какого агента начать, этот список вам пригодится. Мне давно было интересно, за каких ИИ-агентов малый и средний бизнес реально платит деньги. В декабре я наконец запустил на это ресерч. Четыре моих агента полезли на биржи и в опросы, и в итоге у меня на руках оказались 1 545 заявок с Upwork, 149 с Freelancer.com , 103 заказа с шести других бирж и 24 опроса компаний из России и других стран. Из всего этого вышло 20 </description>
-      <pubDate>Mon, 21 Dec 2026 05:08:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122824/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122824</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Пользователи «Ростелекома» сообщили о сбоях в работе интернет-сервисов от компании</title>
-      <link>https://habr.com/ru/articles/1122820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122820</link>
-      <description>Вечером 20 декабря 2026 года пользователи «Ростелекома» сообщили о сбоях в работе интернет-сервисов от компании. Читать далее</description>
-      <pubDate>Mon, 21 Dec 2026 04:23:21 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122820</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Почему разработчик из сферы энергетики ходит в больницу и помогает делать программу для пациентов с муковисцидозом?</title>
-      <link>https://habr.com/ru/articles/1122412/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122412</link>
-      <description>Муковисцидоз – заболевание на всю жизнь, и врачу, который ведет пациента с этим недугом, нужна информация о динамике конкретного человека за годы: функция дыхания, десятки лабораторных показателей, история назначений антибиотиков, микробиологические высевы – потому что от этих данных зависит и лечение, и льготное лекарственное обеспечение, без которого хронический пациент не может обойтись. Сегодня эту задачу в нашей стране решает команда из врачей, общественников и IT-компании. Всё началось с т</description>
-      <pubDate>Mon, 21 Dec 2026 04:05:45 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122412/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122412</guid>
+      <title>Зелёная сборка, пропущенный тест: как проверить, что Maven действительно запускает JUnit</title>
+      <link>https://habr.com/ru/companies/otus/articles/1114354/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114354</link>
+      <description>Вы добавили сгенерированный ИИ автотест, сборка завершилась успешно, но в отчёте Maven Surefire новой проверки нет. Даже наличие аннотации @Test и успешная компиляция класса не гарантируют его попадания в прогон. На конкретном примере разберём, как обнаружить пропущенный JUnit-тест и убедиться, что после исправления он действительно ловит дефект. Найти пропущенный тест</description>
+      <pubDate>Mon, 21 Dec 2026 15:35:59 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/otus/articles/1114354/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114354</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
