@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:13:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:55:44 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Что скрывает фильтр «без опыта» на hh.ru. Проверка на 76 вакансиях</title>
-      <link>https://habr.com/ru/articles/1122778/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122778</link>
-      <description>В Екатеринбурге вакансию специалиста поддержки можно было найти по фильтру «без опыта». В тексте того же объявления требовались три месяца работы с клиентами и английский B1. В Москве нашлась обратная ситуация. У сборщика мебели в карточке стоял стаж от года до трёх, хотя в описании обещали обучить с нуля. Представьте, что в вашей службе поддержки ИИ уже составляет письма, а в расписании стало меньше оплачиваемых смен. Вы открываете поиск, выбираете «без опыта» и отбрасываете всё, где не видно п</description>
-      <pubDate>Sun, 20 Dec 2026 23:04:06 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122778/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122778</guid>
+      <title>Релиз Linux 7.4</title>
+      <link>https://habr.com/ru/articles/1122834/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122834</link>
+      <description>20 декабря 2026 года Линус Торвальдс представил первый стабильный релиз ядра Linux 7.4 . Выпуск новой версии ядра Linux вышел в соответствии с графиком, спустя два месяца после выхода предыдущей стабильной версии Linux 7.3 в октябре этого года. Читать далее</description>
+      <pubDate>Mon, 21 Dec 2026 06:51:19 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122834/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122834</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>‘Dune’ director says ‘there’s no AI in the film’</title>
-      <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
-      <description>"If it replaces human creativity, then there's a problem."</description>
-      <pubDate>Sun, 20 Dec 2026 21:48:42 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Краткая история VHS: 50 лет легенде</title>
-      <link>https://habr.com/ru/articles/1121756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121756</link>
-      <description>В сентябре уходящего года главному видеоформату в истории человечества исполнилось 50 лет. Video Home System (VHS) захватила мир, проникла почти в каждый дом и навсегда изменила нашу жизнь. Давайте вспомним ключевые моменты в истории легенды. Надо отдать должное предшественникам VHS: вспомним первые пленочные аппараты фирмы Ampex и другие форматы. Потом мы перейдем к спиральной записи и развитию технологии. Конкуренция форматов, прежде всего Sony vs JVC. Как и почему VHS победил всех конкурентов</description>
-      <pubDate>Sun, 20 Dec 2026 21:30:08 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121756</guid>
+      <title>DS18B20. И с чем его едят… (Часть 7. Веселая)</title>
+      <link>https://habr.com/ru/articles/1122832/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122832</link>
+      <description>В двух предыдущих постах я писал о тех проблемах, с которыми мне пришлось столкнуться, когда я осваивал этот датчик. В результате многих мучений и бессонных ночей мы с ним договорились: не будем терзать друг друга, а будем дружить, извлекая максимум пользы. Придя к мирному соглашению, под датчик я написал под датчик собственную библиотечку с простыми и понятными функциями, которыми я пользуюсь и поныне… Дальше — сама библиотека и разбор каждой функции. Оговорка: код может кому-то не понравиться </description>
+      <pubDate>Mon, 21 Dec 2026 06:33:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122832/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122832</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>8.8.8.8 из России: NXDOMAIN на YouTube и WhatsApp приходит от MSK-IX</title>
-      <link>https://habr.com/ru/articles/1122314/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122314</link>
-      <description>Если из российской сети спросить у 8.8.8.8 адрес youtube.com или whatsapp.com, в 41% случаев придет NXDOMAIN, «такого домена нет». Отвечает при этом вовсе не Google. В подписи ответа стоят серверы ix.ru, а узлы MSK-IX с адресов 195.208.4.1 и 195.208.5.1 откликаются за пару миллисекунд, хотя до настоящего Google десятки. С 1.1.1.1, 1.0.0.1 и 208.67.222.222 то же самое. Quad9, TCP, DoT и DoH никто не трогает. Я снял это на 386 пробах RIPE Atlas из 265 AS, тремя прогонами 18 и 19 декабря 2026 года,</description>
-      <pubDate>Sun, 20 Dec 2026 19:57:54 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122314/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122314</guid>
+      <title>От Kafka до Keycloak: что изучить бэкенд‑разработчику на этой неделе</title>
+      <link>https://habr.com/ru/companies/otus/articles/1122126/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122126</link>
+      <description>Задачи бэкенд-разработчика часто выходят за рамки бизнес-логики: приходится разбираться в архитектуре распределённых систем, оптимизировать работу сервисов и обеспечивать их безопасность. При этом найти время на самостоятельное освоение смежных технологий бывает непросто. Собрали открытые уроки недели, которые помогут углубиться в актуальные инженерные задачи — от сериализации данных в Kafka до настройки доступа к API с помощью Keycloak. Смотреть расписание</description>
+      <pubDate>Mon, 21 Dec 2026 06:05:55 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/otus/articles/1122126/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122126</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу</title>
-      <link>https://habr.com/ru/articles/1122746/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122746</link>
-      <description>Сегодня, 21 декабря 2026 года, я прочитал статью на 3DNews (источник — Axios): с июня из Google, OpenAI и Anthropic ушли минимум 24 специалиста по безопасности ИИ. Десять уволились сами, прямо указав на проблемы с безопасностью. Jacob Coxon из Anthropic оценил вероятность уничтожения человечества ИИ в ближайшие 10 лет в 10%. Neel Nanda из Google DeepMind предупредил об угрозе «ИИ-Чернобыля». Параллельно Anthropic объявила: начиная с Claude Fable 5.2, модели намеренно делают глупее в области созд</description>
-      <pubDate>Sun, 20 Dec 2026 19:13:58 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122746/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122746</guid>
+      <title>Одна голова хорошо, а две лучше? Шахматы, дипломатия и предательства ИИ‑агентов</title>
+      <link>https://habr.com/ru/articles/1122386/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122386</link>
+      <description>Все мы видели эти красивые схемы: десяток ИИ‑агентов делят задачу, спорят, проверяют друг друга, и на выходе рождается коллективный гений, который умнее любого из них. Звучит как мечта (особенно если продаешь подписку на агентов). Только работает ли это где‑нибудь, кроме слайдов? Я делаю DreamTeam — опенсорс‑фреймворк, где ИИ‑агенты работают роем без начальника: сами ставят задачи через общую доску, сами их выполняют и перепроверяют друг друга. Мне давно было интересно, умнее ли такой рой одного</description>
+      <pubDate>Mon, 21 Dec 2026 06:01:54 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122386/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122386</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Загадочный объект пролетевший рядом с Солнцем, вряд ли можно считать НЛО</title>
-      <link>https://habr.com/ru/articles/1122744/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122744</link>
-      <description>Необычный светящийся объект, появившийся на снимках космической обсерватории SOHO 15 декабря, вызвал обсуждения в социальных сетях и таблоидах . Из‑за его яркости, странной формы и резкого изменения направления движения некоторые сразу окрестили его «НЛО». Однако анализ наблюдений , проведённый специалистами научно‑популярного издания EarthSky, даёт этому явлению другое объяснение. Гелиофизик Алекс Янг обратил внимание на снимок коронографа, сделанный за 12 минут до появления загадочного объекта</description>
-      <pubDate>Sun, 20 Dec 2026 19:06:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122744/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122744</guid>
+      <title>Помощник для работодателей: учим ИИ искать кандидатов и общаться с ними</title>
+      <link>https://habr.com/ru/companies/hh/articles/1122038/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122038</link>
+      <description>На hh работодатели благодаря ИИ-помощнику могут быстрее найти подходящих кандидатов, написать им, ответить на вопросы о вакансии и провести первичный отбор. Но при этом важно, чтобы помощник не запутался в сценариях, не начал настойчиво впаривать вакансию или рассказывать соискателям про своего племянника. Привет, Хабр! Меня зовут Коля Безносов, я руководитель AI-лаборатории hh.ru. Мы работаем над одной из самых амбициозных задач применения ИИ — учим алгоритмы понимать людей, а не просто сопоста</description>
+      <pubDate>Mon, 21 Dec 2026 05:30:51 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/hh/articles/1122038/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122038</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как пустить ИИ‑агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5</title>
-      <link>https://habr.com/ru/articles/1122736/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122736</link>
-      <description>Это очередная статья о MyXterm — свободном (Apache-2.0) менеджере подключений и терминале для Linux, Windows и macOS, который я делаю как замену MobaXterm. В прошлых статьях я рассказывал, зачем он появился и какие ошибки пользователи нашли в первую неделю ( прошлая статья ). Сегодня вышла версия 0.1.5, и в ней три решения, о которых хочется рассказать подробно: как дать локальному ИИ-агенту выполнять команды на серверах, как сделать общий ввод на несколько хостов так, чтобы набранное никогда не</description>
-      <pubDate>Sun, 20 Dec 2026 18:34:41 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122736/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122736</guid>
+      <title>Как спроектировать пилот мультиагентной системы для разработки ПО</title>
+      <link>https://habr.com/ru/companies/codesrc_it/articles/1120624/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120624</link>
+      <description>Привет, Хабр! На связи Илья Новиков , технический директор « Исходный код ». При проектировании мультиагентной системы для разработки ПО возникает ряд инженерных вопросов: каких агентов и для каких задач использовать , как организовать их взаимодействие, обеспечить безопасность и контролировать качество результата. В этой статье разберем, из каких компонентов должна состоять такая система, с чего начать ее реализацию и как оценивать эффективность добавления новых агентов. В качестве примера расс</description>
+      <pubDate>Mon, 21 Dec 2026 05:30:50 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/codesrc_it/articles/1120624/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120624</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Google Antigravity на своих моделях: локальный прокси вместо Cloud Code, перевод Gemini API и маршрутизация субагентов</title>
-      <link>https://habr.com/ru/articles/1122732/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122732</link>
-      <description>Google Antigravity из коробки работает только с теми моделями, которые предлагает сам Google. Я написал дополнение, которое добавляет в Antigravity свои модели: любые OpenAI-совместимые API (DeepSeek, OpenRouter и десятки других, в приложении 37 готовых пресетов), Anthropic, Gemini API по ключу и локальные модели через Ollama, LM Studio или vLLM. Свои модели появляются в обычном списке моделей чата рядом с родными, и на них можно переключиться посреди работы. Субагентов, которых Antigravity запу</description>
-      <pubDate>Sun, 20 Dec 2026 18:18:25 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122732/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122732</guid>
+      <title>Делаю офлайн-тренажёр узбекского на Android: Split SQLite, 8 600 аудиофайлов и странный баг Azure TTS на шипящих</title>
+      <link>https://habr.com/ru/articles/1122706/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122706</link>
+      <description>Живу в Ташкенте и в какой-то момент решил системно подтянуть узбекский. В Duolingo его нет, в Google Play в основном карточки и разговорники. С третьей попытки собрал свой офлайн-тренажёр под Android (Uzby): курс с нуля до B2, 722 юнита, 23 136 заданий и 8 614 аудиофайлов в пакете на ~98 МБ без регистрации и интернета. Внутри рассказываю, почему отказался от генерации упражнений через LLM на лету, как разделение SQLite на course.db и user.db сократило первый запуск с 40 секунд до 0,3 с, как лови</description>
+      <pubDate>Mon, 21 Dec 2026 05:12:31 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122706/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122706</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Пять багов в функции, которая переводит ошибки нейросетей на человеческий</title>
-      <link>https://habr.com/ru/articles/1122712/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122712</link>
-      <description>Сервис, который ходит в чужие нейросети, получает чужие ошибки. Одна модель отвечает JSON с кодом, другая присылает абзац от юристов, третья молчит полторы минуты и возвращает Internal Error. Показывать это человеку нельзя, и где-то в проекте появляется функция humanizeError() : на входе строка от провайдера, на выходе понятная фраза. Выглядит как задача на двадцать минут. Ниже пять багов, которые жили в такой функции у нас. Ни один не ронял сервис, поэтому мониторинг молчал, а находились они по</description>
-      <pubDate>Sun, 20 Dec 2026 17:36:38 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122712/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122712</guid>
+      <title>Топ-10 ИИ-агентов для бизнеса в 2027 году</title>
+      <link>https://habr.com/ru/articles/1122824/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122824</link>
+      <description>Если вы делаете ИИ-агентов на заказ или у вас свой бизнес и вы никак не решите, с какого агента начать, этот список вам пригодится. Мне давно было интересно, за каких ИИ-агентов малый и средний бизнес реально платит деньги. В декабре я наконец запустил на это ресерч. Четыре моих агента полезли на биржи и в опросы, и в итоге у меня на руках оказались 1 545 заявок с Upwork, 149 с Freelancer.com , 103 заказа с шести других бирж и 24 опроса компаний из России и других стран. Из всего этого вышло 20 </description>
+      <pubDate>Mon, 21 Dec 2026 05:08:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122824/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122824</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>STM32 + ESP32 + AI. Как я изобретал имитатор автомобильного ЭБУ со встроенным модулем диагностики на базе ИИ</title>
-      <link>https://habr.com/ru/articles/1122718/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122718</link>
-      <description>Вступление. Лето уходящего года выдалось непростым. Я переживал переезд в другой регион необъятной нашей матушки России, находился в некоторой прострации, и в поисках новой работы одновременно. Как-то сентябрьским вечером, выгуливая своего японского волкодава породы «чихуахуа», я встретил соседа, с которым вскоре после переезда познакомился. Разговорились. Сосед узнал, что я много лет занимался программированием микроконтроллеров, задумался, и неожиданно изрёк: «Так это.. Ты, получается, можешь </description>
-      <pubDate>Sun, 20 Dec 2026 17:29:57 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122718/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122718</guid>
+      <title>Пользователи «Ростелекома» сообщили о сбоях в работе интернет-сервисов от компании</title>
+      <link>https://habr.com/ru/articles/1122820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122820</link>
+      <description>Вечером 20 декабря 2026 года пользователи «Ростелекома» сообщили о сбоях в работе интернет-сервисов от компании. Читать далее</description>
+      <pubDate>Mon, 21 Dec 2026 04:23:21 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122820</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Почему разработчик из сферы энергетики ходит в больницу и помогает делать программу для пациентов с муковисцидозом?</title>
+      <link>https://habr.com/ru/articles/1122412/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122412</link>
+      <description>Муковисцидоз – заболевание на всю жизнь, и врачу, который ведет пациента с этим недугом, нужна информация о динамике конкретного человека за годы: функция дыхания, десятки лабораторных показателей, история назначений антибиотиков, микробиологические высевы – потому что от этих данных зависит и лечение, и льготное лекарственное обеспечение, без которого хронический пациент не может обойтись. Сегодня эту задачу в нашей стране решает команда из врачей, общественников и IT-компании. Всё началось с т</description>
+      <pubDate>Mon, 21 Dec 2026 04:05:45 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122412/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122412</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
