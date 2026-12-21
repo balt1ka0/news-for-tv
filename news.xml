@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:40:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:27:59 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Как проверить стартап с рынком на 5 млрд за 900 рублей</title>
-      <link>https://habr.com/ru/articles/1123216/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123216</link>
-      <description>Реальный кейс проверки ИИ-администратора для подологов: от КП на 100 000 рублей и 50 живых переписок до 30+ интервью и одной встречи в поле, после которой я закрыл проект. Лонгридмибейбиванмортайм</description>
-      <pubDate>Mon, 21 Dec 2026 16:36:02 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123216/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123216</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>На Хабре поспорили, сможет ли ИИ найти ошибки в вёрстке на 20 разрешениях экрана. Я решил проверить</title>
-      <link>https://habr.com/ru/articles/1123196/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123196</link>
-      <description>Три модели, двадцать размеров экрана, десять заранее известных ошибок и 33 независимые сессии Codex. Необходимо было выяснить, насколько хорошо современные нейросети справляются с тестированием адаптивной вёрстки. Заодно посчитал, сколько времени, токенов и денег на это потребуется. Посмотреть результаты</description>
-      <pubDate>Mon, 21 Dec 2026 16:30:03 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123196/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123196</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>[Перевод] DeepSeek-R1 в картинках</title>
-      <link>https://habr.com/ru/articles/1123210/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123210</link>
-      <description>DeepSeek-R1 – новый громкий релиз в непрерывном потоке достижений ИИ. Для сообщества исследователей и разработчиков в области машинного обучения он важен, в том числе потому, что: это модель с открытыми весами, у которой есть дистиллированные версии меньшего размера вместе с ней опубликован и разобран метод обучения, позволяющий воспроизвести рассуждающую модель (reasoning model) наподобие OpenAI o1 В этой статье мы разберемся, как она была создана. От переводчика: у этой статьи на Хабре уже ест</description>
-      <pubDate>Mon, 21 Dec 2026 16:25:25 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123210/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123210</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Zabbix в Docker + Windows Server 2025: Мой путь в IT и золотое правило Мёрфи</title>
-      <link>https://habr.com/ru/articles/1123206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123206</link>
-      <description>Дамы и господа, здравствуйте. Материал создан на моих наблюдениях и желании докапываться до самой сути. Речь пойдет о том, как настроить и наладить две операционных системы таких как Windows и Linux и о инструментах мониторинга. Заранее, хочу предупредить что администрированием Windows, я занимаюсь не более 2 лет, а Linux не больше 2-3недель. Итак, мы начинаем. Все началось с того, что во время учебы на администратора Windows я услышал закон Мёрфи: «Если что-то плохое может произойти, это обязат</description>
-      <pubDate>Mon, 21 Dec 2026 16:18:07 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123206</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Кратко о видах бенчмаркинга ИИ</title>
-      <link>https://habr.com/ru/companies/bothub/articles/1123200/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123200</link>
-      <description>Выбрать модель сегодня — та ещё задачка. Одних только флагманских LLM наберётся с десяток, и у каждой ведь свой прайс, свой контекст и собственная страница «мы №1 в X и Y». Маркетинг утверждает одно, практика в вашем пайплайне показывает порой совсем другое, и разрыв бывает обидный. Слово «лучше» само по себе пустое — лучше для чего? Для генерации кода в большом репозитории, для разбора сканов счетов, для ночного прогона агента с доступом к терминалу? Под каждый сценарий существуют стандартизиро</description>
-      <pubDate>Mon, 21 Dec 2026 16:08:05 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/bothub/articles/1123200/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123200</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Как я собрал новостной сервис на LLM менее чем за $5 в месяц</title>
-      <link>https://habr.com/ru/articles/1123188/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123188</link>
-      <description>Всем приветы!) 👋 Далеко не секрет, что источников новостей у разработчика сотни, и читать их все нереально. Как будто хочется, чтобы это делал какой‑то сервис, но с виду кажется, что реализация дорогая и что тут нужен отдельный суперопыт...🤷‍♂️ Меня зовут Рома, я Senior Frontend Engineer LLM Operator, и я собрал такой сервис и могу сразу ответить на оба вопроса: собрать его можно одному на TypeScript, и все вместе будет стоить около $5 в месяц. В век AI‑нейрослопа, субъективно, хочется получать </description>
-      <pubDate>Mon, 21 Dec 2026 15:55:03 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123188/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123188</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>More Xbox Elite 3 controller leaks reveal customizable faceplates</title>
-      <link>https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate</link>
-      <description>New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by "verified sources unauthorized to share Microsoft's plans" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates […]</description>
-      <pubDate>Mon, 21 Dec 2026 15:45:26 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate</guid>
+      <title>Nvidia scandal propels Congress to crack down on chip exports</title>
+      <link>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</link>
+      <description>Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]</description>
+      <pubDate>Mon, 21 Dec 2026 23:05:26 +0000</pubDate>
+      <guid>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>The AirPods Max 2 are still down to their lowest price</title>
-      <link>https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale</link>
-      <description>It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]</description>
-      <pubDate>Mon, 21 Dec 2026 15:42:24 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale</guid>
+      <title>Congress approves warrantless surveillance — but swears change is coming</title>
+      <link>https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed</link>
+      <description>After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]</description>
+      <pubDate>Mon, 21 Dec 2026 22:37:01 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Алерт есть, а толку нет: как обновление Prometheus Operator может сломать мониторинг в Kubernetes</title>
-      <link>https://habr.com/ru/articles/1123128/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123128</link>
-      <description>В декабрьском релизе Prometheus Operator обновили парсер PromQL для проверки правил в Kubernetes. Казалось бы, какое дело до этого дежурному? Но если развернуть две версии Prometheus и выкатить на обе одно и то же правило, то за четыре итерации дежурный должен был получить восемь писем, а получил семь. Куда делось восьмое - давайте разбираться. Читать далее</description>
-      <pubDate>Mon, 21 Dec 2026 15:36:36 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123128/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123128</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</title>
+      <link>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</link>
+      <description>In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.</description>
+      <pubDate>Mon, 21 Dec 2026 21:55:48 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</guid>
+      <category>TechCrunch</category>
     </item>
     <item>
-      <title>Зелёная сборка, пропущенный тест: как проверить, что Maven действительно запускает JUnit</title>
-      <link>https://habr.com/ru/companies/otus/articles/1114354/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114354</link>
-      <description>Вы добавили сгенерированный ИИ автотест, сборка завершилась успешно, но в отчёте Maven Surefire новой проверки нет. Даже наличие аннотации @Test и успешная компиляция класса не гарантируют его попадания в прогон. На конкретном примере разберём, как обнаружить пропущенный JUnit-тест и убедиться, что после исправления он действительно ловит дефект. Найти пропущенный тест</description>
-      <pubDate>Mon, 21 Dec 2026 15:35:59 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/otus/articles/1114354/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1114354</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory</title>
+      <link>https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/</link>
+      <description>Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.</description>
+      <pubDate>Mon, 21 Dec 2026 21:46:02 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards</title>
+      <link>https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1</link>
+      <description>With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]</description>
+      <pubDate>Mon, 21 Dec 2026 21:42:20 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Less diligence, smaller stakes — how VC has changed in the last decade</title>
+      <link>https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/</link>
+      <description>VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.</description>
+      <pubDate>Mon, 21 Dec 2026 21:41:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>OpenAI is loosening restrictions on its models for cybersecurity pros</title>
+      <link>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</link>
+      <description>Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.</description>
+      <pubDate>Mon, 21 Dec 2026 21:35:40 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Slate Auto starts production of its low-cost analog EV pickup truck</title>
+      <link>https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/</link>
+      <description>Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.</description>
+      <pubDate>Mon, 21 Dec 2026 21:31:09 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Первая ступень Starship успешно приземлилась в ходе второй попытки полностью возвращаемого полета</title>
+      <link>https://nplus1.ru/news/2026/12/22/starship-16-first-stage</link>
+      <description>Первая ступень Starship успешно приземлилась в ходе второй попытки полностью возвращаемого полета</description>
+      <pubDate>Mon, 21 Dec 2026 21:23:00 +0000</pubDate>
+      <guid>https://nplus1.ru/news/2026/12/22/starship-16-first-stage</guid>
+      <category>N + 1 — главное издание о науке, технике и технологиях</category>
+    </item>
+    <item>
+      <title>Starship отправился в третий орбитальный полет</title>
+      <link>https://nplus1.ru/news/2026/12/22/starship-flight-16-start</link>
+      <description>Starship отправился в третий орбитальный полет</description>
+      <pubDate>Mon, 21 Dec 2026 21:17:00 +0000</pubDate>
+      <guid>https://nplus1.ru/news/2026/12/22/starship-flight-16-start</guid>
+      <category>N + 1 — главное издание о науке, технике и технологиях</category>
     </item>
   </channel>
 </rss>
