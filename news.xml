@@ -5,15 +5,31 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:28:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:13:15 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?</title>
-      <link>https://habr.com/ru/articles/1122756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122756</link>
-      <description>Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ. Сколько заказов увидел агент? Ни одного. Сервис отклонил все три запроса. А эталонный агент успел прочитать три страницы и обнаружил, что следующая ссылка ведёт по кругу. Этот случай я нашёл в логах Agent Reliability Benchmark . Когда я пересчитал результаты двумя способами, оба дали ровно 418 зачётов из 480 . Если бы я ограничился сводной</description>
-      <pubDate>Sun, 20 Dec 2026 20:00:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122756</guid>
+      <title>Что скрывает фильтр «без опыта» на hh.ru. Проверка на 76 вакансиях</title>
+      <link>https://habr.com/ru/articles/1122778/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122778</link>
+      <description>В Екатеринбурге вакансию специалиста поддержки можно было найти по фильтру «без опыта». В тексте того же объявления требовались три месяца работы с клиентами и английский B1. В Москве нашлась обратная ситуация. У сборщика мебели в карточке стоял стаж от года до трёх, хотя в описании обещали обучить с нуля. Представьте, что в вашей службе поддержки ИИ уже составляет письма, а в расписании стало меньше оплачиваемых смен. Вы открываете поиск, выбираете «без опыта» и отбрасываете всё, где не видно п</description>
+      <pubDate>Sun, 20 Dec 2026 23:04:06 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122778/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122778</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>‘Dune’ director says ‘there’s no AI in the film’</title>
+      <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
+      <description>"If it replaces human creativity, then there's a problem."</description>
+      <pubDate>Sun, 20 Dec 2026 21:48:42 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Краткая история VHS: 50 лет легенде</title>
+      <link>https://habr.com/ru/articles/1121756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121756</link>
+      <description>В сентябре уходящего года главному видеоформату в истории человечества исполнилось 50 лет. Video Home System (VHS) захватила мир, проникла почти в каждый дом и навсегда изменила нашу жизнь. Давайте вспомним ключевые моменты в истории легенды. Надо отдать должное предшественникам VHS: вспомним первые пленочные аппараты фирмы Ampex и другие форматы. Потом мы перейдем к спиральной записи и развитию технологии. Конкуренция форматов, прежде всего Sony vs JVC. Как и почему VHS победил всех конкурентов</description>
+      <pubDate>Sun, 20 Dec 2026 21:30:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121756/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121756</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
@@ -41,7 +57,7 @@
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5</title>
+      <title>Как пустить ИИ‑агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5</title>
       <link>https://habr.com/ru/articles/1122736/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122736</link>
       <description>Это очередная статья о MyXterm — свободном (Apache-2.0) менеджере подключений и терминале для Linux, Windows и macOS, который я делаю как замену MobaXterm. В прошлых статьях я рассказывал, зачем он появился и какие ошибки пользователи нашли в первую неделю ( прошлая статья ). Сегодня вышла версия 0.1.5, и в ней три решения, о которых хочется рассказать подробно: как дать локальному ИИ-агенту выполнять команды на серверах, как сделать общий ввод на несколько хостов так, чтобы набранное никогда не</description>
       <pubDate>Sun, 20 Dec 2026 18:34:41 +0000</pubDate>
@@ -71,22 +87,6 @@
       <pubDate>Sun, 20 Dec 2026 17:29:57 +0000</pubDate>
       <guid>https://habr.com/ru/articles/1122718/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122718</guid>
       <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
-      <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
-      <description>Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.</description>
-      <pubDate>Sun, 20 Dec 2026 17:26:34 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>TechCrunch Mobility: From a beer run to a driverless truck business</title>
-      <link>https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</link>
-      <description>Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.</description>
-      <pubDate>Sun, 20 Dec 2026 17:05:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</guid>
-      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
