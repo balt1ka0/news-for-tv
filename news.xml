@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:27:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:48:14 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Nvidia scandal propels Congress to crack down on chip exports</title>
-      <link>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</link>
-      <description>Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]</description>
-      <pubDate>Mon, 21 Dec 2026 23:05:26 +0000</pubDate>
-      <guid>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</guid>
-      <category>The Verge</category>
+      <title>Microsoft ускоряет переход на постквантовую криптографию</title>
+      <link>https://habr.com/ru/articles/1123368/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123368</link>
+      <description>В июне Microsoft заявляла, что планирует завершить перевод своих критически важных продуктов и сервисов на новые стандарты криптографии к 2029 году. Теперь же компания перенесла этот срок на конец 2027 года. Читать далее</description>
+      <pubDate>Tue, 22 Dec 2026 05:37:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123368/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123368</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Congress approves warrantless surveillance — but swears change is coming</title>
-      <link>https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed</link>
-      <description>After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]</description>
-      <pubDate>Mon, 21 Dec 2026 22:37:01 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed</guid>
-      <category>The Verge</category>
+      <title>Geely выходит на рынок роботакси в Арабских Эмиратах, Китае и Гонконге</title>
+      <link>https://habr.com/ru/articles/1123366/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123366</link>
+      <description>Сервис такси CaoCao, входящий в группу компаний Geely Holding, готовится вывести собственные беспилотные автомобили на дороги Абу‑Даби, Гонконга и пяти городов материкового Китая. В 2027 году компания запустит несколько тысяч машин, а к 2030 году планирует увеличить автопарк до 100 тыс. роботакси. Читать далее</description>
+      <pubDate>Tue, 22 Dec 2026 05:33:39 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123366/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123366</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</title>
-      <link>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</link>
-      <description>In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.</description>
-      <pubDate>Mon, 21 Dec 2026 21:55:48 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</guid>
-      <category>TechCrunch</category>
+      <title>Агент поддержки закрывает 80% обращений — почему этой цифре нельзя верить и где ошибаются скептики</title>
+      <link>https://habr.com/ru/articles/1123280/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123280</link>
+      <description>В AssemblyAI запустили своего агента поддержки, и за первую неделю он закрыл 80% обращений, но до живого оператора там нельзя добраться в обход бота. Я разобрал десять докладов инженеров и руководителей ОТП Банка, Т-Банка, AssemblyAI, Intercom, Lyft, Druid AI, Sierra, Decagon, Zapier и техлида Soukaïna Abelhad. Разбираемся, почему расчётные 300 миллионов экономии в банке превращаются в минус 66 миллионов NPV, как 96% без человека проигрывают 80% и почему скептики, списывающие агентов поддержки, </description>
+      <pubDate>Tue, 22 Dec 2026 05:30:55 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123280/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123280</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory</title>
-      <link>https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/</link>
-      <description>Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.</description>
-      <pubDate>Mon, 21 Dec 2026 21:46:02 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/</guid>
-      <category>TechCrunch</category>
+      <title>[Перевод] #День Энергетика (5): Вацлав Смил: энергетическая реальность за громкими обещаниями ИИ</title>
+      <link>https://habr.com/ru/articles/1113424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113424</link>
+      <description>В День Энергетика (22 декабря), @avshkol публикует давно копившиеся интересные статьи на тему истории и теории энергетики. Вацлав Смил из того времени, где не было не только ИИ, но и интернета, и для размышлений были голова, карандаш, бумага и библиотека... Искусственный интеллект развивается стремительно, растёт и окружающий его финансовый, чиповый и энергетический ажиотаж. Но что происходит, когда этот ажиотаж сталкивается с физикой, масштабом и реальными ограничениями энергетической системы? </description>
+      <pubDate>Tue, 22 Dec 2026 05:00:53 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1113424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113424</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards</title>
-      <link>https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1</link>
-      <description>With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]</description>
-      <pubDate>Mon, 21 Dec 2026 21:42:20 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1</guid>
-      <category>The Verge</category>
+      <title>Ускоряем Qwen2.5-3B на обычном CPU до 3,8× без квантования: честный тест Speculative Decoding, PLD и ловушка BF16</title>
+      <link>https://habr.com/ru/articles/1123362/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123362</link>
+      <description>Обычно локальную LLM на CPU разгоняют сжатием весов до 2–4 бит, но агрессивное квантование бьёт по логике и коду. Мы пошли другим путём: взяли Qwen2.5-3B в честном bfloat16 на 8-ядерном Xeon без GPU и прогнали три метода ускорения без потери качества — Speculative Decoding с черновиком 0.5B, n-gram Prompt Lookup (0 МБ лишней RAM) и гибрид. На рефакторинге кода скорость выросла с 2,52 до 9,48 ток/с (3,76×), но попутно вылез сюрприз с «побитовой идентичностью» в BF16. Читать далее</description>
+      <pubDate>Tue, 22 Dec 2026 04:54:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123362/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123362</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Less diligence, smaller stakes — how VC has changed in the last decade</title>
-      <link>https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/</link>
-      <description>VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.</description>
-      <pubDate>Mon, 21 Dec 2026 21:41:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/</guid>
-      <category>TechCrunch</category>
+      <title>Выпуск версии OpenWrt 25.12.7</title>
+      <link>https://habr.com/ru/articles/1123190/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123190</link>
+      <description>Разработчики проекта OpenWrt для сетевых устройств, включая маршрутизаторы, коммутаторы и точки доступа, представили релиз дистрибутива OpenWrt 25.12.7 . Сборка OpenWrt 25.12 вышла в марте 2026 года. Выпуск OpenWrt 24.10 состоялся в феврале 2025 года. Стабильный релиз OpenWrt 23.05 вышел в сентябре 2024 года. Читать далее</description>
+      <pubDate>Tue, 22 Dec 2026 04:26:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123190/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123190</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>OpenAI is loosening restrictions on its models for cybersecurity pros</title>
-      <link>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</link>
-      <description>Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.</description>
-      <pubDate>Mon, 21 Dec 2026 21:35:40 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</guid>
-      <category>TechCrunch</category>
+      <title>[Перевод] Красота миксинов CSS</title>
+      <link>https://habr.com/ru/articles/1123356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123356</link>
+      <description>Я недавно играл с миксинами (mixins) CSS, и я в большом предвкушении того, как эта новая конструкция изменит способ, которым мы пишем CSS. Думаю, что новый способ будет сильно отличаться от того, как мы делаем это сейчас. Что такое миксин? Простыми словами, миксин - это именованный кусок кода CSS, который вы определяете один раз и можете повторно использовать где угодно в таблице стилей. Это очень похоже на кастомное свойство (также известное как переменная CSS) или функцию CSS. Читать далее</description>
+      <pubDate>Tue, 22 Dec 2026 04:15:01 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123356</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Slate Auto starts production of its low-cost analog EV pickup truck</title>
-      <link>https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/</link>
-      <description>Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.</description>
-      <pubDate>Mon, 21 Dec 2026 21:31:09 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/</guid>
-      <category>TechCrunch</category>
+      <title>[Перевод] #День Энергетика (4): Энергетические переходы: основы в шести пунктах</title>
+      <link>https://habr.com/ru/articles/1116668/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116668</link>
+      <description>В День Энергетика (22 декабря), @avshkol публикует давно копившиеся интересные статьи на тему истории и теории энергетики. Вацлав Смил, пожалуй, лучший на сегодняшний день эксперт в области энергии, а также современного материального мира, даёт неутешительный прогноз относительно темпов теперешнего энергоперехода. Очень качественная, развеивающая иллюзии, статья. Рекомендовано всем, кто интересуется современной энергетикой, проблемами экологии и глобального потепления. Читать далее</description>
+      <pubDate>Tue, 22 Dec 2026 04:01:49 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1116668/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116668</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Первая ступень Starship успешно приземлилась в ходе второй попытки полностью возвращаемого полета</title>
-      <link>https://nplus1.ru/news/2026/12/22/starship-16-first-stage</link>
-      <description>Первая ступень Starship успешно приземлилась в ходе второй попытки полностью возвращаемого полета</description>
-      <pubDate>Mon, 21 Dec 2026 21:23:00 +0000</pubDate>
-      <guid>https://nplus1.ru/news/2026/12/22/starship-16-first-stage</guid>
-      <category>N + 1 — главное издание о науке, технике и технологиях</category>
+      <title>Туториал: настройка Android-эмулятор для прохождения верификации аккаунта Google на компьютере</title>
+      <link>https://habr.com/ru/articles/1122574/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122574</link>
+      <description>Я долго не мог понять, почему Google так подозрительно относится к моему эмулятору. Я ставил обычный AVD, заходил в аккаунт — и получал доп. проверки, блокировки, «подозрительное устройство». Оказалось, дело не в том, что я что-то делал неправильно. Обычный эмулятор для Google — это просто эмулятор: ro.product.device=emu64xa , ключи аттестуются софт-сертификатами, никакого hardware-root. Я решил, что мне нужен эмулятор, который выдаёт себя за настоящий Pixel 9 Pro XL. Тогда Google видит обычное </description>
+      <pubDate>Tue, 22 Dec 2026 04:01:49 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122574/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122574</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Starship отправился в третий орбитальный полет</title>
-      <link>https://nplus1.ru/news/2026/12/22/starship-flight-16-start</link>
-      <description>Starship отправился в третий орбитальный полет</description>
-      <pubDate>Mon, 21 Dec 2026 21:17:00 +0000</pubDate>
-      <guid>https://nplus1.ru/news/2026/12/22/starship-flight-16-start</guid>
-      <category>N + 1 — главное издание о науке, технике и технологиях</category>
+      <title>Лимит параллельности на тенанта в BullMQ: храните держателей, а не число</title>
+      <link>https://habr.com/ru/articles/1123352/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123352</link>
+      <description>У тенанта (tenant — изолированный клиент общей системы) лимит — три задачи одновременно, и три уже работают. Одна падает, и её слот возвращают трижды: блок finally попытки, обработчик события failed у воркера и страховка «освободить слот перед повтором». Приходят ещё три задачи того же тенанта, и лимитер пропускает все три. Работают пять задач при лимите три, счётчик показывает 3, и нигде ни исключения, ни строчки в логе. Эта последовательность — арифметика, а не замер: один INCR и три DECR . По</description>
+      <pubDate>Tue, 22 Dec 2026 04:01:00 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123352/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123352</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
