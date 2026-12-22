@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:34:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:08 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
-      <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link>
-      <description>Meta’s Muse faces an antitrust challenge in India just days after its debut.</description>
-      <pubDate>Tue, 22 Dec 2026 13:33:18 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</guid>
-      <category>TechCrunch</category>
+      <title>SpaceX впервые вернула обе ступени Starship на стартовую площадку</title>
+      <link>https://nplus1.ru/news/2026/12/22/starship-flight-16-end</link>
+      <description>SpaceX впервые вернула обе ступени Starship на стартовую площадку</description>
+      <pubDate>Tue, 22 Dec 2026 19:48:00 +0000</pubDate>
+      <guid>https://nplus1.ru/news/2026/12/22/starship-flight-16-end</guid>
+      <category>N + 1 — главное издание о науке, технике и технологиях</category>
     </item>
     <item>
-      <title>Capital One приобретает онлайн‑площадку по продаже автомобилей Cars.com за $993 млн</title>
-      <link>https://habr.com/ru/articles/1123656/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123656</link>
-      <description>Банковский холдинг Capital One приобретает онлайн‑площадку по продаже автомобилей Cars.com за $993 млн для развития своего основного бизнеса по автокредитованию, пишет Bloomberg. Стороны планируют завершить сделку в первом квартале 2027 года. Читать далее</description>
-      <pubDate>Tue, 22 Dec 2026 13:32:15 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123656/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123656</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Google admits AI search is making ‘far fewer people’ visit websites</title>
-      <link>https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites</link>
-      <description>Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that "far fewer people" are clicking through to the sources […]</description>
-      <pubDate>Tue, 22 Dec 2026 13:27:18 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites</guid>
+      <title>Mathematicians challenge OpenAI to show its receipts</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</link>
+      <description>OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - "show your work," a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]</description>
+      <pubDate>Tue, 22 Dec 2026 19:43:10 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Как публиковать несколько пакетов Composer из одного репозитория</title>
-      <link>https://habr.com/ru/articles/1123646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123646</link>
-      <description>Как держать все пакеты Composer в одном репозитории и после каждого push публиковать каждый из них на Packagist без ручной работы. В статье — workflow для GitHub Actions, который сам создаёт репозитории новых пакетов, почему старый код иногда записывался поверх нового и почему Composer ставил старые версии, когда новые на Packagist уже были. Читать далее</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:59 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123646</guid>
+      <title>Начинаю переводить серверы на Rust: чем заменить Kafka, BuildKit и другой тяжёлый софт</title>
+      <link>https://habr.com/ru/articles/1123832/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123832</link>
+      <description>Серверное железо резко подорожало, а мои серверы уже пора расширять. Anthropic, когда нагрузка переросла её API на Python, переписала его на Rust и сократила расход процессора на запрос на 70 %. Вот и я решил не покупать железо, а начать переводить свои серверы на Rust. Сначала я выяснил, что нагружает процессор одного из них: в контейнерах Kubernetes, кроме моих сервисов, больше всего занимали BuildKit и Kafka. Теперь я ищу им замену. В статье — как измерить это у себя по службам, программам и </description>
+      <pubDate>Tue, 22 Dec 2026 19:35:45 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123832/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123832</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Устал повторять определения к собеседованиям и написал свой AI-помощник</title>
-      <link>https://habr.com/ru/articles/1123644/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123644</link>
-      <description>Собирался посмотреть, как сейчас проходят технические собеседования, но не захотел снова учить формулировки ради формулировок. Рассказываю, как устроил в Quiet Helper единый диалог, историю и тестирование контекста между разными провайдерами Читать далее</description>
-      <pubDate>Tue, 22 Dec 2026 13:11:51 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123644/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123644</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Xbox is down, stopping users from signing in and playing games</title>
+      <title>Xbox service is ‘back to normal’ after this morning’s outage</title>
       <link>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues</link>
-      <description>Xbox Live is currently experiencing a "major" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox's most recent update, engineers are currently […]</description>
-      <pubDate>Tue, 22 Dec 2026 13:07:33 +0000</pubDate>
+      <description>Xbox Live experienced a "major" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. "We're aware some players may be having trouble with signing in to […]</description>
+      <pubDate>Tue, 22 Dec 2026 19:33:44 +0000</pubDate>
       <guid>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues</guid>
       <category>The Verge</category>
     </item>
     <item>
-      <title>Как я в одиночку разработал PoE2 Lens с помощью Kimi, Claude и Codex и собрал приложение раз пятьдесят</title>
-      <link>https://habr.com/ru/articles/1123636/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123636</link>
-      <description>У меня в какой-то момент было открыто три окна Codex. В одном собирали приложение под Windows, во втором занимались сайтом, в третьем монтировали ролик. А я пытался разобраться, какую из лежащих у меня на диске сборок я сейчас вообще проверяю. Начиналось всё гораздо скромнее. Я играю в Path of Exile 2 и хотел навести мышку на шмотку, нажать Alt+D и быстро понять, есть смысл тащить её в тайник или можно спокойно идти дальше. В итоге я сделал PoE2 Lens. Это оверлей, который открывается поверх игры</description>
-      <pubDate>Tue, 22 Dec 2026 13:05:51 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123636/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123636</guid>
+      <title>Исследователи нашли больше 8 тысяч вредоносных скиллов</title>
+      <link>https://habr.com/ru/articles/1123830/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123830</link>
+      <description>Исследователи из JFrog обнаружили на skills.sh больше 8 тысяч вредоносных скиллов для Claude Code, Cursor, Codex и других ИИ-агентов. Злоумышленники брали названия популярных скиллов и под теми же именами выкладывали свои версии. В итоге в поиске рядом с оригиналами появились подделки. Например, у Vercel есть скилл с рекомендациями по разработке на React . Называется он vercel-react-best-practices . На момент исследования скилл с таким названием занимал первое место в разделе Trending на skills.</description>
+      <pubDate>Tue, 22 Dec 2026 19:27:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123830/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123830</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>От калькулятора до процессора RISC-V: самые невероятные инженерные проекты в Minecraft</title>
-      <link>https://habr.com/ru/companies/ru_mts/articles/1121562/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121562</link>
-      <description>Когда инженеры Pure Engineering взялись за 32-разрядный процессор в Minecraft, само ядро у них уже было — с готовым описанием на Verilog. Оставался вопрос, как перенести эту схему в игру. Вместо транзисторов в распоряжении разработчиков оказались факелы, повторители и дорожки из красной пыли. Расставлять все это вручную они не стали: компилятор справился сам, и теперь по готовому процессору можно прогуляться, благо высотой он с двенадцатиэтажный дом. Впрочем, у тех, кто строит вычислительную тех</description>
-      <pubDate>Tue, 22 Dec 2026 13:00:18 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ru_mts/articles/1121562/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121562</guid>
+      <title>Геймдев умер, да здравствует геймдев</title>
+      <link>https://habr.com/ru/articles/1123820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123820</link>
+      <description>— Нейросети ведь заменят гейм-девелоперов? — Нет. — Но часть работы они уже делают? — Да. — Нужно ли тогда учиться ремеслу? — Да и больше, чем раньше. — Геймдев умер? — Да, но... Каждый из этих ответов требует объяснения, и эта статья задумана как попытка их дать. Она для тех, кто только входит в профессию, и для тех, кто провёл в ней 30 лет. Писал её я, машина помогала с источниками и черновиками, а всё, что в ней осталось, осталось потому, что я так решил. Читать далее 👀</description>
+      <pubDate>Tue, 22 Dec 2026 18:49:48 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123820</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>The Arc browser is dead. It’s also everywhere</title>
-      <link>https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy</link>
-      <description>There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]</description>
-      <pubDate>Tue, 22 Dec 2026 13:00:00 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy</guid>
-      <category>The Verge</category>
+      <title>Физики приблизили видимый невооружённым глазом объект к квантово-сжатому состоянию</title>
+      <link>https://habr.com/ru/articles/1123812/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123812</link>
+      <description>В рекордном эксперименте физики привели зеркало, достаточно большое, чтобы его можно было увидеть невооружённым глазом, в состояние, близкое к квантовому, — причём сделали это простым наблюдением. Читать дальше &amp;rarr;</description>
+      <pubDate>Tue, 22 Dec 2026 18:42:53 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123812/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123812</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Ноль справа, ноль слева: четыре редукции Lean 4</title>
-      <link>https://habr.com/ru/articles/1123634/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123634</link>
-      <description>Lean 4 — это язык программирования и система проверки доказательств одновременно. Программа и доказательство её свойств пишутся на одном языке и проверяются одним ядром. Начнём с места, где это перестаёт быть философией и становится ошибкой компиляции. Вы пишете упаковщик аудиопакетов. На входе буфер из n байт. В конец пакета нужно дописать ноль байт служебных данных; длина результата записана в типе как n + 0 . Входной буфер можно вернуть как есть — Lean согласен. Переносим те же ноль байт в на</description>
-      <pubDate>Tue, 22 Dec 2026 12:59:29 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123634/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123634</guid>
+      <title>JAMPARY: самая быстрая библиотека с арифметикой произвольной точности в JS/WebGPU</title>
+      <link>https://habr.com/ru/articles/1123800/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123800</link>
+      <description>Это вторая статья. Первая вышла на Хабре: Самые быстрые числа с плавающей запятой на диком западе . Там я разбирал double-word арифметику, TwoSum, разбиение Деккера и библиотеку Double.js. Парсинг тогда ещё ломался на 16-м знаке. Потом ошибка нашлась: не хватало точности при умножении на 10^(-n) . Алгоритмы переписали заново. Сейчас из этого выросла JAMPARY : самая быстрая библиотека арифметики произвольной точности в JavaScript и WGSL. Один тип Real , пять бэкендов, одна лестница точности от 15</description>
+      <pubDate>Tue, 22 Dec 2026 18:30:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123800/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123800</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Stripe, комиссии и немного занимательной арифметики</title>
+      <link>https://habr.com/ru/articles/1123794/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123794</link>
+      <description>Stripe берёт 2,9%. А сколько вы на самом деле платите? Когда живёшь за границей и пытаешься запустить какой-нибудь небольшой IT-продукт на международный рынок, рано или поздно приходится решать вопрос с приёмом платежей. Можно довольно долго заниматься архитектурой, разработкой, SEO, считать юнит-экономику и рассуждать о будущих миллионах пользователей. Но в какой-то момент нужно сделать так, чтобы пользователь просто мог заплатить вам пять долларов. Один из наиболее очевидных вариантов - Stripe</description>
+      <pubDate>Tue, 22 Dec 2026 18:21:02 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123794/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123794</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Одно обновление в App Store, Google Play и RuStore через API: что умеет каждый стор</title>
+      <link>https://habr.com/ru/articles/1123786/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123786</link>
+      <description>У меня счётчик калорий в App Store, Google Play и RuStore. Каждое обновление — это одни и те же строки «Что нового» больше чем в сорока полях трёх консолей, плюс сборка, плюс отправка на проверку. В прошлый раз я писал, как собираю позиции RuStore без API . На этот раз API есть у всех трёх сторов, и я перевёл на них релизы. Большая часть того, что ниже, пройдена на первом настоящем релизе, версии 1.2.8: «Что нового» на 17 языках в App Store и на 24 в Google Play, два новых языка с 36 скриншотами</description>
+      <pubDate>Tue, 22 Dec 2026 18:19:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123786/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123786</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
