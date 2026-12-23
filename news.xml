@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:46:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:27:57 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Новые угрозы БДУ ФСТЭК России: разбор механики атак, судебная практика и методика проверки безопасности</title>
-      <link>https://habr.com/ru/companies/infowatch/articles/1124292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124292</link>
-      <description>Всем привет! 12 ноября 2026 года Банк данных угроз безопасности информации (БДУ) ФСТЭК России пополнился 21 новой записью (УБИ.228–УБИ.248). Обновление затрагивает как программно-конфигурируемые сети (SDN), так и привычные элементы корпоративной ИТ-инфраструктуры: межсетевые экраны, службы каталогов и учётные записи пользователей, системы контроля и управления доступом (СКУД), DNS-серверы и средства защищённого туннелирования. Вместе с Алёной Неруш, консультантом по информационной безопасности Г</description>
-      <pubDate>Wed, 23 Dec 2026 14:43:09 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/infowatch/articles/1124292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124292</guid>
+      <title>Как забыть MAC шлюза, который не замолкает ни на секунду</title>
+      <link>https://habr.com/ru/articles/1124412/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124412</link>
+      <description>Приходит заказчик со скриншотом: на виртуалке в топе сетевой активности какой-то unknown TCP. Сняли дамп, а там чужие разговоры. Виртуалка исправно получает трафик соседок по хосту, хотя её никто не просил. Трафик оказался не загадочным, а просто не по адресу: соседние ВМ общались со своим шлюзом, а виртуальный коммутатор рассылал эти кадры во все порты. Классический unknown unicast flooding: не знаю, где такой MAC, поэтому кричу на весь подъезд. Странно другое. Не знает он MAC шлюза . Того само</description>
+      <pubDate>Wed, 23 Dec 2026 19:37:57 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124412/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124412</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Superhuman выплатит более $3 млн из‑за ИИ‑проверки текстов от лица известных экспертов в Grammarly</title>
-      <link>https://habr.com/ru/articles/1124288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124288</link>
-      <description>Superhuman согласилась выплатить от $3 млн до $3,5 млн для урегулирования иска, связанного с функцией на основе искусственного интеллекта Expert Review в инструменте для проверки грамматики и орфографии Grammarly, пишет New York Times. Функция использовала экспертные советы от людей, которые не давали согласия на это. Читать далее</description>
-      <pubDate>Wed, 23 Dec 2026 14:42:01 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124288</guid>
+      <title>Офис агентов: как я заставил ИИ-сотрудников сдавать работу с доказательствами</title>
+      <link>https://habr.com/ru/articles/1124408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124408</link>
+      <description>В прошлой статье я показывал нижний слой своей агентной инфраструктуры: локальный RAG на 72 тысячах чанков в SQLite и MCP-сервер, через который агент ходит за знаниями. Сегодня речь про слой повыше. Кто берёт задачу, кому её отдавать, сколько токенов на это ушло и как убедиться, что работа действительно сделана. Мне 22 года, я AI/ML-инженер, и у меня больше десятка параллельных проектов. Дело даже не в их количестве. Одна длинная сессия агента ведёт себя как плохой сотрудник: к сороковому сообще</description>
+      <pubDate>Wed, 23 Dec 2026 19:33:38 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124408</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Итоги ЮMoneyDay: два дня, 14 направлений и 23 доклада</title>
-      <link>https://habr.com/ru/companies/yoomoney/articles/1124284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124284</link>
-      <description>На конференции ЮMoneyDay специалисты ЮMoney из разных направлений рассказывают, какие задачи решают и какие подходы работают на практике. За два дня прозвучали доклады об ИИ, инфраструктуре, автоматизации, управлении продуктами и командами. Рассказываем о темах и делимся записью докладов. Читать далее</description>
-      <pubDate>Wed, 23 Dec 2026 14:33:15 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/yoomoney/articles/1124284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124284</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Как мы сделали Gloriole и зачем (для тех, кого завалило .md и ИИ-пайплайнами)</title>
-      <link>https://habr.com/ru/articles/1124282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124282</link>
-      <description>Если у вас в команде уже спорят, что ставить, Antigravity вместо Codex, Claude Code или Cursor, поздравляем: значит, кто-то из ваших агентов уже успел переписать половину релизных пайплайнов, наплодить три Dockerfile, заботливо подстелить соломки в AGENTS.md , CLAUDE.md и .cursorrules , и теперь никто в компании не знает, что из этого реально работает, а что просто красиво лежит на диске и ждёт пятничного вечера. Мы долго к этому шли. Настолько долго, что успели устать разгребать последствия ИИ-</description>
-      <pubDate>Wed, 23 Dec 2026 14:31:17 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124282</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Вышла Kimi K3.2 Flash. Уровень, как у Pro версии, но дешевле</title>
-      <link>https://habr.com/ru/companies/selectel/articles/1124198/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124198</link>
-      <description>Как только обучение тяжелых моделей дорожает, а разработчикам массово нужны быстрые и дешевые агенты, лаборатории выпускают Flash. DeepSeek, Alibaba и Z.ai уже давно закрыли эту нишу, и только Moonshot AI до последнего держалась за триллионные флагманы. 22 декабря компания переобулась и представила Kimi K3.2 Flash — первую быструю модель в своей истории. В независимом индексе Artificial Analysis она сравнялась с флагманской K3.1 Pro при цене примерно в семь раз ниже. Открытые веса и API обещают </description>
-      <pubDate>Wed, 23 Dec 2026 14:30:00 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/selectel/articles/1124198/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124198</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Разобрал данные рейтинга: первое место Perplexity CLI держится на одной попытке</title>
-      <link>https://habr.com/ru/articles/1124276/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124276</link>
-      <description>Perplexity CLI, где код пишет Gemini 4 Carbon, а проверяет Claude Opus 5.5, стоит первой в рейтинге кодинг-агентов Artificial Analysis: 60,22 балла против 60,14 у Copilot Fusion. Разница 0,076 пункта. Если одну зачтённую попытку Perplexity CLI в тесте Terminal-Bench заменить на провал, она потеряет 0,168 и уступит первое место. Сам агент я не запускал: скачал страницу рейтинга, достал из неё 107 строк и пересчитал. Заодно посмотрел, можно ли по этим данным судить о пользе второй модели, критика.</description>
-      <pubDate>Wed, 23 Dec 2026 14:27:02 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124276/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124276</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side</title>
-      <link>https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/</link>
-      <description>The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.</description>
-      <pubDate>Wed, 23 Dec 2026 14:24:32 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/</guid>
+      <title>Tesla delivers its first Cybercab to a private customer</title>
+      <link>https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/</link>
+      <description>The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.</description>
+      <pubDate>Wed, 23 Dec 2026 19:27:01 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Головокружение от успехов: к вопросам качества разработки</title>
-      <link>https://habr.com/ru/articles/1124272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124272</link>
-      <description>ИИ ускоряет написание кода, но не отменяет базовых правил разработки. Срезание углов не должно влиять на качество. Читать далее</description>
-      <pubDate>Wed, 23 Dec 2026 14:22:31 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124272</guid>
+      <title>Как я проверял свой локальный AI на уязвимости и что нашёл</title>
+      <link>https://habr.com/ru/articles/1124402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124402</link>
+      <description>После статьи про локальный AI-контур (та, что прошла модерацию 6 ноября) мне в личку написали человек 10. Вопрос один: “А как ты проверяешь, что твой Ollama не утечёт?” Честный ответ: никак не проверял. Просто верил, что “раз на 127.0.0.1 — значит безопасно”. Потом я прочитал OWASP AI Testing Guide (Хакер #321) и понял, что был наивен. Локальный AI — это не серебряная пуля. Prompt injection работает даже без интернета. Читать далее</description>
+      <pubDate>Wed, 23 Dec 2026 19:09:58 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124402</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Слепой плейтестер на Claude Code: 845 находок, половина не пригодилась</title>
-      <link>https://habr.com/ru/articles/1124266/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124266</link>
-      <description>В октябре я завёл агента, который играет в моё приложение как обычный пользователь: кода не видит, документации не читает, ходит по сайту в браузере и записывает всё, что ему не понравилось. К 23 декабря в таблице 845 записей. В работу ушли 414, ещё 301 отклонена, 117 оказались дублями, 13 — служебные пометки. Ниже — как это устроено, на чём агент ошибается, сколько стоит одна принятая находка и какие правила пришлось заменить хуками. Текст написан с Claude Code: он считал цифры по журналу наход</description>
-      <pubDate>Wed, 23 Dec 2026 14:18:10 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124266/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124266</guid>
+      <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
+      <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
+      <description>Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</description>
+      <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Программисты 1С требуют уменьшить им зарплату</title>
+      <link>https://habr.com/ru/articles/1124394/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124394</link>
+      <description>Меня в интернетах почему-то записали в ИИ-ненавистники.А я ИИ-обожатель. Просто использую по-другому. Я использую ИИ для задач, которые без него не мог решить . Вообще или за разумные время-деньги. Большинство коллег используют ИИ для задач, которые и без него решали. Вот и вся разница ☺️ Думаю, разница подходов объясняется двумя компетенциями, которых нет (или слабо развиты) у большинства программистов 1С: 1. Они никогда не решали "за зарплату" - не были руководителями программистов во франче и</description>
+      <pubDate>Wed, 23 Dec 2026 18:50:41 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124394/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124394</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как я прочитал 24 МБ из MongoDB и нааллоцировал 10 ГБ</title>
-      <link>https://habr.com/ru/articles/1124226/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124226</link>
-      <description>Привет, Хабр! Как у меня в 2 ГБ хипа влезло 10 ГБ? Да я бы с таким GC и больше нааллоцировал, просто документы в коллекции закончились. Для этой статьи я прошёлся по истории Git своего сервиса и наткнулся на два коммита с разницей в двенадцать дней. Взял из обоих код, который работает с MongoDB, и прогнал на одном стенде. 24 октября 2025-го. Код читает из MongoDB 100 000 событий, каждое превращает в строку JSON и тут же парсит. 3 секунды, 2,5 ГБ аллокаций. 5 ноября. Кодеки другие, ни строк, ни п</description>
-      <pubDate>Wed, 23 Dec 2026 14:15:43 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124226/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124226</guid>
+      <title>The Kobo Libra Colour is a great Kindle alternative that’s $30 off today</title>
+      <link>https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale</link>
+      <description>Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), […]</description>
+      <pubDate>Wed, 23 Dec 2026 18:47:35 +0000</pubDate>
+      <guid>https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Копилот, но не автопилот: ошибки AI‑трансформации бизнеса. Часть 2</title>
+      <link>https://habr.com/ru/articles/1124390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124390</link>
+      <description>Все больше компаний сокращают персонал, передавая его функции искусственному интеллекту. Увольняют в том числе высококлассных (и дорогих) специалистов – носителей внутрикорпоративной экспертизы. На замену им остаются менее опытные (или неопытные вовсе) члены коллектива, снабженные подпиской на ИИ-сервис и новым объемом обязанностей, о выполнении которых они зачастую имеют весьма смутное представление... Читать далее</description>
+      <pubDate>Wed, 23 Dec 2026 18:20:22 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124390</guid>
       <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Как мы залезли внутрь rustc_driver, чтобы ловить архитектурный слоп после ИИ-агентов</title>
+      <link>https://habr.com/ru/articles/1124386/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124386</link>
+      <description>У Rust есть репутация языка, где «если скомпилировалось — значит работает». ИИ-агенты сломали это правило: cargo check , clippy и тесты полностью зелёные, но на стыках между крейтами в код утекают блокирующий I/O внутри async , .get().expect(...) и целые модули, живые только в юнит-тестах. Мы залезли прямо внутрь rustc_driver и написали korsai — детерминированный whole-workspace линтер без LLM, который проверяет весь граф проекта за секунды, не требует nightly и уже прогнан на 5,66 млн строк реа</description>
+      <pubDate>Wed, 23 Dec 2026 18:13:12 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124386/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124386</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Palo Alto Networks to acquire Terra Security to tackle AI security threats</title>
+      <link>https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/</link>
+      <description>Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</description>
+      <pubDate>Wed, 23 Dec 2026 18:12:10 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/</guid>
+      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
