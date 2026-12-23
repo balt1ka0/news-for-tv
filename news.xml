@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:04:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:46:06 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[Перевод] Как я ускорил Sequence.reversed() в Swift и зачем понадобилось условие count &gt; 1</title>
-      <link>https://habr.com/ru/articles/1122626/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122626</link>
-      <description>До моего патча на разворот последовательности из 10 000 элементов типа Int уходило около 12,2 мкс, после — 7,8 мкс. В бенчмарках стандартной библиотеки Swift на CI разворот ускорился в 1,57 раза. Для String выигрыш оказался слишком мал, чтобы я мог его надёжно измерить. В патче пятнадцать новых строк. Вместо того чтобы на каждом шаге вызывать Array.swapAt , я один раз получаю MutableSpan и меняю элементы местами через него. Казалось бы, что тут ещё обсуждать? Но в первой версии патча разворот ма</description>
-      <pubDate>Wed, 23 Dec 2026 07:00:38 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122626/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122626</guid>
+      <title>Новые угрозы БДУ ФСТЭК России: разбор механики атак, судебная практика и методика проверки безопасности</title>
+      <link>https://habr.com/ru/companies/infowatch/articles/1124292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124292</link>
+      <description>Всем привет! 12 ноября 2026 года Банк данных угроз безопасности информации (БДУ) ФСТЭК России пополнился 21 новой записью (УБИ.228–УБИ.248). Обновление затрагивает как программно-конфигурируемые сети (SDN), так и привычные элементы корпоративной ИТ-инфраструктуры: межсетевые экраны, службы каталогов и учётные записи пользователей, системы контроля и управления доступом (СКУД), DNS-серверы и средства защищённого туннелирования. Вместе с Алёной Неруш, консультантом по информационной безопасности Г</description>
+      <pubDate>Wed, 23 Dec 2026 14:43:09 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/infowatch/articles/1124292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124292</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Замерил Code Mode: в Claude Code денег не сэкономил, а в Codex он не выключается флагом</title>
-      <link>https://habr.com/ru/articles/1123946/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123946</link>
-      <description>Code Mode — экспериментальный режим, в котором агент пишет кусок JavaScript, вызывающий инструменты, и возвращает в контекст только результат. Я прогнал четыре read-only задачи по репозиторию rich через Claude Code 2.1.357 (Sonnet 5.6) с этим режимом и без него, по три раза на задачу и режим. Двенадцать прогонов с режимом стоили $0.616, без режима $0.600, все 24 ответа совпали с заранее посчитанным эталоном. Входных токенов с режимом на 12% меньше, и стартовый промпт у него на 9 тысяч токенов ко</description>
-      <pubDate>Wed, 23 Dec 2026 06:41:51 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123946/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123946</guid>
+      <title>Superhuman выплатит более $3 млн из‑за ИИ‑проверки текстов от лица известных экспертов в Grammarly</title>
+      <link>https://habr.com/ru/articles/1124288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124288</link>
+      <description>Superhuman согласилась выплатить от $3 млн до $3,5 млн для урегулирования иска, связанного с функцией на основе искусственного интеллекта Expert Review в инструменте для проверки грамматики и орфографии Grammarly, пишет New York Times. Функция использовала экспертные советы от людей, которые не давали согласия на это. Читать далее</description>
+      <pubDate>Wed, 23 Dec 2026 14:42:01 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124288</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Вышло обновление инструмента мониторинга HWiNFO 8.70</title>
-      <link>https://habr.com/ru/articles/1123708/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123708</link>
-      <description>В первой половине ноября 2026 года вышла новая версия HWiNFO 8.70 (Hardware Information) — утилиты для системного мониторинга компьютерных компонентов, получения информации об оборудовании и диагностики. Проект поддерживает новые устройства, отраслевые технологии и стандарты. Релиз HWiNFO 8.00 состоялся в марте 2024 года. Предыдущая стабильная версия решения вышла в ноябре 2026 года. Читать далее</description>
-      <pubDate>Wed, 23 Dec 2026 06:31:53 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123708/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123708</guid>
+      <title>Итоги ЮMoneyDay: два дня, 14 направлений и 23 доклада</title>
+      <link>https://habr.com/ru/companies/yoomoney/articles/1124284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124284</link>
+      <description>На конференции ЮMoneyDay специалисты ЮMoney из разных направлений рассказывают, какие задачи решают и какие подходы работают на практике. За два дня прозвучали доклады об ИИ, инфраструктуре, автоматизации, управлении продуктами и командами. Рассказываем о темах и делимся записью докладов. Читать далее</description>
+      <pubDate>Wed, 23 Dec 2026 14:33:15 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/yoomoney/articles/1124284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124284</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Пример уязвимости orjson молчит на 126 релизах из 151, но на версии 3.9.3 я подменил ключ своей парой</title>
-      <link>https://habr.com/ru/articles/1123942/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123942</link>
-      <description>10 декабря Trail of Bits и OpenAI раскрыли уязвимость в orjson — популярной Python-библиотеке разбора JSON на Rust. Внутри orjson.loads есть кэш ключей словаря, и при совпадении хэшей он не сверяет сами строки ключей — поэтому один ключ подменяется другим: разобрав их пример {"admin":false,"group:tkim2bobgfja6gmln7n":true} , свежий orjson отдаёт {'admin': True} , тогда как json из стандартной библиотеки — правильный словарь. Официального патча для orjson нет (есть лишь форк meteorjson). Trail of</description>
-      <pubDate>Wed, 23 Dec 2026 06:15:55 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123942/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123942</guid>
+      <title>Как мы сделали Gloriole и зачем (для тех, кого завалило .md и ИИ-пайплайнами)</title>
+      <link>https://habr.com/ru/articles/1124282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124282</link>
+      <description>Если у вас в команде уже спорят, что ставить, Antigravity вместо Codex, Claude Code или Cursor, поздравляем: значит, кто-то из ваших агентов уже успел переписать половину релизных пайплайнов, наплодить три Dockerfile, заботливо подстелить соломки в AGENTS.md , CLAUDE.md и .cursorrules , и теперь никто в компании не знает, что из этого реально работает, а что просто красиво лежит на диске и ждёт пятничного вечера. Мы долго к этому шли. Настолько долго, что успели устать разгребать последствия ИИ-</description>
+      <pubDate>Wed, 23 Dec 2026 14:31:17 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124282</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Harness для ИИ-агентов: как собрать рабочий контур для прода по итогам HighLoad++ 2026</title>
-      <link>https://habr.com/ru/articles/1123940/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123940</link>
-      <description>Как недавно пошутил один мой товарищ: «По сути, у нас теперь на планете Земля 8,5 миллиардов разработчиков — осталось понять, кто за всеми ними прод чинить будет» :) Запросов git pull стало в десятки раз больше, а строк кода — в сотни, если не в тысячи. Но гора кода сама по себе ещё ни о чём не говорит. Главный парадокс за всем этим хайпом: код теперь стоит как месячная подписка, а ценность фундаментальных знаний — от понимания бизнес-процессов до транзакций БД, криптоподписей, прав ОС и нагрузо</description>
-      <pubDate>Wed, 23 Dec 2026 06:12:55 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123940/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123940</guid>
+      <title>Вышла Kimi K3.2 Flash. Уровень, как у Pro версии, но дешевле</title>
+      <link>https://habr.com/ru/companies/selectel/articles/1124198/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124198</link>
+      <description>Как только обучение тяжелых моделей дорожает, а разработчикам массово нужны быстрые и дешевые агенты, лаборатории выпускают Flash. DeepSeek, Alibaba и Z.ai уже давно закрыли эту нишу, и только Moonshot AI до последнего держалась за триллионные флагманы. 22 декабря компания переобулась и представила Kimi K3.2 Flash — первую быструю модель в своей истории. В независимом индексе Artificial Analysis она сравнялась с флагманской K3.1 Pro при цене примерно в семь раз ниже. Открытые веса и API обещают </description>
+      <pubDate>Wed, 23 Dec 2026 14:30:00 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/selectel/articles/1124198/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124198</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>FDA одобрило CAR-T-терапию нового поколения при множественной миеломе</title>
-      <link>https://nplus1.ru/news/2026/12/23/anito-cel-go</link>
-      <description>FDA одобрило CAR-T-терапию нового поколения при множественной миеломе</description>
-      <pubDate>Wed, 23 Dec 2026 05:55:00 +0000</pubDate>
-      <guid>https://nplus1.ru/news/2026/12/23/anito-cel-go</guid>
-      <category>N + 1 — главное издание о науке, технике и технологиях</category>
-    </item>
-    <item>
-      <title>MCP для Яндекса: почему одного OAuth мало</title>
-      <link>https://habr.com/ru/articles/1122766/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122766</link>
-      <description>В какой-то момент надоело постоянно перекладывать файлы между нейросетями и Яндекс Диском. Попросил собрать отчет, скачал его, переименовал, загрузил на Диск, отправил ссылку коллегам. Если нужно проанализировать существующий документ, проделываешь все в обратном порядке. Такая же история с почтой, календарем и рекламными системами. Изначально хотел написать небольшой MCP-сервер для Яндекс Диска и подключить его к Codex. Но в процессе разработки аппетиты росли. Так появился DGD Connect – приложе</description>
-      <pubDate>Wed, 23 Dec 2026 05:36:43 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122766/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122766</guid>
+      <title>Разобрал данные рейтинга: первое место Perplexity CLI держится на одной попытке</title>
+      <link>https://habr.com/ru/articles/1124276/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124276</link>
+      <description>Perplexity CLI, где код пишет Gemini 4 Carbon, а проверяет Claude Opus 5.5, стоит первой в рейтинге кодинг-агентов Artificial Analysis: 60,22 балла против 60,14 у Copilot Fusion. Разница 0,076 пункта. Если одну зачтённую попытку Perplexity CLI в тесте Terminal-Bench заменить на провал, она потеряет 0,168 и уступит первое место. Сам агент я не запускал: скачал страницу рейтинга, достал из неё 107 строк и пересчитал. Заодно посмотрел, можно ли по этим данным судить о пользе второй модели, критика.</description>
+      <pubDate>Wed, 23 Dec 2026 14:27:02 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124276/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124276</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Свет как альтернатива GPU для ИИ</title>
-      <link>https://habr.com/ru/articles/1123926/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123926</link>
-      <description>Одна NVIDIA H100 рассчитана на 700 Вт, а дата-центры мира за год потребили 485 ТВт·ч. Я ищу другую физику для нейросетей: напечатал 49 152 веса на струйном принтере, положил плёнку на экран телефона, и умножение сделал свет. В статье стенд, настоящие кадры, цифры точности, стопка из трёх плёнок и второй вариант: память модели в кольце из оптоволокна. Читать далее</description>
-      <pubDate>Wed, 23 Dec 2026 05:20:45 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123926/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123926</guid>
+      <title>Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side</title>
+      <link>https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/</link>
+      <description>The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.</description>
+      <pubDate>Wed, 23 Dec 2026 14:24:32 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Головокружение от успехов: к вопросам качества разработки</title>
+      <link>https://habr.com/ru/articles/1124272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124272</link>
+      <description>ИИ ускоряет написание кода, но не отменяет базовых правил разработки. Срезание углов не должно влиять на качество. Читать далее</description>
+      <pubDate>Wed, 23 Dec 2026 14:22:31 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124272/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124272</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>ИИ написал «идеальный» async-сервис на Python и SQLite, но лёг на 4,2 RPS: разбираем 4 фундаментальных фикса до 552 RPS</title>
-      <link>https://habr.com/ru/articles/1123606/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123606</link>
-      <description>Сгенерированный ИИ асинхронный Python/SQLite-сервис прошёл все юнит-тесты, но на 50 клиентах выдал 4,2 RPS и заморозил event loop на 14,4 секунды. Показываю на живом стенде (120 000 заказов, 360 000 позиций), как 4 принципа из базы CS — разгрузка event loop, SQLite WAL с батчами, уход от N+1 и составной B-Tree индекс — разогнали его до 302–552 RPS. Читать далее</description>
-      <pubDate>Wed, 23 Dec 2026 05:16:30 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123606/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123606</guid>
+      <title>Слепой плейтестер на Claude Code: 845 находок, половина не пригодилась</title>
+      <link>https://habr.com/ru/articles/1124266/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124266</link>
+      <description>В октябре я завёл агента, который играет в моё приложение как обычный пользователь: кода не видит, документации не читает, ходит по сайту в браузере и записывает всё, что ему не понравилось. К 23 декабря в таблице 845 записей. В работу ушли 414, ещё 301 отклонена, 117 оказались дублями, 13 — служебные пометки. Ниже — как это устроено, на чём агент ошибается, сколько стоит одна принятая находка и какие правила пришлось заменить хуками. Текст написан с Claude Code: он считал цифры по журналу наход</description>
+      <pubDate>Wed, 23 Dec 2026 14:18:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124266/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124266</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Чат-рулетка</title>
-      <link>https://habr.com/ru/articles/1123874/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123874</link>
-      <description>Философская сказка. Один вопрос, четыре собеседника, один из которых искусственный интеллект. Любопытно, кому из них окажется сложнее ответить. Читать далее</description>
-      <pubDate>Wed, 23 Dec 2026 05:00:29 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123874/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123874</guid>
+      <title>Как я прочитал 24 МБ из MongoDB и нааллоцировал 10 ГБ</title>
+      <link>https://habr.com/ru/articles/1124226/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124226</link>
+      <description>Привет, Хабр! Как у меня в 2 ГБ хипа влезло 10 ГБ? Да я бы с таким GC и больше нааллоцировал, просто документы в коллекции закончились. Для этой статьи я прошёлся по истории Git своего сервиса и наткнулся на два коммита с разницей в двенадцать дней. Взял из обоих код, который работает с MongoDB, и прогнал на одном стенде. 24 октября 2025-го. Код читает из MongoDB 100 000 событий, каждое превращает в строку JSON и тут же парсит. 3 секунды, 2,5 ГБ аллокаций. 5 ноября. Кодеки другие, ни строк, ни п</description>
+      <pubDate>Wed, 23 Dec 2026 14:15:43 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124226/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124226</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
