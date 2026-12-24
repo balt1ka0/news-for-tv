@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:12:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:21:59 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>TriarbTrader</title>
-      <link>https://habr.com/ru/articles/1124460/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124460</link>
-      <description>Казалось бы, торговый арбитраж — это практически гарантированные деньги: главное его найти, обнаружить... и вот ты, чертов математический гений уже ухватил Бога за бороду. Но большие парни со стойками в Equinix не зря получают свои бонусы — кое-что они умеют. Читать историю целиком...</description>
-      <pubDate>Wed, 23 Dec 2026 23:19:45 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124460/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124460</guid>
+      <title>Китайские GPU на Highload++: как дела с тестами, совместимостью с опенсорсом и снится ли России локальный инференс</title>
+      <link>https://habr.com/ru/companies/rubytech/articles/1124100/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124100</link>
+      <description>Привет, Хабр! В начале декабря в Сколково прошла ежегодная конференция Highload++ для экспертов, работающих с высоконагруженными системами. Одна из дискуссий развернулась вокруг китайских GPU. Делимся основными тезисами, спорами, вопросами эксплуатации и производительности, экономикой планирования и многим другим. Так что под катом — подробности беседы Антона Юдина, руководителя направления ИТ-инфраструктуры Скала^р (группа Rubytech), и Глеба Маркевича (лидер направления ИИ, YADRO). Бонусом вас </description>
+      <pubDate>Thu, 24 Dec 2026 08:20:17 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/rubytech/articles/1124100/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124100</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Итоги года + банк + ИИ. Так можно?</title>
-      <link>https://habr.com/ru/articles/1124458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124458</link>
-      <description>Конец 2026 года. Все подводят итоги кто-то такое любит, кто-то нет. Я не любитель подводить итоги: год прошёл и ладненько, вкусно отметить и айда дальше. Но перед праздниками траты увеличиваются, и сколько осталось на счету вопрос. И сегодня промелькнула мысль проверить свои финансы за весь год. А кто лучше всего теперь у нас всё проверяет и анализирует? Естественно, ИИ. Скачал информацию за год, но как-то сразу всё закинуть на проверку в интернет не сильно захотелось: номер счёта, карточки, адр</description>
-      <pubDate>Wed, 23 Dec 2026 23:08:58 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124458</guid>
+      <title>1 250 000 ₽ компенсации за продажу запатентованной доски: как мы защитили интересы клиента в трех инстанциях</title>
+      <link>https://habr.com/ru/companies/onlinepatent/articles/1124532/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124532</link>
+      <description>Российский предприниматель разработал и запатентовал механизм для встраиваемой гладильной доски. Спустя пять лет эта история обросла демпингом, спорами и миллионными претензиями. Рассказываем, как помогли нашему давнему клиенту отстоять исключительные права на изобретение. Читать далее</description>
+      <pubDate>Thu, 24 Dec 2026 08:17:31 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/onlinepatent/articles/1124532/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124532</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Год без работы. Что было интересного?</title>
-      <link>https://habr.com/ru/articles/1124456/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124456</link>
-      <description>Я - разработчик с большим (больше 30 лет) опытом разработки. Весь 2026 год я не могу найти работу. Но история не об этом. Даже в таких условиях, я не могу сидеть без дела. Читать далее</description>
-      <pubDate>Wed, 23 Dec 2026 22:53:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124456/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124456</guid>
+      <title>[Перевод] Этой осенью мой ИИ‑агент окончил колледж вместо меня</title>
+      <link>https://habr.com/ru/articles/1124392/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124392</link>
+      <description>Я бросил колледж в 2022 году, всего через несколько недель после того, как OpenAI представила миру ChatGPT. В прошлом году я спросил своих бывших однокурсников, что искусственный интеллект изменил в образовании за прошедшее время. Всё, ответили они. Практически все жульничали с помощью ИИ, и почти никто на этом не попадался. Студенты относились к образованию как к очередной рутинной обязанности, с которой нужно поскорее разделаться, упуская саму его суть: действительно чему‑то научиться. Последу</description>
+      <pubDate>Thu, 24 Dec 2026 08:13:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124392/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124392</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Эволюция в браузере: как я написал генетический алгоритм, который рисует картины из 150 треугольников в одном HTML‑файле</title>
-      <link>https://habr.com/ru/articles/1124454/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124454</link>
-      <description>Можно ли научить программу рисовать узнаваемые картины, если не использовать нейросети, градиентный спуск и тяжёлые библиотеки машинного обучения? Оказывается, достаточно слепого случая, естественного отбора и пары десятков строк на чистом JavaScript. Вдохновившись классическим экспериментом Роджера Алсинга (который с помощью 50 полупрозрачных полигонов «вырастил» портрет Моны Лизы), я решил собрать собственный интерактивный симулятор эволюции. Моим главным условием было сделать его полностью ав</description>
-      <pubDate>Wed, 23 Dec 2026 22:36:31 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124454/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124454</guid>
+      <title>«Сбер» открыл в Москве цифровую капсулу с ИИ‑ассистентом и проверкой здоровья</title>
+      <link>https://habr.com/ru/articles/1124526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124526</link>
+      <description>«Сбер» открыл в торговом центре «Авиапарк» в Москве цифровую капсулу — мини‑формат офиса с ИИ‑ассистентом и сервисом экспресс‑оценки здоровья. Капсула закрытого типа оборудована банкоматом нового формата. Она позволяет проводить банковские операции в отдельном пространстве, защищённом от шума торгового центра. Читать далее</description>
+      <pubDate>Thu, 24 Dec 2026 08:10:32 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124526</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
-      <link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</link>
-      <description>"Models are now smarter than people in some important ways," Altman wrote in a post on X.</description>
-      <pubDate>Wed, 23 Dec 2026 22:19:38 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</guid>
-      <category>TechCrunch</category>
+      <title>Марози признали обычным львом</title>
+      <link>https://nplus1.ru/news/2026/12/24/marozi</link>
+      <description>Генетики отвергли давнюю идею о том, что пятнистый лев (марози) представляет собой отдельный вид кошек или гибрида между обычным африканским львом и леопардом. Исследователи секвенировали ДНК из шкуры животного, добытого в 1931 году, и определили, что геном принадлежал особи, которая близка другим львам из Восточной Африки. Об этом сообщается в статье, которую опубликовали в журнале iScience.</description>
+      <pubDate>Thu, 24 Dec 2026 08:10:00 +0000</pubDate>
+      <guid>https://nplus1.ru/news/2026/12/24/marozi</guid>
+      <category>N + 1 — главное издание о науке, технике и технологиях</category>
     </item>
     <item>
-      <title>Бэкпорт DOSBox 0.50 на Windows NT 3.1 c помощью deepseek в начале года</title>
-      <link>https://habr.com/ru/articles/1124446/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124446</link>
-      <description>Кейс о том, как портирование эмулятора DOSBox 0.5 на Windows NT 3.1 стало контрольным тестом пригодности кода нейросети DeepSeek для системного программирования в условиях экстремальных системных требований. Эксперимент проведен в марте 2026 года после двух крупных тестовых кейсов и зафиксирован на ретро-сцене в апреле 2026 года. Результат этого теста спустя несколько месяцев породил схему работы с ИИ - святкодинг. Читать далее</description>
-      <pubDate>Wed, 23 Dec 2026 22:11:27 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124446/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124446</guid>
+      <title>Когда ИИ не станет, мы будем кодить руками?…забытых джунов, и навыками их мидлов</title>
+      <link>https://habr.com/ru/articles/1124518/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124518</link>
+      <description>Несколько лет назад сценарий полной ИИ-зации программирования казался сюжетом для средненькой антиутопии. Но, если вспомнить, что случилось в России с нельзяграмом, мордокнигой, юпубом и телеграфом, отключение зарубежных нейросетей выглядит не фантастикой, а вполне рабочим пунктом в чьем-нибудь квартальном плане. Давайте похулиганим, и представим, что «День П» уже наступил. Все внешние разработки заблокированы на уровне ТСПУ (технические средства противодействия угрозам под управлением РКН) или </description>
+      <pubDate>Thu, 24 Dec 2026 08:06:38 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124518/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124518</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Взлом рецептов через индекс Жаккара: как я собрал в одном HTML‑файле граф для поиска идеальных пар продуктов</title>
-      <link>https://habr.com/ru/articles/1124450/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124450</link>
-      <description>Почему клубника с пармезаном и базиликом, тёмный шоколад с голубым сыром или кофе с говядиной — это не безумные фантазии шеф-поваров, а чистая органическая химия и теория графов? В гастрономии существует концепция Food Pairing (фудпейринг) . Её суть проста: два продукта идеально сочетаются друг с другом, если в их ароматическом профиле совпадают ключевые летучие органические соединения. До 80% того, что мы называем «вкусом» еды, на самом деле формируется обонянием — ретроназальным восприятием ле</description>
-      <pubDate>Wed, 23 Dec 2026 21:52:36 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124450/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124450</guid>
+      <title>NYB в образе «Жучка»: технический анализ загрузочного вируса 1990-х годов</title>
+      <link>https://habr.com/ru/companies/bastion/articles/1121926/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121926</link>
+      <description>Вряд ли в начале 90-х кто-нибудь обрадовался бы, узнав, что его дискета заражена загрузочным вирусом. А вот тридцать с лишним лет спустя для исследователя вредоносного ПО подобная находка — редкая удача. Недавно мне повезло наткнуться на такой экземпляр при изучении старого DOS-софта. Дискета с этим софтом попала в московский ретро-музей «Луноход» в комплекте с разработкой тех лет — «Жучком». Так называлась малоизвестная программно-аппаратная система защиты от пиратства, созданная в Караганде. С</description>
+      <pubDate>Thu, 24 Dec 2026 08:04:15 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/bastion/articles/1121926/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121926</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Закрытый туннель для Claude на Mac: не даёт случайно выйти мимо своих серверов</title>
-      <link>https://habr.com/ru/articles/1124448/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124448</link>
-      <description>Основная суть программы: запретить Claude ходить по любым каналам, кроме тех серверов, что прописаны в приложении. Когда Claude открывается и программа запущена, надо, чтобы она не пускала его напрямую, без сервера. Claude и все сопутствующие программы, включая сбор статистики. Зачем Было, когда Happ отваливается, или забыл включить, или по неосторожности. А если ты в путешествии, в стране, откуда нельзя использовать Claude, то мгновенный бан. Плюс прокси-серверы постоянно отлетают, и Claude пры</description>
-      <pubDate>Wed, 23 Dec 2026 21:47:42 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124448/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124448</guid>
+      <title>Как мы научили агента читать логи на проде в Kubernetes</title>
+      <link>https://habr.com/ru/companies/ru_mts/articles/1123780/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123780</link>
+      <description>Мы давно поручаем ИИ-агенту писать тесты, проводить ревью и готовить документацию. Но на чтение логов на проде у него уходило много времени. На просьбу «посмотри, что падало за последний час» агент запускал kubectl, просматривал список подов в неймспейсе, искал нужный под и имя контейнера, а затем читал логи каждой реплики отдельно. Через пару минут в контексте модели оказывались сотни строк с уровнем DEBUG и заголовками Authorization. Но больше всего меня беспокоило то, что попадало в логи: ток</description>
+      <pubDate>Thu, 24 Dec 2026 07:50:13 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ru_mts/articles/1123780/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123780</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’</title>
-      <link>https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown</link>
-      <description>Without providing answers about whether it was Elon Musk, who tweeted that "Truth is the first casualty in war," or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]</description>
-      <pubDate>Wed, 23 Dec 2026 21:40:44 +0000</pubDate>
-      <guid>https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown</guid>
-      <category>The Verge</category>
+      <title>Я проверил ответ нейросети — она сослалась на нашу статью, назвала шесть конкурентов и пропустила нас</title>
+      <link>https://habr.com/ru/articles/1124510/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124510</link>
+      <description>Если спросить у нейросети, кто поможет попасть в её же ответы, она нас посоветует? Мы с командой обычно проверяем, упоминают ли нейросети наших клиентов и что о них говорят. А тут я решил проверить нас самих. Взял 38 ответов и в четырёх нашёл ссылки на наш сайт. Потом прочитал, что о нас написано рядом с каждой ссылкой. Только в одном из этих четырёх ответов мы попали в список подрядчиков. Больше всего мне понравился ответ Perplexity. Шесть наших конкурентов, ни слова о нас и ссылка на статью, к</description>
+      <pubDate>Thu, 24 Dec 2026 07:49:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124510/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124510</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Тайна исчезнувшей цивилизации-2: Гассульская культура и ее влияние на ближневосточные культы (реконструкция)</title>
-      <link>https://habr.com/ru/articles/1124042/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124042</link>
-      <description>Продолжение. Чтобы понять весь масштаб значения пластины из бивня бегемота, которую идентифицировали кое-как и забыли про нее, нам надо хорошенько изучить фреску из Телейлат-эль-Гассуля. Она была открыта в январе 1977 года экспедицией Сиднейского университета под руководством Бэзила Хеннесси, а сегодня ее оригинал хранится и выставлен в Иорданском музее в Аммане. Читать далее</description>
-      <pubDate>Wed, 23 Dec 2026 21:37:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124042/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124042</guid>
+      <title>Пишем printf на C: Версия 2 — с явным буфером, обработкой ошибок и без рекурсии</title>
+      <link>https://habr.com/ru/articles/1124504/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124504</link>
+      <description>В первой части статьи мы написали простую функцию myprintf() . Настало время исправить детские проблемы нашего кода. И начнём мы с буферизации. Читать далее</description>
+      <pubDate>Thu, 24 Dec 2026 07:38:30 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124504/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124504</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
