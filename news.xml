@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:10:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:50:53 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Why tech made us feel insane this year</title>
-      <link>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</link>
-      <description>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</description>
-      <pubDate>Thu, 24 Dec 2026 16:01:28 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Почему «LLM + FFmpeg» ломается на реальных видео — и как мы построили ИИ-агента монтажа с оплатой по факту</title>
-      <link>https://habr.com/ru/articles/1124818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124818</link>
-      <description>Когда разработчики впервые пытаются автоматизировать видеомонтаж с помощью ИИ, архитектура почти всегда выглядит одинаково просто: «Расшифруем звук через Whisper, скормим текст в LLM, попросим сгенерировать команду ffmpeg и выполним её через subprocess» . На синтетическом демо из двух чистых MP4-файлов это работает. На первом же реальном ролике — записи с телефона, подкасте с паузами, скринкасте с переменным FPS или вертикальном Reels — такой пайплайн рассыпается. Ниже — разбор конкретных грабле</description>
-      <pubDate>Thu, 24 Dec 2026 15:55:57 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124818</guid>
+      <title>На какой стадии зрелости ваша компания закончила 2026 год? Новогодний тест</title>
+      <link>https://habr.com/ru/articles/1124918/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124918</link>
+      <description>Коллеги, наверняка у многих из вас в этом году руководство инициировало внедрение искусственного интеллекта. Любопытно узнать, чем всё закончится? Хотя я практически уверен, что большинству из вас хватило пяти секунд, чтобы предсказать судьбу подобных инициатив. :) А теперь, в конце декабря, уже можно сверить прогноз с реальностью. Узнать свою компанию</description>
+      <pubDate>Thu, 24 Dec 2026 21:45:06 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124918/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124918</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Что делать, если требования постоянно меняются: четыре практики системного аналитика</title>
-      <link>https://habr.com/ru/companies/yoomoney/articles/1124846/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124846</link>
-      <description>Я Георгий, больше 11 лет работаю в ЮMoney, из них более пяти – системным аналитиком. Требования меняются, и это нормальная часть разработки. Не стоит пытаться полностью от этого избавиться: лучше научиться изменениями управлять. Статья пригодится системным и бизнес-аналитикам, продакт-менеджерам, архитекторам и разработчикам, которые работают над сложными проектами с несколькими командами. Расскажу, как держать изменения требований под контролем, не терять договорённости и не переписывать технич</description>
-      <pubDate>Thu, 24 Dec 2026 15:46:50 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/yoomoney/articles/1124846/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124846</guid>
+      <title>Как мы с ИИ программу делали: USB-логгер для мультиметра UNI-T UT61E+</title>
+      <link>https://habr.com/ru/articles/1124904/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124904</link>
+      <description>Мультиметр UNI-T UT61E+ умеет отдавать показания по USB — в нём распаян HID-адаптер (в разных ревизиях это чип WCH CH9329 или Silicon Labs CP2110). Родной софт от UNI-T при этом... скажем мягко, не вдохновляет. Задача была простая: создание таблицы записей замеров с возможностью добавления комментариев, и чтобы всё это сохранялось и экспортировалось. А делали мы её вдвоём — я и ИИ-ассистент. Читать далее</description>
+      <pubDate>Thu, 24 Dec 2026 21:23:43 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124904/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124904</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Какую часть кода на 1С вы поручаете ИИ? Большой опрос продолжается</title>
-      <link>https://habr.com/ru/companies/infostart/articles/1124688/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124688</link>
-      <description>Как за год изменились ваши задачи, инструменты разработки, доходы и способы работы с ИИ? Расскажите об этом в Большом опросе 1С-сообщества . Сразу после заполнения анкеты вы сможете сравнить свой опыт с ответами коллег. В 2025 году в исследовании участвовали более 10 тысяч человек. Сравнение ответов за разные годы помогает проследить, какие инструменты специалисты выбирают чаще, а какие реже. Читать далее</description>
-      <pubDate>Thu, 24 Dec 2026 15:40:46 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/infostart/articles/1124688/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124688</guid>
+      <title>Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня</title>
+      <link>https://habr.com/ru/articles/1124902/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124902</link>
+      <description>В ноябре 2026 года «Вояджер-1» преодолел исторический рубеж: аппарат удалился от Земли на 25,9 миллиарда километров — ровно на один световой день . Радиосигнал, летящий со скоростью света, добирается до зонда больше 24 часов. Столько же времени уходит на то, чтобы услышать ответ. Представьте себе администрирование продакшн-сервера, где: пинг до консоли составляет 48 часов ; объём всей оперативной памяти на борту — около 69 килобайт (в десятки тысяч раз меньше, чем весит одна фотография на смартф</description>
+      <pubDate>Thu, 24 Dec 2026 21:00:07 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124902/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124902</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Roblox to pay $75M to settle Texas child safety lawsuit</title>
-      <link>https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/</link>
-      <description>Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.</description>
-      <pubDate>Thu, 24 Dec 2026 15:40:17 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Бигтех предложил сотрудничество по моему open source проекту. Вот что получилось</title>
-      <link>https://habr.com/ru/articles/1124840/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124840</link>
-      <description>Здравствуйте, товарищи! Это новый эпизод моих похождений в мире open source. Продолжим разговор о продуктово-бизнесовой части открытого проекта. Сначала расскажу про наш кейс работы с бигтехом: как все было на самом деле, без успешного успеха и сказок про Золушку. А во второй половине поделюсь мыслями: зачем заниматься подобными вещами в эпоху AI. На всякий случай: все активные участники повествования дали согласие на свое упоминание. Ну давай, расскажи мне!</description>
-      <pubDate>Thu, 24 Dec 2026 15:36:12 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124840/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124840</guid>
+      <title>Один неудачный день: что общего у самых дорогих киберинцидентов?</title>
+      <link>https://habr.com/ru/articles/1124912/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124912</link>
+      <description>Продолжаю перед праздниками читать любопытную аналитику. В прошлый раз была “Новая-ИБ повестка” (ссылка на мою публикацию ), а в этот раз - делюсь обзором на отчёт Cyentia Institute — IRIS Xtreme 2026 . Авторы взяли 5% самых дорогих киберинцидентов за последние пять лет (136 событий и $26,4 млрд задокументированных убытков) и разобрались, кто страдает, от чего и во сколько это обходится. Ниже — несколько выводов и мыслей на их основе. Сразу пара оговорок. «Экстремальным» в отчёте считается инцид</description>
+      <pubDate>Thu, 24 Dec 2026 20:56:25 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124912/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124912</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Хотели, чтобы Mac не засыпал, пока работает ИИ-агент. Пришлось разобраться, как macOS решает, когда спать</title>
-      <link>https://habr.com/ru/articles/1124844/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124844</link>
-      <description>Вы попросили агента прогнать тесты и поправить то, что упадёт, а сами ушли за кофе. Вернулись — экран чёрный, Mac спит, агент замер посреди npm test. Обычный ответ — caffeinate, но вопрос не в том, как не дать Mac уснуть, а в том, когда. Рассказываем, какую блокировку сна держать, как понять, что агент действительно работает, и почему от батареи правила другие. Читать далее</description>
-      <pubDate>Thu, 24 Dec 2026 15:30:45 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124844/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124844</guid>
+      <title>Свой драйвер libfprint для сканера Suprema: от трассировки USB до экрана блокировки KDE</title>
+      <link>https://habr.com/ru/articles/1124908/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124908</link>
+      <description>Утром шёл по институту и заглянул в коробку, куда из соображений экологии выбрасывают электронный мусор. Там лежали два USB-сканера отпечатков Suprema «Fingerprint Scanner (Ver.02)», 16d1:0406, под местным брендом SYNEL. Давно хотел поиграться с такими, да покупать было лень — а тут случай выпал. Вот только в моей Kubuntu libfprint этот сканер не знает, а вендорский SDK для fprintd не годится. Хотелось прикладывать палец вместо пароля в sudo , polkit и на экране блокировки KDE Plasma. В итоге по</description>
+      <pubDate>Thu, 24 Dec 2026 20:45:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124908/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124908</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Aqara’s feature-rich smart thermostat is 25 percent off for today only</title>
-      <link>https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale</link>
-      <description>If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]</description>
-      <pubDate>Thu, 24 Dec 2026 15:30:00 +0000</pubDate>
-      <guid>https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>INFOSTART AWARDS 2026 — успейте опубликовать свою работу до 31 декабря</title>
-      <link>https://habr.com/ru/companies/infostart/articles/1124648/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124648</link>
-      <description>До конца года осталась неделя. Если вы давно собирались написать техническую статью, поделиться опытом внедрения 1С или опубликовать собственную разработку, сейчас есть дополнительный повод это сделать. Все статьи и разработки, опубликованные на Инфостарте в 2026 году до 31 декабря включительно, участвуют в отборе на профессиональную премию INFOSTART AWARDS 2026. Читать далее</description>
-      <pubDate>Thu, 24 Dec 2026 15:28:44 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/infostart/articles/1124648/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124648</guid>
+      <title>Нам предлагают токены Claude со скидкой 90%. На чём зарабатывают китайские фермы?</title>
+      <link>https://habr.com/ru/companies/gptunnel/articles/1124896/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124896</link>
+      <description>По одной только модели у нас за месяц могут набегать десятки миллиардов токенов. Так что за скидку в 5% я готов торговаться долго. А потом открываю Telegram, и мне предлагают Клода за десятую часть прайса Anthropic. Первая мысль — где ж я так плохо торгуюсь? ) За год мне написали около 40 компаний из Китая и больше десятка из России. Некоторые фермы первый тест проходили прекрасно. Куда интереснее было взять тот же ключ через месяц Почём второй месяц?</description>
+      <pubDate>Thu, 24 Dec 2026 19:49:58 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/gptunnel/articles/1124896/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124896</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Obsidian для методолога: разработка образовательных программ, подготовка уроков и аналитика потоков</title>
-      <link>https://habr.com/ru/articles/1124836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124836</link>
-      <description>Я собираю персональные системы в Obsidian на заказ. Obsidian - программа для заметок, которые хранятся на вашем диске в обычных текстовых файлах. Заметки можно связывать ссылками. Плагины позволяют выводить их в виде таблиц и использовать связи в формулах. Например, можно автоматически сопоставить список требований заказчика с задачами проекта и увидеть, для каких требований работы ещё не запланировали. В этот раз я реализовал такую проверку для методолога. Беру для примера методолога на фриланс</description>
-      <pubDate>Thu, 24 Dec 2026 15:18:17 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124836</guid>
+      <title>Прокси не работает?! Или всё‑таки работает?</title>
+      <link>https://habr.com/ru/articles/1124888/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124888</link>
+      <description>Приветствую! Работая над Telegram-ботом, я столкнулся с неожиданной проблемой: на локальной машине всё работает как часы, а после переноса в тестовый контур подключиться к нужному хосту никак не получается. Казалось бы, конфигурация та же — в чём подвох? Пришлось разобраться, что происходит между SOCKS5-клиентом и сервером, изучить сетевые дампы и немного поэкспериментировать с самим протоколом. Под катом — история о том, как я распутывал этот сетевой клубок и в итоге заставил прокси работать. П</description>
+      <pubDate>Thu, 24 Dec 2026 19:31:15 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124888/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124888</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Может ли BDNF, привлекающий нервы к опухоли, влиять на передачу ими митохондрий?</title>
+      <link>https://habr.com/ru/articles/1124886/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124886</link>
+      <description>Я разработчик. Читая статьи о взаимодействии нервной системы и опухолей, я заметил, что в двух исследованиях рака молочной железы авторы подошли к одному и тому же контакту с разных сторон. Одни изучали, почему нервные волокна врастают в опухоль. Другие проследили, что нейроны передают опухолевым клеткам. Меня заинтересовало, продолжает ли сигнал, привлекающий нервные волокна, действовать и после того, как контакт уже возник. Читать далее</description>
+      <pubDate>Thu, 24 Dec 2026 19:12:12 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124886/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124886</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Когда startTransition снижает INP в React, а когда пора уменьшить DOM</title>
+      <link>https://habr.com/ru/articles/1124560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124560</link>
+      <description>Пользователь печатает в поле поиска. На обработку очередного события input уходит 63 мс. Из них 61 мс React тратит на очистку после предыдущего нажатия. Фильтр уже убрал из списка несколько тысяч строк, а React ещё предстоит отсоединить их от своего внутреннего дерева. Такой фрагмент нашёл в трассировке Chrome Теджас Кумар , автор Fluent React . Он часто встречал один и тот же совет без цифр. Чтобы улучшить INP, обновление списка предлагали обернуть в startTransition . Кумар проверил, как измени</description>
+      <pubDate>Thu, 24 Dec 2026 19:07:44 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124560</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>[Перевод] ИИ ускорил разработку, но обострил её главную проблему</title>
+      <link>https://habr.com/ru/companies/otus/articles/1124514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124514</link>
+      <description>ИИ позволяет писать код с такой скоростью, что разработчики уже не успевают осмысливать собственную кодовую базу. При этом технический долг никуда не исчезает — напротив, он может расти быстрее, чем когда-либо. Инженер, перешедший из Shopify в команду Claude Code, на примерах из собственной практики объясняет, почему совершенствования самих моделей недостаточно и как можно сохранить контроль над разработкой, не жертвуя скоростью. Разобраться в проблеме</description>
+      <pubDate>Thu, 24 Dec 2026 19:05:00 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/otus/articles/1124514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124514</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
