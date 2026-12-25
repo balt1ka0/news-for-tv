@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:56:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:05:40 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Трассировка Exception в PerfExpert: закрываем гештальт диагностики ошибок Postgres для 1С</title>
-      <link>https://habr.com/ru/companies/softpoint/articles/1125040/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125040</link>
-      <description>Ежегодно мы сталкиваемся с десятками проектов по оптимизации производительности 1С на PostgreSQL, и если для качественного анализа в мониторинге Perfexpert чего-то не хватает, то всегда дописываем функционал мониторинга. Крайне важным и необходимым элементом в нём являются разные трассировки. В 2023 появились трассы Reads и Duration для тяжёлых и длительных запросов, в этом году - трассировка Idle in transaction с зависшими транзакциями, крайне полезная для 1С:Предприятие. Не хватало последнего </description>
-      <pubDate>Fri, 25 Dec 2026 09:50:42 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/softpoint/articles/1125040/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125040</guid>
+      <title>Сравнительный анализ кроссплатформенных MQTT-библиотек и разработка собственного решения с поддержкой ОС Аврора</title>
+      <link>https://habr.com/ru/articles/1125310/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125310</link>
+      <description>На первый взгляд может показаться, что при таком количестве готовых MQTT-библиотек разрабатывать ещё одну нет особого смысла. Признаюсь, первоначально я и сам так считал. Однако для дальнейшего развития собственного проекта RDBPulse мне было необходимо ещё до отправки сообщения определять полный размер MQTT-пакета, измерять время отклика брокера средствами самого протокола MQTT, получать подробную информацию о результатах публикации и различать отказ брокера и потерю подтверждения при обрыве сое</description>
+      <pubDate>Fri, 25 Dec 2026 16:57:31 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125310/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125310</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Команду языковых агентов научили находить и проверять квантовые алгоритмы</title>
-      <link>https://nplus1.ru/news/2026/12/25/quantum-programs-ai</link>
-      <description>Команду языковых агентов научили находить и проверять квантовые алгоритмы</description>
-      <pubDate>Fri, 25 Dec 2026 09:44:00 +0000</pubDate>
-      <guid>https://nplus1.ru/news/2026/12/25/quantum-programs-ai</guid>
-      <category>N + 1 — главное издание о науке, технике и технологиях</category>
-    </item>
-    <item>
-      <title>Как становятся разработчиками инженерного ПО: история Романа Свинцицкого из компании «Нанософт»</title>
-      <link>https://habr.com/ru/companies/nanosoft/articles/1125028/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125028</link>
-      <description>За привычными действиями в nanoCAD стоит труд разработчиков. Один из них – Роман Свинцицкий. Он пришел в «Нанософт» на практику и начинал с простых задач на C#, а сегодня занимает должность программиста третьей категории, совершенствует графическое ядро и воплощает собственную идею, которую поддержали в компании. Поговорили с ним о профессиональном росте, управлении моделями, частичной загрузке больших чертежей, поиске причин ошибок и умении смотреть на продукт глазами инженера. А еще – о творче</description>
-      <pubDate>Fri, 25 Dec 2026 09:42:10 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/nanosoft/articles/1125028/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125028</guid>
+      <title>Как date-fns попала в ФНС: собираю каталог MCP-серверов для российских сервисов</title>
+      <link>https://habr.com/ru/articles/1125306/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125306</link>
+      <description>До 24 декабря в моём каталоге, в разделе «ФНС», лежал MCP-сервер с документацией date-fns . Это библиотека для работы с датами в JavaScript. К налогам она отношения не имеет, но буквы fns в названии есть, и сборщику этого хватило. Изначально я задумывал простой каталог: взять 158 российских сервисов, от 1С и Ozon до ФССП, и найти для каждого MCP-серверы, то есть программы, через которые Claude, Cursor и другие ИИ-клиенты получают доступ к сервису. Казалось, что хватит поиска по GitHub. В итоге н</description>
+      <pubDate>Fri, 25 Dec 2026 16:49:25 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125306/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125306</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Что получается</title>
-      <link>https://habr.com/ru/articles/1125022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125022</link>
-      <description>Прошлый пост - о своей задумке про персональный бренд сотрудников. Тихо-тихо идём. Что получается: 3 сотрудники написали статьи на habr. Объективный эффект для продвижения компании оценить сложно, но, что я вижу и услышал от сотрудников: 1. один сотрудник получил лид прямо по теме статьи 2. другой сотрудник сказал, что статьи на habr в купе со сторисом в телеге помогли завоевать доверие клиента во время пресейла 3. третий сотрудник - на основе материала Коммерсант написал большую профильную стат</description>
-      <pubDate>Fri, 25 Dec 2026 09:33:36 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125022</guid>
+      <title>Как я изобрел ещё одно колесо, или Порт калькулятора Windows XP на Linux</title>
+      <link>https://habr.com/ru/articles/1125304/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125304</link>
+      <description>Почему я вообще решил что это нужно. Еще в далекие времена привык пользоваться калькулятором Windows XP, и в дальнейшем не хотел от него отказываться. Чем же он хорош? Просто наиболее органичный из всех которые мне встречались — есть всё что нужно (мне) и нет ничего ненужного: — все режимы в прямом доступе, как на ладони: одним кликом можно переключаться между DEC и HEX, между градусами и радианами, без необходимости искать в меню соответствующие пункты. — можно что-то посчитать в Dec с учётом д</description>
+      <pubDate>Fri, 25 Dec 2026 16:42:41 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125304/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125304</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Налоги и взносы в России: полный расчет на 2026 год</title>
-      <link>https://habr.com/ru/articles/1125020/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125020</link>
-      <description>Сколько на самом деле “стоит” сотрудник с окладом 100 000 рублей в месяц и какая часть этих денег уходит государству. В расчете - НДФЛ, страховые взносы, НДС, акцизы, налог на имущество и транспортный налог. Все суммы - для 2026 года, в рублях. Расчет для одного человека без детей и налоговых вычетов. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 09:27:39 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125020/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125020</guid>
+      <title>Когнитивная ловушка или почему вам вероятно не нужна самая лучшая модель</title>
+      <link>https://habr.com/ru/articles/1125300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125300</link>
+      <description>Каждый день выходят статьи о том, какая модель классная: какие дворцы и деревья в стиле Minecraft она собирает, как ведут себя рыбки в аквариуме. И производители каждый раз закатывают часть обучения под эти штуки — чисто подстраиваясь под «бенчмарки». Нужны ли вам победы модели в генерации одноразовых миров на three.js, если вы по своей специфике не сталкиваетесь с 3D-графикой? Другое дело, если вы хотите спроектировать игру и сделать качественные, проработанные модели игроков — для таких задач </description>
+      <pubDate>Fri, 25 Dec 2026 16:07:42 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125300</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Представлен онлайн-проект Quanta — интерактивный учебник по квантовой механике и другим направлениям физики</title>
-      <link>https://habr.com/ru/articles/1125018/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125018</link>
-      <description>В сети доступен бесплатный онлайн-проект Quanta . Это интерактивный учебник по квантовой механике и другим направлениям физики . Учебные материалы представлены в виде наглядных визуализаций и симуляций, с которыми можно экспериментировать. Проект подходит как любителям и начинающим исследователям, так и продвинутым пользователям-учёным. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 09:24:11 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125018/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125018</guid>
+      <title>Blood: системный язык программирования от создателей OpenCode</title>
+      <link>https://habr.com/ru/companies/selectel/articles/1125056/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125056</link>
+      <description>Команда Anomaly, стоящая за ИИ-агентом OpenCode, представила Blood — системный язык программирования общего назначения, компилируемый в нативный код и WebAssembly. Хотя авторы позиционируют его как универсальный инструмент, его архитектура и тулчейн изначально адаптированы под быстрый цикл разработки, в том числе с участием кодинг-агентов. Проект находится в ранней пре-альфе, актуальный релиз на момент написания — 0.0.23. Давайте разбираться. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 16:00:32 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/selectel/articles/1125056/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125056</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Вредоносный SKILL: как навык ИИ-агента становится угрозой</title>
-      <link>https://habr.com/ru/companies/usergate/articles/1125014/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125014</link>
-      <description>Привет, Хабр! На связи команда uFactor и я, Арина Захарова , аудитор кибербезопасности UserGate. Сегодня разберем, как работают скиллы ИИ-агентов и какие угрозы несет их установка. Использование готовых навыков позволяет быстро расширять возможности ИИ-агентов, автоматизировать рутинные операции и подключать новые инструменты без разработки интеграций с нуля. Обратная сторона этого удобства — новая поверхность атаки. Навык устанавливается как расширение, а выполняется с правами агента: читает фа</description>
-      <pubDate>Fri, 25 Dec 2026 09:23:23 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/usergate/articles/1125014/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125014</guid>
+      <title>VPN включён, Gemini не работает, серверы отваливаются. Что происходит в конце 2026 года</title>
+      <link>https://habr.com/ru/articles/1125294/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125294</link>
+      <description>Помните когда использование VPN была просто нажатие одной кнопки? Сейчас ситуация совсем иная, к этой кнопке прилагается дополнительный гемморой который порядком надоел Gemini считает, что вы находитесь в России, хотя IP немецкий. Сервер прекрасно пингуется, но подключиться к нему невозможно. На домашнем интернете всё работает, на мобильном нет. Иногда соединение живёт несколько минут, умирает и через некоторое время самостоятельно воскресает. Особенно интересно наблюдать, как люди с одинаковыми</description>
+      <pubDate>Fri, 25 Dec 2026 15:57:11 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125294/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125294</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Стеклянный потолок вайбкодера: агент пишет код, а упираешься всё равно в себя</title>
-      <link>https://habr.com/ru/articles/1125012/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125012</link>
-      <description>Краулер Google завёл у меня в чате 68 тысяч «посетителей». Боты писали в базу по 100 тысяч мусорных строк в день. А потом кончился диск, и легли Postgres и Redis, хотя docker ps бодро показывал healthy . Большую часть кода этого проекта написали ИИ-агенты. Почти 900 коммитов спустя я понял, где у вайбкодера стеклянный потолок: агент пишет код, а упираешься всё равно в себя. Внутри — реальные поломки, их причины и правила, по которым я теперь работаю с агентами. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 09:18:25 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125012/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125012</guid>
+      <title>Глава 1. Дождь по подписке и списанный корги</title>
+      <link>https://habr.com/ru/articles/1125292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125292</link>
+      <description>В Нью-Брайтоне образца 2114 года даже небо научилось вымогать деньги. Крупные, колючие капли лупили по плечам с таким упорством, будто корпорация «Альбион-Климат» решила вытрясти из Генри Пембертона годовую подписку прямо здесь, посреди переулка. Подошва его левого ботинка прохудилась еще в прошлый вторник и теперь при каждом шаге мерзко чавкала, пуская пузыри в неоновом отражении голографической королевы. Королева висела над набережной на высоте десятого этажа и с бездушной пластиковой улыбкой </description>
+      <pubDate>Fri, 25 Dec 2026 15:49:46 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125292</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Меняю местами bash и edit в OpenCode. В одном запросе DeepSeek берёт из кеша на 11 008 токенов меньше</title>
-      <link>https://habr.com/ru/articles/1125016/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125016</link>
-      <description>При повторном прогоне сессии OpenCode меняю местами bash и edit в восьмом запросе. На входе у DeepSeek всё те же 15 429 токенов, но из кеша он берёт всего 2 176 вместо 13 184. В девятом запросе оставляю edit на первом месте. И тут число токенов из кеша снова совпадает с контрольным значением. В исходной сессии порядок инструментов ни разу не менялся. Перестановку делает мой скрипт. В другом варианте он добавляет в системный промпт строку с датой. Покажу, как по двум счётчикам из соседних ответов</description>
-      <pubDate>Fri, 25 Dec 2026 09:16:39 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125016/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125016</guid>
+      <title>Diagnorium: открытая утилита для диагностики Windows на Go</title>
+      <link>https://habr.com/ru/articles/1125290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125290</link>
+      <description>Когда компьютер начинает тормозить, пользователь обычно открывает диспетчер задач. Там видно, сколько памяти занято и насколько загружен процессор. Но дальше возникает вопрос: нормально ли это и что с этим делать? Можно открыть журналы событий Windows, изучить оборудование в AIDA64 или HWiNFO. Для специалиста это привычные инструменты, но человеку без технической подготовки бывает сложно интерпретировать полученные данные. Я решил сделать программу, которая решает немного другую задачу: собирает</description>
+      <pubDate>Fri, 25 Dec 2026 15:48:19 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125290</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Три модели, один прогноз: почему спор о курсе рубля — на самом деле спор о качестве данных</title>
-      <link>https://habr.com/ru/companies/finam_broker/articles/1124994/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124994</link>
-      <description>В 2026 году нефть была выше $110, а рубль к концу года слабее, чем в начале. Разбираем не «какой будет курс», а как вообще устроен прогноз рубля после отказа от биржевых торгов: что измеряет официальный курс, как проверить его через юань, чем отличаются три класса моделей и почему три разные модели дают почти одинаковую траекторию. Плюс поведенческая модель на тональности Банка России — и честный разбор того, чего в таких расчётах обычно не хватает. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 09:15:58 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/finam_broker/articles/1124994/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124994</guid>
+      <title>Obsidian для преподавателя: как подбирать задания по истории ученика</title>
+      <link>https://habr.com/ru/articles/1125118/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125118</link>
+      <description>У частного преподавателя математики за один день может быть несколько занятий по логарифмам. Одному ученику ещё предстоит объяснить свойства логарифмов, другому надо дать похожие уравнения, а третьему - повторить задачу, в которой он ошибся неделю назад. Перед каждым уроком преподавателю приходится вспоминать, на чём остановились с конкретным учеником. Часть информации лежит в конспекте прошлого занятия, часть - в переписке с фотографиями домашних работ. И даже если преподаватель ведёт общий бан</description>
+      <pubDate>Fri, 25 Dec 2026 15:45:08 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125118/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125118</guid>
       <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>16,000 whales have found an unexpected feeding paradise in the Arctic</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261215225731.htm</link>
+      <description>Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.</description>
+      <pubDate>Fri, 25 Dec 2026 15:33:18 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/12/261215225731.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
     </item>
   </channel>
 </rss>
