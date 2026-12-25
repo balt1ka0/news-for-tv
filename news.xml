@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:11:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:56:10 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Релиз Darktable 5.8 — открытого графического редактора для обработки фотографий в формате RAW</title>
-      <link>https://habr.com/ru/articles/1124488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124488</link>
-      <description>Состоялся релиз Darktable 5.8. Это открытый мультиплатформенный графический редактор для обработки фотографий в RAW. Сборки проекта доступны для Linux, Windows и macOS. Исходный код проекта написан на языках C и Lua и опубликован на GitHub под лицензией GNU General Public License v3.0. Релиз Darktable 5.0.0 произошёл в декабре 2024 года. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 02:05:42 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124488</guid>
+      <title>Трассировка Exception в PerfExpert: закрываем гештальт диагностики ошибок Postgres для 1С</title>
+      <link>https://habr.com/ru/companies/softpoint/articles/1125040/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125040</link>
+      <description>Ежегодно мы сталкиваемся с десятками проектов по оптимизации производительности 1С на PostgreSQL, и если для качественного анализа в мониторинге Perfexpert чего-то не хватает, то всегда дописываем функционал мониторинга. Крайне важным и необходимым элементом в нём являются разные трассировки. В 2023 появились трассы Reads и Duration для тяжёлых и длительных запросов, в этом году - трассировка Idle in transaction с зависшими транзакциями, крайне полезная для 1С:Предприятие. Не хватало последнего </description>
+      <pubDate>Fri, 25 Dec 2026 09:50:42 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/softpoint/articles/1125040/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125040</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Жмите «Следующий ход»</title>
-      <link>https://habr.com/ru/articles/1124932/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124932</link>
-      <description>Вот и Новый год скоро. Давайте отвлечёмся от мрачных прогнозов и посмотрим на себя сверху. Играли в «Цивилизацию» Сида Мейера? Начинаете с нескольких юнитов на карте, основываете первое поселение, добываете ресурсы, а узлы дерева технологий, начиная с земледелия и гончарного дела, становятся доступными сами. Подразумевается, что так же устроен и реальный мир: всё развивается само собой, было бы достаточно мозгов и прямых рук. Исследуете карту, открываете клетки с ресурсами, копите знания, жмёте </description>
-      <pubDate>Fri, 25 Dec 2026 02:05:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124932/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124932</guid>
+      <title>Команду языковых агентов научили находить и проверять квантовые алгоритмы</title>
+      <link>https://nplus1.ru/news/2026/12/25/quantum-programs-ai</link>
+      <description>Команду языковых агентов научили находить и проверять квантовые алгоритмы</description>
+      <pubDate>Fri, 25 Dec 2026 09:44:00 +0000</pubDate>
+      <guid>https://nplus1.ru/news/2026/12/25/quantum-programs-ai</guid>
+      <category>N + 1 — главное издание о науке, технике и технологиях</category>
+    </item>
+    <item>
+      <title>Как становятся разработчиками инженерного ПО: история Романа Свинцицкого из компании «Нанософт»</title>
+      <link>https://habr.com/ru/companies/nanosoft/articles/1125028/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125028</link>
+      <description>За привычными действиями в nanoCAD стоит труд разработчиков. Один из них – Роман Свинцицкий. Он пришел в «Нанософт» на практику и начинал с простых задач на C#, а сегодня занимает должность программиста третьей категории, совершенствует графическое ядро и воплощает собственную идею, которую поддержали в компании. Поговорили с ним о профессиональном росте, управлении моделями, частичной загрузке больших чертежей, поиске причин ошибок и умении смотреть на продукт глазами инженера. А еще – о творче</description>
+      <pubDate>Fri, 25 Dec 2026 09:42:10 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/nanosoft/articles/1125028/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125028</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Глобальное решение покоординатно монотонных систем нелинейных уравнений</title>
-      <link>https://habr.com/ru/articles/1124924/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124924</link>
-      <description>В работе предлагается алгоритм для нахождения всех корней системы из трех нелинейных алгебраических уравнений с тремя неизвестными , левые части которой являются монотонными по каждой переменной. Алгоритм основан на решении на каждой итерации систем из двух уравнений с двумя неизвестными с дальнейшим выбором определенного по порядку корня среди найденных. Таким образом, итерационный процесс распадается на нити, выполняемые независимо друг от друга. Читать далее</description>
-      <pubDate>Thu, 24 Dec 2026 23:51:53 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124924/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124924</guid>
+      <title>Что получается</title>
+      <link>https://habr.com/ru/articles/1125022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125022</link>
+      <description>Прошлый пост - о своей задумке про персональный бренд сотрудников. Тихо-тихо идём. Что получается: 3 сотрудники написали статьи на habr. Объективный эффект для продвижения компании оценить сложно, но, что я вижу и услышал от сотрудников: 1. один сотрудник получил лид прямо по теме статьи 2. другой сотрудник сказал, что статьи на habr в купе со сторисом в телеге помогли завоевать доверие клиента во время пресейла 3. третий сотрудник - на основе материала Коммерсант написал большую профильную стат</description>
+      <pubDate>Fri, 25 Dec 2026 09:33:36 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125022</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как переезд в Америку может обойтись ещё в $700: история одного АЛМАГ+</title>
-      <link>https://habr.com/ru/articles/1124922/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124922</link>
-      <description>Когда собирался в Америку, среди прочих вещей взял с собой АЛМАГ+. Покупал его не для коллекции и не для того, чтобы любоваться им на полке. У меня периодически болела спина, аппарат помогал справляться с этой проблемой, поэтому решил, что и в новой жизни он пригодится. Наивный подход, как выяснилось. В США в розетке 120 В и 60 Гц, а мой европейский АЛМАГ+ рассчитан на 230 В и 50 Гц. Я написал производителю и спросил, можно ли решить вопрос с помощью адаптации или внешнего преобразователя. Читат</description>
-      <pubDate>Thu, 24 Dec 2026 23:45:18 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124922/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124922</guid>
+      <title>Налоги и взносы в России: полный расчет на 2026 год</title>
+      <link>https://habr.com/ru/articles/1125020/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125020</link>
+      <description>Сколько на самом деле “стоит” сотрудник с окладом 100 000 рублей в месяц и какая часть этих денег уходит государству. В расчете - НДФЛ, страховые взносы, НДС, акцизы, налог на имущество и транспортный налог. Все суммы - для 2026 года, в рублях. Расчет для одного человека без детей и налоговых вычетов. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 09:27:39 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125020/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125020</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Предновогодний предрелиз: Eel, упрощённый питон для BEAM</title>
-      <link>https://habr.com/ru/articles/1124400/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124400</link>
-      <description>На эту тему я раньше уже писал. Но то были только первые попытки, а сейчас уже получилось нечто более цельное. Eel - это подмножество питона. Хотя, нестрогое - поэтому я и написал, что это упрощённый питон. Из питона убраны все мутирующие операции, классы, оператор with. Есть одно добавление - добавлен паттерн-матчинг через = 1 = x {Name: name} = info Но Eel не задумывается как язык общего назначения. Задумывается объединить CPython и BEAM в единый дистрибутив, по примеру того, как это сделано в</description>
-      <pubDate>Thu, 24 Dec 2026 23:35:31 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124400/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124400</guid>
+      <title>Представлен онлайн-проект Quanta — интерактивный учебник по квантовой механике и другим направлениям физики</title>
+      <link>https://habr.com/ru/articles/1125018/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125018</link>
+      <description>В сети доступен бесплатный онлайн-проект Quanta . Это интерактивный учебник по квантовой механике и другим направлениям физики . Учебные материалы представлены в виде наглядных визуализаций и симуляций, с которыми можно экспериментировать. Проект подходит как любителям и начинающим исследователям, так и продвинутым пользователям-учёным. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 09:24:11 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125018/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125018</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
-      <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
-      <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</description>
-      <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>На какой стадии зрелости ваша компания закончила 2026 год? Новогодний тест</title>
-      <link>https://habr.com/ru/articles/1124918/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124918</link>
-      <description>Коллеги, наверняка у многих из вас в этом году руководство инициировало внедрение искусственного интеллекта. Любопытно узнать, чем всё закончится? Хотя я практически уверен, что большинству из вас хватило пяти секунд, чтобы предсказать судьбу подобных инициатив. :-) А теперь, в конце декабря, уже можно сверить прогноз с реальностью. Узнать свою компанию</description>
-      <pubDate>Thu, 24 Dec 2026 21:45:06 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124918/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124918</guid>
+      <title>Вредоносный SKILL: как навык ИИ-агента становится угрозой</title>
+      <link>https://habr.com/ru/companies/usergate/articles/1125014/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125014</link>
+      <description>Привет, Хабр! На связи команда uFactor и я, Арина Захарова , аудитор кибербезопасности UserGate. Сегодня разберем, как работают скиллы ИИ-агентов и какие угрозы несет их установка. Использование готовых навыков позволяет быстро расширять возможности ИИ-агентов, автоматизировать рутинные операции и подключать новые инструменты без разработки интеграций с нуля. Обратная сторона этого удобства — новая поверхность атаки. Навык устанавливается как расширение, а выполняется с правами агента: читает фа</description>
+      <pubDate>Fri, 25 Dec 2026 09:23:23 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/usergate/articles/1125014/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125014</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как мы с ИИ программу делали: USB‑логгер для мультиметра UNI‑T UT61E+</title>
-      <link>https://habr.com/ru/articles/1124904/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124904</link>
-      <description>Мультиметр UNI-T UT61E+ умеет отдавать показания по USB — в нём распаян HID-адаптер (в разных ревизиях это чип WCH CH9329 или Silicon Labs CP2110). Родной софт от UNI-T при этом... скажем мягко, не вдохновляет. Задача была простая: создание таблицы записей замеров с возможностью добавления комментариев, и чтобы всё это сохранялось и экспортировалось. А делали мы её вдвоём — я и ИИ-ассистент. Читать далее</description>
-      <pubDate>Thu, 24 Dec 2026 21:23:43 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124904/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124904</guid>
+      <title>Стеклянный потолок вайбкодера: агент пишет код, а упираешься всё равно в себя</title>
+      <link>https://habr.com/ru/articles/1125012/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125012</link>
+      <description>Краулер Google завёл у меня в чате 68 тысяч «посетителей». Боты писали в базу по 100 тысяч мусорных строк в день. А потом кончился диск, и легли Postgres и Redis, хотя docker ps бодро показывал healthy . Большую часть кода этого проекта написали ИИ-агенты. Почти 900 коммитов спустя я понял, где у вайбкодера стеклянный потолок: агент пишет код, а упираешься всё равно в себя. Внутри — реальные поломки, их причины и правила, по которым я теперь работаю с агентами. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 09:18:25 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125012/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125012</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня</title>
-      <link>https://habr.com/ru/articles/1124902/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124902</link>
-      <description>В ноябре 2026 года «Вояджер-1» преодолел исторический рубеж: аппарат удалился от Земли на 25,9 миллиарда километров — ровно на один световой день . Радиосигнал, летящий со скоростью света, добирается до зонда больше 24 часов. Столько же времени уходит на то, чтобы услышать ответ. Представьте себе администрирование продакшн-сервера, где: • пинг до консоли составляет 48 часов ; • объём всей оперативной памяти на борту — около 69 килобайт (в десятки тысяч раз меньше, чем весит одна фотография на см</description>
-      <pubDate>Thu, 24 Dec 2026 21:00:07 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124902/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124902</guid>
+      <title>Меняю местами bash и edit в OpenCode. В одном запросе DeepSeek берёт из кеша на 11 008 токенов меньше</title>
+      <link>https://habr.com/ru/articles/1125016/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125016</link>
+      <description>При повторном прогоне сессии OpenCode меняю местами bash и edit в восьмом запросе. На входе у DeepSeek всё те же 15 429 токенов, но из кеша он берёт всего 2 176 вместо 13 184. В девятом запросе оставляю edit на первом месте. И тут число токенов из кеша снова совпадает с контрольным значением. В исходной сессии порядок инструментов ни разу не менялся. Перестановку делает мой скрипт. В другом варианте он добавляет в системный промпт строку с датой. Покажу, как по двум счётчикам из соседних ответов</description>
+      <pubDate>Fri, 25 Dec 2026 09:16:39 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125016/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125016</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Один неудачный день: что общего у самых дорогих киберинцидентов?</title>
-      <link>https://habr.com/ru/articles/1124912/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124912</link>
-      <description>Продолжаю перед праздниками читать любопытную аналитику. В прошлый раз была “Новая-ИБ повестка” (ссылка на мою публикацию ), а в этот раз - делюсь обзором на отчёт Cyentia Institute — IRIS Xtreme 2026 . Авторы взяли 5% самых дорогих киберинцидентов за последние пять лет (136 событий и $26,4 млрд задокументированных убытков) и разобрались, кто страдает, от чего и во сколько это обходится. Ниже — несколько выводов и мыслей на их основе. Сразу пара оговорок. «Экстремальным» в отчёте считается инцид</description>
-      <pubDate>Thu, 24 Dec 2026 20:56:25 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124912/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124912</guid>
+      <title>Три модели, один прогноз: почему спор о курсе рубля — на самом деле спор о качестве данных</title>
+      <link>https://habr.com/ru/companies/finam_broker/articles/1124994/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124994</link>
+      <description>В 2026 году нефть была выше $110, а рубль к концу года слабее, чем в начале. Разбираем не «какой будет курс», а как вообще устроен прогноз рубля после отказа от биржевых торгов: что измеряет официальный курс, как проверить его через юань, чем отличаются три класса моделей и почему три разные модели дают почти одинаковую траекторию. Плюс поведенческая модель на тональности Банка России — и честный разбор того, чего в таких расчётах обычно не хватает. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 09:15:58 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/finam_broker/articles/1124994/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124994</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
