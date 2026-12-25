@@ -5,19 +5,67 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:50:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:11:37 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Релиз Darktable 5.8 — открытого графического редактора для обработки фотографий в формате RAW</title>
+      <link>https://habr.com/ru/articles/1124488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124488</link>
+      <description>Состоялся релиз Darktable 5.8. Это открытый мультиплатформенный графический редактор для обработки фотографий в RAW. Сборки проекта доступны для Linux, Windows и macOS. Исходный код проекта написан на языках C и Lua и опубликован на GitHub под лицензией GNU General Public License v3.0. Релиз Darktable 5.0.0 произошёл в декабре 2024 года. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 02:05:42 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124488</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Жмите «Следующий ход»</title>
+      <link>https://habr.com/ru/articles/1124932/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124932</link>
+      <description>Вот и Новый год скоро. Давайте отвлечёмся от мрачных прогнозов и посмотрим на себя сверху. Играли в «Цивилизацию» Сида Мейера? Начинаете с нескольких юнитов на карте, основываете первое поселение, добываете ресурсы, а узлы дерева технологий, начиная с земледелия и гончарного дела, становятся доступными сами. Подразумевается, что так же устроен и реальный мир: всё развивается само собой, было бы достаточно мозгов и прямых рук. Исследуете карту, открываете клетки с ресурсами, копите знания, жмёте </description>
+      <pubDate>Fri, 25 Dec 2026 02:05:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124932/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124932</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Глобальное решение покоординатно монотонных систем нелинейных уравнений</title>
+      <link>https://habr.com/ru/articles/1124924/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124924</link>
+      <description>В работе предлагается алгоритм для нахождения всех корней системы из трех нелинейных алгебраических уравнений с тремя неизвестными , левые части которой являются монотонными по каждой переменной. Алгоритм основан на решении на каждой итерации систем из двух уравнений с двумя неизвестными с дальнейшим выбором определенного по порядку корня среди найденных. Таким образом, итерационный процесс распадается на нити, выполняемые независимо друг от друга. Читать далее</description>
+      <pubDate>Thu, 24 Dec 2026 23:51:53 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124924/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124924</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Как переезд в Америку может обойтись ещё в $700: история одного АЛМАГ+</title>
+      <link>https://habr.com/ru/articles/1124922/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124922</link>
+      <description>Когда собирался в Америку, среди прочих вещей взял с собой АЛМАГ+. Покупал его не для коллекции и не для того, чтобы любоваться им на полке. У меня периодически болела спина, аппарат помогал справляться с этой проблемой, поэтому решил, что и в новой жизни он пригодится. Наивный подход, как выяснилось. В США в розетке 120 В и 60 Гц, а мой европейский АЛМАГ+ рассчитан на 230 В и 50 Гц. Я написал производителю и спросил, можно ли решить вопрос с помощью адаптации или внешнего преобразователя. Читат</description>
+      <pubDate>Thu, 24 Dec 2026 23:45:18 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124922/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124922</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Предновогодний предрелиз: Eel, упрощённый питон для BEAM</title>
+      <link>https://habr.com/ru/articles/1124400/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124400</link>
+      <description>На эту тему я раньше уже писал. Но то были только первые попытки, а сейчас уже получилось нечто более цельное. Eel - это подмножество питона. Хотя, нестрогое - поэтому я и написал, что это упрощённый питон. Из питона убраны все мутирующие операции, классы, оператор with. Есть одно добавление - добавлен паттерн-матчинг через = 1 = x {Name: name} = info Но Eel не задумывается как язык общего назначения. Задумывается объединить CPython и BEAM в единый дистрибутив, по примеру того, как это сделано в</description>
+      <pubDate>Thu, 24 Dec 2026 23:35:31 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124400/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124400</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
+      <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
+      <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</description>
+      <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
       <title>На какой стадии зрелости ваша компания закончила 2026 год? Новогодний тест</title>
       <link>https://habr.com/ru/articles/1124918/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124918</link>
-      <description>Коллеги, наверняка у многих из вас в этом году руководство инициировало внедрение искусственного интеллекта. Любопытно узнать, чем всё закончится? Хотя я практически уверен, что большинству из вас хватило пяти секунд, чтобы предсказать судьбу подобных инициатив. :) А теперь, в конце декабря, уже можно сверить прогноз с реальностью. Узнать свою компанию</description>
+      <description>Коллеги, наверняка у многих из вас в этом году руководство инициировало внедрение искусственного интеллекта. Любопытно узнать, чем всё закончится? Хотя я практически уверен, что большинству из вас хватило пяти секунд, чтобы предсказать судьбу подобных инициатив. :-) А теперь, в конце декабря, уже можно сверить прогноз с реальностью. Узнать свою компанию</description>
       <pubDate>Thu, 24 Dec 2026 21:45:06 +0000</pubDate>
       <guid>https://habr.com/ru/articles/1124918/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124918</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как мы с ИИ программу делали: USB-логгер для мультиметра UNI-T UT61E+</title>
+      <title>Как мы с ИИ программу делали: USB‑логгер для мультиметра UNI‑T UT61E+</title>
       <link>https://habr.com/ru/articles/1124904/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124904</link>
       <description>Мультиметр UNI-T UT61E+ умеет отдавать показания по USB — в нём распаян HID-адаптер (в разных ревизиях это чип WCH CH9329 или Silicon Labs CP2110). Родной софт от UNI-T при этом... скажем мягко, не вдохновляет. Задача была простая: создание таблицы записей замеров с возможностью добавления комментариев, и чтобы всё это сохранялось и экспортировалось. А делали мы её вдвоём — я и ИИ-ассистент. Читать далее</description>
       <pubDate>Thu, 24 Dec 2026 21:23:43 +0000</pubDate>
@@ -27,7 +75,7 @@
     <item>
       <title>Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня</title>
       <link>https://habr.com/ru/articles/1124902/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124902</link>
-      <description>В ноябре 2026 года «Вояджер-1» преодолел исторический рубеж: аппарат удалился от Земли на 25,9 миллиарда километров — ровно на один световой день . Радиосигнал, летящий со скоростью света, добирается до зонда больше 24 часов. Столько же времени уходит на то, чтобы услышать ответ. Представьте себе администрирование продакшн-сервера, где: пинг до консоли составляет 48 часов ; объём всей оперативной памяти на борту — около 69 килобайт (в десятки тысяч раз меньше, чем весит одна фотография на смартф</description>
+      <description>В ноябре 2026 года «Вояджер-1» преодолел исторический рубеж: аппарат удалился от Земли на 25,9 миллиарда километров — ровно на один световой день . Радиосигнал, летящий со скоростью света, добирается до зонда больше 24 часов. Столько же времени уходит на то, чтобы услышать ответ. Представьте себе администрирование продакшн-сервера, где: • пинг до консоли составляет 48 часов ; • объём всей оперативной памяти на борту — около 69 килобайт (в десятки тысяч раз меньше, чем весит одна фотография на см</description>
       <pubDate>Thu, 24 Dec 2026 21:00:07 +0000</pubDate>
       <guid>https://habr.com/ru/articles/1124902/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124902</guid>
       <category>Все публикации подряд на Хабре</category>
@@ -38,54 +86,6 @@
       <description>Продолжаю перед праздниками читать любопытную аналитику. В прошлый раз была “Новая-ИБ повестка” (ссылка на мою публикацию ), а в этот раз - делюсь обзором на отчёт Cyentia Institute — IRIS Xtreme 2026 . Авторы взяли 5% самых дорогих киберинцидентов за последние пять лет (136 событий и $26,4 млрд задокументированных убытков) и разобрались, кто страдает, от чего и во сколько это обходится. Ниже — несколько выводов и мыслей на их основе. Сразу пара оговорок. «Экстремальным» в отчёте считается инцид</description>
       <pubDate>Thu, 24 Dec 2026 20:56:25 +0000</pubDate>
       <guid>https://habr.com/ru/articles/1124912/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124912</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Свой драйвер libfprint для сканера Suprema: от трассировки USB до экрана блокировки KDE</title>
-      <link>https://habr.com/ru/articles/1124908/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124908</link>
-      <description>Утром шёл по институту и заглянул в коробку, куда из соображений экологии выбрасывают электронный мусор. Там лежали два USB-сканера отпечатков Suprema «Fingerprint Scanner (Ver.02)», 16d1:0406, под местным брендом SYNEL. Давно хотел поиграться с такими, да покупать было лень — а тут случай выпал. Вот только в моей Kubuntu libfprint этот сканер не знает, а вендорский SDK для fprintd не годится. Хотелось прикладывать палец вместо пароля в sudo , polkit и на экране блокировки KDE Plasma. В итоге по</description>
-      <pubDate>Thu, 24 Dec 2026 20:45:56 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124908/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124908</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Нам предлагают токены Claude со скидкой 90%. На чём зарабатывают китайские фермы?</title>
-      <link>https://habr.com/ru/companies/gptunnel/articles/1124896/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124896</link>
-      <description>По одной только модели у нас за месяц могут набегать десятки миллиардов токенов. Так что за скидку в 5% я готов торговаться долго. А потом открываю Telegram, и мне предлагают Клода за десятую часть прайса Anthropic. Первая мысль — где ж я так плохо торгуюсь? ) За год мне написали около 40 компаний из Китая и больше десятка из России. Некоторые фермы первый тест проходили прекрасно. Куда интереснее было взять тот же ключ через месяц Почём второй месяц?</description>
-      <pubDate>Thu, 24 Dec 2026 19:49:58 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/gptunnel/articles/1124896/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124896</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Прокси не работает?! Или всё‑таки работает?</title>
-      <link>https://habr.com/ru/articles/1124888/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124888</link>
-      <description>Приветствую! Работая над Telegram-ботом, я столкнулся с неожиданной проблемой: на локальной машине всё работает как часы, а после переноса в тестовый контур подключиться к нужному хосту никак не получается. Казалось бы, конфигурация та же — в чём подвох? Пришлось разобраться, что происходит между SOCKS5-клиентом и сервером, изучить сетевые дампы и немного поэкспериментировать с самим протоколом. Под катом — история о том, как я распутывал этот сетевой клубок и в итоге заставил прокси работать. П</description>
-      <pubDate>Thu, 24 Dec 2026 19:31:15 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124888/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124888</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Может ли BDNF, привлекающий нервы к опухоли, влиять на передачу ими митохондрий?</title>
-      <link>https://habr.com/ru/articles/1124886/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124886</link>
-      <description>Я разработчик. Читая статьи о взаимодействии нервной системы и опухолей, я заметил, что в двух исследованиях рака молочной железы авторы подошли к одному и тому же контакту с разных сторон. Одни изучали, почему нервные волокна врастают в опухоль. Другие проследили, что нейроны передают опухолевым клеткам. Меня заинтересовало, продолжает ли сигнал, привлекающий нервные волокна, действовать и после того, как контакт уже возник. Читать далее</description>
-      <pubDate>Thu, 24 Dec 2026 19:12:12 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124886/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124886</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Когда startTransition снижает INP в React, а когда пора уменьшить DOM</title>
-      <link>https://habr.com/ru/articles/1124560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124560</link>
-      <description>Пользователь печатает в поле поиска. На обработку очередного события input уходит 63 мс. Из них 61 мс React тратит на очистку после предыдущего нажатия. Фильтр уже убрал из списка несколько тысяч строк, а React ещё предстоит отсоединить их от своего внутреннего дерева. Такой фрагмент нашёл в трассировке Chrome Теджас Кумар , автор Fluent React . Он часто встречал один и тот же совет без цифр. Чтобы улучшить INP, обновление списка предлагали обернуть в startTransition . Кумар проверил, как измени</description>
-      <pubDate>Thu, 24 Dec 2026 19:07:44 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124560</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>[Перевод] ИИ ускорил разработку, но обострил её главную проблему</title>
-      <link>https://habr.com/ru/companies/otus/articles/1124514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124514</link>
-      <description>ИИ позволяет писать код с такой скоростью, что разработчики уже не успевают осмысливать собственную кодовую базу. При этом технический долг никуда не исчезает — напротив, он может расти быстрее, чем когда-либо. Инженер, перешедший из Shopify в команду Claude Code, на примерах из собственной практики объясняет, почему совершенствования самих моделей недостаточно и как можно сохранить контроль над разработкой, не жертвуя скоростью. Разобраться в проблеме</description>
-      <pubDate>Thu, 24 Dec 2026 19:05:00 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/otus/articles/1124514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124514</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
