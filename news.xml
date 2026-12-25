@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:05:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:31:22 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Сравнительный анализ кроссплатформенных MQTT-библиотек и разработка собственного решения с поддержкой ОС Аврора</title>
-      <link>https://habr.com/ru/articles/1125310/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125310</link>
-      <description>На первый взгляд может показаться, что при таком количестве готовых MQTT-библиотек разрабатывать ещё одну нет особого смысла. Признаюсь, первоначально я и сам так считал. Однако для дальнейшего развития собственного проекта RDBPulse мне было необходимо ещё до отправки сообщения определять полный размер MQTT-пакета, измерять время отклика брокера средствами самого протокола MQTT, получать подробную информацию о результатах публикации и различать отказ брокера и потерю подтверждения при обрыве сое</description>
-      <pubDate>Fri, 25 Dec 2026 16:57:31 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125310/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125310</guid>
+      <title>Запускаем Qwen4-35B-A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с</title>
+      <link>https://habr.com/ru/articles/1125384/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125384</link>
+      <description>В прошлой статье я подробно описал запуск модели ИИ Muse Glimmer 1.5 на Tesla V100 c помощью NInfer‑all . Теперь я поделюсь способом запуска открытой модели ИИ Qwen4‑35B‑A3B от Alibaba на этом же движке. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 22:24:44 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125384/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125384</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как date-fns попала в ФНС: собираю каталог MCP-серверов для российских сервисов</title>
-      <link>https://habr.com/ru/articles/1125306/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125306</link>
-      <description>До 24 декабря в моём каталоге, в разделе «ФНС», лежал MCP-сервер с документацией date-fns . Это библиотека для работы с датами в JavaScript. К налогам она отношения не имеет, но буквы fns в названии есть, и сборщику этого хватило. Изначально я задумывал простой каталог: взять 158 российских сервисов, от 1С и Ozon до ФССП, и найти для каждого MCP-серверы, то есть программы, через которые Claude, Cursor и другие ИИ-клиенты получают доступ к сервису. Казалось, что хватит поиска по GitHub. В итоге н</description>
-      <pubDate>Fri, 25 Dec 2026 16:49:25 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125306/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125306</guid>
+      <title>Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок</title>
+      <link>https://habr.com/ru/articles/1125372/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125372</link>
+      <description>Как-то я задался простым вопросом: а зачем платить облакам за их дорогие ноды, если можно не платить? Например для нагрузок, которым нужны дорогие ноды: с большим количеством CPU/RAM или ноды с GPU. В статье расскажу, как я всё-таки этого добился и что для этого нужно сделать. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 20:41:23 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125372/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125372</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как я изобрел ещё одно колесо, или Порт калькулятора Windows XP на Linux</title>
-      <link>https://habr.com/ru/articles/1125304/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125304</link>
-      <description>Почему я вообще решил что это нужно. Еще в далекие времена привык пользоваться калькулятором Windows XP, и в дальнейшем не хотел от него отказываться. Чем же он хорош? Просто наиболее органичный из всех которые мне встречались — есть всё что нужно (мне) и нет ничего ненужного: — все режимы в прямом доступе, как на ладони: одним кликом можно переключаться между DEC и HEX, между градусами и радианами, без необходимости искать в меню соответствующие пункты. — можно что-то посчитать в Dec с учётом д</description>
-      <pubDate>Fri, 25 Dec 2026 16:42:41 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125304/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125304</guid>
+      <title>Маршрутизатор, который сам чинит сеть: как я встроил ИИ-агента в свой продукт и написал для него свой харнес</title>
+      <link>https://habr.com/ru/articles/1125370/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125370</link>
+      <description>Сначала поржать: отчёт агента о его первом рабочем дне . 126 обращений, пять языков. Пишешь ему «сайт открывается через раз» — и он идёт разбираться. Сам лезет в настройки, читает логи, гоняет проверки, находит причину и чинит. А потом ещё перепроверяет, что починил. Работает это на телефоне, на компьютере и на роутере, которым рулят с компьютера. Модель можно принести свою. BYOK, Bring Your Own Key: берёте ключ Google Gemini или любого сервиса с API формата OpenAI, вставляете — и агент работает</description>
+      <pubDate>Fri, 25 Dec 2026 20:38:28 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125370/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125370</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Когнитивная ловушка или почему вам вероятно не нужна самая лучшая модель</title>
-      <link>https://habr.com/ru/articles/1125300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125300</link>
-      <description>Каждый день выходят статьи о том, какая модель классная: какие дворцы и деревья в стиле Minecraft она собирает, как ведут себя рыбки в аквариуме. И производители каждый раз закатывают часть обучения под эти штуки — чисто подстраиваясь под «бенчмарки». Нужны ли вам победы модели в генерации одноразовых миров на three.js, если вы по своей специфике не сталкиваетесь с 3D-графикой? Другое дело, если вы хотите спроектировать игру и сделать качественные, проработанные модели игроков — для таких задач </description>
-      <pubDate>Fri, 25 Dec 2026 16:07:42 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125300</guid>
+      <title>Список MCP серверов для подключения к Claude / ChatGPT</title>
+      <link>https://habr.com/ru/articles/1125366/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125366</link>
+      <description>На Reddit наткнулся на интересный пост сооснователя ApyHub, который поделился подборкой из 25 MCP-интеграций, используемых им в повседневной работе. Напомню, MCP (Model Context Protocol) - протокол, позволяющий ИИ взаимодействовать с внешними сервисами, получать данные и выполнять действия в них. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 20:19:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125366/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125366</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Blood: системный язык программирования от создателей OpenCode</title>
-      <link>https://habr.com/ru/companies/selectel/articles/1125056/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125056</link>
-      <description>Команда Anomaly, стоящая за ИИ-агентом OpenCode, представила Blood — системный язык программирования общего назначения, компилируемый в нативный код и WebAssembly. Хотя авторы позиционируют его как универсальный инструмент, его архитектура и тулчейн изначально адаптированы под быстрый цикл разработки, в том числе с участием кодинг-агентов. Проект находится в ранней пре-альфе, актуальный релиз на момент написания — 0.0.23. Давайте разбираться. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 16:00:32 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/selectel/articles/1125056/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125056</guid>
+      <title>SpaceWeb (ГК «Рунити») сообщила о попытке внешней атаки на почтовый хостинг</title>
+      <link>https://habr.com/ru/articles/1125360/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125360</link>
+      <description>Компания SpaceWeb (ГК «Рунити») сообщила о попытке внешней атаки на почтовый хостинг. Хакеры получили доступ к хешам паролей пользователей. По данным компании, инцидент удалось оперативно локализовать, персональные и платёжные данные клиентов не пострадали. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 19:23:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125360/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125360</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>VPN включён, Gemini не работает, серверы отваливаются. Что происходит в конце 2026 года</title>
-      <link>https://habr.com/ru/articles/1125294/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125294</link>
-      <description>Помните когда использование VPN была просто нажатие одной кнопки? Сейчас ситуация совсем иная, к этой кнопке прилагается дополнительный гемморой который порядком надоел Gemini считает, что вы находитесь в России, хотя IP немецкий. Сервер прекрасно пингуется, но подключиться к нему невозможно. На домашнем интернете всё работает, на мобильном нет. Иногда соединение живёт несколько минут, умирает и через некоторое время самостоятельно воскресает. Особенно интересно наблюдать, как люди с одинаковыми</description>
-      <pubDate>Fri, 25 Dec 2026 15:57:11 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125294/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125294</guid>
+      <title>Алеметрия. От исследования интерпретаций ИИ к контролю обоснованности выводов</title>
+      <link>https://habr.com/ru/articles/1125356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125356</link>
+      <description>В мае я уже рассказывала на Хабре о своих исследованиях интерпретационного поведения больших языковых моделей. Тогда меня интересовало, насколько устойчивы их ответы при изменении формулировки вопроса, в каких случаях совпадение ответов можно считать содержательным согласием и как отличить выполненную исследовательскую процедуру от её убедительной имитации. За прошедшие месяцы исследование существенно изменилось. От изучения интерпретаций нескольких моделей я пришла к более общей методологическо</description>
+      <pubDate>Fri, 25 Dec 2026 19:09:23 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125356</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Глава 1. Дождь по подписке и списанный корги</title>
-      <link>https://habr.com/ru/articles/1125292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125292</link>
-      <description>В Нью-Брайтоне образца 2114 года даже небо научилось вымогать деньги. Крупные, колючие капли лупили по плечам с таким упорством, будто корпорация «Альбион-Климат» решила вытрясти из Генри Пембертона годовую подписку прямо здесь, посреди переулка. Подошва его левого ботинка прохудилась еще в прошлый вторник и теперь при каждом шаге мерзко чавкала, пуская пузыри в неоновом отражении голографической королевы. Королева висела над набережной на высоте десятого этажа и с бездушной пластиковой улыбкой </description>
-      <pubDate>Fri, 25 Dec 2026 15:49:46 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125292/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125292</guid>
+      <title>Кто не умеет зарабатывать на опен сорсе, обязательно проиграет (а может, и нет)</title>
+      <link>https://habr.com/ru/companies/aenix/articles/1125322/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125322</link>
+      <description>Делать прогнозы удобно — когда наступит та временная точка, о которой ты говоришь, все давно забудут, что ты ощибался. А если ты не ошибался, ты просто всем напомнишь, какой ты прозорливый. В общем, я решил еще с одним прогнозом заскочить. Глядя на то, как развивается разработка с нейросетями и как каждый себе станвитс разработчиком, я подумал, что скоро проприетарное ПО отживет свой век, а зарабатывать смогут только те компании, которые уже научились извлекать выгоду из опен сорса. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 18:17:49 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/aenix/articles/1125322/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125322</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Diagnorium: открытая утилита для диагностики Windows на Go</title>
-      <link>https://habr.com/ru/articles/1125290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125290</link>
-      <description>Когда компьютер начинает тормозить, пользователь обычно открывает диспетчер задач. Там видно, сколько памяти занято и насколько загружен процессор. Но дальше возникает вопрос: нормально ли это и что с этим делать? Можно открыть журналы событий Windows, изучить оборудование в AIDA64 или HWiNFO. Для специалиста это привычные инструменты, но человеку без технической подготовки бывает сложно интерпретировать полученные данные. Я решил сделать программу, которая решает немного другую задачу: собирает</description>
-      <pubDate>Fri, 25 Dec 2026 15:48:19 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125290</guid>
+      <title>Один лишний байт. Откуда Lean 4 берёт гипотезу индукции?</title>
+      <link>https://habr.com/ru/articles/1125320/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125320</link>
+      <description>Lean 4 изнутри · статья 2 из 6 В прошлый раз мы приписали к аудиопакету пустой заголовок и довольно долго объясняли Lean, почему длина пакета от этого не изменилась. В протоколе небольшое изменение. Теперь в заголовке один байт. Доказательство шага индукции менять не придётся. Читать далее</description>
+      <pubDate>Fri, 25 Dec 2026 18:01:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125320/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125320</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Obsidian для преподавателя: как подбирать задания по истории ученика</title>
-      <link>https://habr.com/ru/articles/1125118/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125118</link>
-      <description>У частного преподавателя математики за один день может быть несколько занятий по логарифмам. Одному ученику ещё предстоит объяснить свойства логарифмов, другому надо дать похожие уравнения, а третьему - повторить задачу, в которой он ошибся неделю назад. Перед каждым уроком преподавателю приходится вспоминать, на чём остановились с конкретным учеником. Часть информации лежит в конспекте прошлого занятия, часть - в переписке с фотографиями домашних работ. И даже если преподаватель ведёт общий бан</description>
-      <pubDate>Fri, 25 Dec 2026 15:45:08 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125118/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125118</guid>
+      <title>Кризис конского навоза и технологический прогресс</title>
+      <link>https://habr.com/ru/articles/1098820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1098820</link>
+      <description>Проблема конского навоза казалась неразрешимой. В 1898 году на конференции по городскому планированию тема конского навоза фактически затмила все остальные вопросы. Но кризис исчез не благодаря лучшей уборке... Читать дальше →</description>
+      <pubDate>Fri, 25 Dec 2026 18:00:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1098820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1098820</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>16,000 whales have found an unexpected feeding paradise in the Arctic</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261215225731.htm</link>
-      <description>Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.</description>
-      <pubDate>Fri, 25 Dec 2026 15:33:18 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/12/261215225731.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
+      <title>Не доверяй одному вызову LLM: кворум vision-моделей и автопроверка в ReAct-пайплайн</title>
+      <link>https://habr.com/ru/articles/1125298/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125298</link>
+      <description>Типичный ИИ-генератор интерьеров устроен просто: берёт фотографию комнаты, дописывает промпт «сделай красиво в стиле сканди» и отдаёт картинку. Для демки этого хватает, для продукта — нет: геометрия комнаты «плывёт», vision-модели галлюцинируют даже при temperature=0, а мебель с рендера невозможно купить. Под катом — разбор open-source пайплайна на Java (Spring AI + LangGraph4j + pgvector): stateful ReAct-агент с чекпоинтами в PostgreSQL, мультиголосовой кворум для анализа комнаты, детерминирова</description>
+      <pubDate>Fri, 25 Dec 2026 17:47:54 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125298/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125298</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
