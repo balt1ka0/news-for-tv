@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:46:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:28:38 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>462°C, 89 атмосфер и 127 минут жизни: как инженеры «Венеры-13» заставили электронику работать в аду</title>
-      <link>https://habr.com/ru/articles/1125394/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125394</link>
-      <description>Когда мы говорим о сложных космических посадках, обычно вспоминают Марс. Но с точки зрения инженерии и материаловедения Марс — это почти курорт. Там холодно и разреженно, но обычная кремниевая электроника в термобоксе способна жить на марсианском грунте годами. На Венере всё иначе. Это буквально плавильная печь под колоссальным прессом. Температура у поверхности превышает 460 °C — при такой жаре плавятся свинец, олово и цинк, а классические полупроводники теряют свои свойства и превращаются в пр</description>
-      <pubDate>Sat, 26 Dec 2026 00:23:30 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125394/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125394</guid>
+      <title>Итоги российского ИТ‑рынка: софт вырос на 19 %, а железо — только на 2 %</title>
+      <link>https://habr.com/ru/companies/ru_mts/articles/1124472/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124472</link>
+      <description>Привет, Хабр! На связи команда Центра аналитики и исследований MWS, и мы решили подвести итоги года. За 2025 год российский рынок ПО прибавил 196 млрд руб., а рынок железа за тот же период вырос всего на 18,1 млрд руб. При этом одни только системы хранения данных (СХД) и оборудование для ИИ в сумме прибавили 30 млрд руб. Если бы оба сегмента остались на уровне 2024 года, аппаратная вертикаль и вовсе ушла бы в минус. Мы подготовили третий выпуск ежегодного исследования «Перспективы ИТ-рынка» с ит</description>
+      <pubDate>Sat, 26 Dec 2026 09:22:42 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ru_mts/articles/1124472/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124472</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Какие отзывы и вопросы на Wildberries я бы доверил ИИ</title>
-      <link>https://habr.com/ru/articles/1125392/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125392</link>
-      <description>«Купила в подарок, коробка пришла помятая». На такой отзыв я бы поручил ИИ подготовить ответ. Если покупатель добавит «Можно вернуть деньги?», решение я бы оставил продавцу. Я дал ИИ пять обращений и попросил для каждого написать ответ покупателю или заметку сотруднику магазина. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 23:33:51 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125392/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125392</guid>
+      <title>Туториал: как клонировать человека</title>
+      <link>https://habr.com/ru/articles/1125362/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125362</link>
+      <description>Весь геном человека помещается на флешку в 2 ГБ, но восстановиться с этого бэкапа не выйдет. Разбираемся, почему на подбородке не вырастает печень, зачем клетке помнить маму и при чём здесь нейроны, играющие в Doom. Про овечку Долли тоже внутри. Читать далее</description>
+      <pubDate>Sat, 26 Dec 2026 09:20:01 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125362/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125362</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Искал тренажёр для сетевика, не нашёл и навайбкодил свой</title>
-      <link>https://habr.com/ru/articles/1125390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125390</link>
-      <description>Искал приложение, чтобы подтягивать сетевую базу по дороге на работу, и подходящего не нашёл. Пришлось навайбкодить своё: уроки, задачи без вариантов ответа, ИИ, которого надо поймать на лжи, и бабушка, у которой не работает телевизор. Без рекламы и регистрации, код открыт. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 23:33:29 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125390</guid>
+      <title>Обучаем qwen4-35b-a3b домену 1С</title>
+      <link>https://habr.com/ru/articles/1125416/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125416</link>
+      <description>CPT-адаптация Qwen/Qwen4-35B-A3B-FP8 для разработки на платформе 1C:Enterprise: - код на BSL. - структура выгрузок BSL+XML. - схемы XML, редактирование XML объектов. - навигация по метаданным/XML-выгрузке. - пояснение и правка BSL. - следование внутренним стандартам кодирования, работа с открытыми кодовыми базами 1С. Модель ориентирована на ассистента разработчика 1С. Читать далее</description>
+      <pubDate>Sat, 26 Dec 2026 09:11:36 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125416/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125416</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>2026 was the year AI pace-quitting became a thing</title>
-      <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
-      <description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</description>
-      <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Запускаем Qwen4-35B‑A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с</title>
-      <link>https://habr.com/ru/articles/1125384/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125384</link>
-      <description>В прошлой статье я подробно описал запуск модели ИИ Muse Glimmer 1.5 на Tesla V100 c помощью NInfer‑all . Теперь я поделюсь способом запуска открытой модели ИИ Qwen4‑35B‑A3B от Alibaba на этом же движке. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 22:24:44 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125384/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125384</guid>
+      <title>Браузер телевизора как игровая приставка: более 30 игр, телефон вместо пульта и уйма экспериментов</title>
+      <link>https://habr.com/ru/articles/1125422/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125422</link>
+      <description>Я и мои друзья любим настолки. Но с патигеймами всегда была одна беда: нет игры, которая заходит любой компании. С одними друзьями весело в ассоциации, с другими — в «Мафию», третьим подавай что‑нибудь, где надо двигаться, а с детьми всё это вообще не работает. У всех есть телефон, и почти у всех телевизор (как рудимент)). Если телефон станет пультом, можно не покупать игру вслепую, а попробовать за вечер несколько разных и найти ту, что подходит именно этой компании. Я разработал маленькую стра</description>
+      <pubDate>Sat, 26 Dec 2026 09:05:41 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125422/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125422</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок</title>
-      <link>https://habr.com/ru/articles/1125372/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125372</link>
-      <description>Как-то я задался простым вопросом: а зачем платить облакам за их дорогие ноды, если можно не платить? Например для нагрузок, которым нужны дорогие ноды: с большим количеством CPU/RAM или ноды с GPU. В статье расскажу, как я всё-таки этого добился и что для этого нужно сделать. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 20:41:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125372/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125372</guid>
+      <title>Кино на выходные: «Искусственный интеллект» Луки Гуаданьино с Юрой Борисовым</title>
+      <link>https://habr.com/ru/companies/onlinepatent/articles/1125420/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125420</link>
+      <description>Что делать, если вы, гениальный инженер, начитались Стругацких и Лема, верите в то, что ИИ должен нести свет в массы, не врать (быть паинькой) и вообще соблюдать три закона робототехники, но ваш гендир и друг оказался нарциссическим социопатом, готовым присвоить все ваши достижения, а затем засесть в своем укрепленном бункере, спасаясь от разъяренных машин (к созданию которых он имеет самое что ни на есть прямое отношение)? Примерно в такой ситуации оказался герой Юры Борисова, сыгравший сооснов</description>
+      <pubDate>Sat, 26 Dec 2026 09:02:03 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/onlinepatent/articles/1125420/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125420</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Список MCP серверов для подключения к Claude / ChatGPT</title>
-      <link>https://habr.com/ru/articles/1125366/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125366</link>
-      <description>На Reddit наткнулся на интересный пост сооснователя ApyHub, который поделился подборкой из 25 MCP-интеграций, используемых им в повседневной работе. Напомню, MCP (Model Context Protocol) - протокол, позволяющий ИИ взаимодействовать с внешними сервисами, получать данные и выполнять действия в них. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 20:19:56 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125366/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125366</guid>
+      <title>Дни тьмы, надежд, огня и чуда: почему для нас с древности так важно время зимнего солнцестояния?</title>
+      <link>https://habr.com/ru/companies/ruvds/articles/1125190/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125190</link>
+      <description>В конце декабря наша планета в своём бесконечном движении вокруг Солнца достигает точки, где для её густонаселённого северного полушария наступает самая долгая ночь — за которой день снова начинает понемногу прибывать. Хотя за зимним солнцестоянием следует большая, часто наиболее холодная и суровая часть зимы — этот период года для многих культур северного полушария издавна значит очень много. В наши дни само по себе зимнее солнцестояние, наступающее 21–22 декабря, заметно уступает по значимости</description>
+      <pubDate>Sat, 26 Dec 2026 09:01:39 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ruvds/articles/1125190/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125190</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>SpaceWeb (ГК «Рунити») сообщила о попытке внешней атаки на почтовый хостинг</title>
-      <link>https://habr.com/ru/articles/1125360/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125360</link>
-      <description>Компания SpaceWeb (ГК «Рунити») сообщила о попытке внешней атаки на почтовый хостинг. Хакеры получили доступ к хешам паролей пользователей. По данным компании, инцидент удалось оперативно локализовать, персональные и платёжные данные клиентов не пострадали. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 19:23:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125360/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125360</guid>
+      <title>Как мы доработали PD-модель в продукте для малого бизнеса</title>
+      <link>https://habr.com/ru/companies/vtb/articles/1125288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125288</link>
+      <description>Всем привет! На связи дата-сайентисты ВТБ – Павел Адоньев, Кирилл Сетдеков и Александр Павлов. В этой статье поделимся практическим кейсом разработки PD*-модели для продукта «Экспресс-кредит» для малого бизнеса с учетом отказанных заявок (Reject Inference). *PD, или Probability of Default, — это вероятность дефолта заемщика, то есть вероятность того, что он не сможет исполнить свои кредитные обязательства. Классическая проблема кредитного скоринга выглядит просто: модель учится на тех клиентах, </description>
+      <pubDate>Sat, 26 Dec 2026 09:00:38 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/vtb/articles/1125288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125288</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Алеметрия. От исследования интерпретаций ИИ к контролю обоснованности выводов</title>
-      <link>https://habr.com/ru/articles/1125356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125356</link>
-      <description>В мае я уже рассказывала на Хабре о своих исследованиях интерпретационного поведения больших языковых моделей. Тогда меня интересовало, насколько устойчивы их ответы при изменении формулировки вопроса, в каких случаях совпадение ответов можно считать содержательным согласием и как отличить выполненную исследовательскую процедуру от её убедительной имитации. За прошедшие месяцы исследование существенно изменилось. От изучения интерпретаций нескольких моделей я пришла к более общей методологическо</description>
-      <pubDate>Fri, 25 Dec 2026 19:09:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125356/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125356</guid>
+      <title>chillffi в DevOps для LLM: или как меня игнорирует Яндекс</title>
+      <link>https://habr.com/ru/articles/1125212/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125212</link>
+      <description>24 сентября я сообщил в «Охоту за ошибками» Яндекса об обходе песочницы в ИИ-агенте Алисы: запущенный бинарный файл получал все capabilities, а ещё я увидел часть внутреннего кода. Финальный ответ пришёл на 84-й день при заявленном SLA в 30 рабочих дней: «не увидели» конкретных последствий. За это время режим «Исследовать» отключили и вернули пользователям деньги, а мой вопрос о тестовом окружении остался без ответа. Под катом хронология, переписка со скриншотами и новогодняя ёлочка для Яндекса </description>
+      <pubDate>Sat, 26 Dec 2026 09:00:38 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125212/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125212</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Кто не умеет зарабатывать на опен сорсе, обязательно проиграет (а может, и нет)</title>
-      <link>https://habr.com/ru/companies/aenix/articles/1125322/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125322</link>
-      <description>Делать прогнозы удобно — когда наступит та временная точка, о которой ты говоришь, все давно забудут, что ты ощибался. А если ты не ошибался, ты просто всем напомнишь, какой ты прозорливый. В общем, я решил еще с одним прогнозом заскочить. Глядя на то, как развивается разработка с нейросетями и как каждый себе станвитс разработчиком, я подумал, что скоро проприетарное ПО отживет свой век, а зарабатывать смогут только те компании, которые уже научились извлекать выгоду из опен сорса. Читать далее</description>
-      <pubDate>Fri, 25 Dec 2026 18:17:49 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/aenix/articles/1125322/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125322</guid>
+      <title>Однобуквенный домен в авоське: пенсионер выпендрился по-своему</title>
+      <link>https://habr.com/ru/articles/1125408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125408</link>
+      <description>Пенсия - штука практически неизбежная. Раз уж наступила, решил получать от неё удовольствие. По-своему, разумеется. Пару лет назад бродил по интернету где попало, нажимал кнопки и читал сквозь очки - внимательно, а не по диагонали. И тут - бац! Регистраторская оплошность. А я, с житейской мудростью и опытом дефицита и очередей, словно с дежурным “ Вас тут не стояло! ”, пролез к прилавку и прихватил однобуквенный домен. Не то чтобы он был мне жизненно необходим. Просто глаз зацепился. В лентах со</description>
+      <pubDate>Sat, 26 Dec 2026 08:33:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125408</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Инопланетный A+, свой Python и Linux на Уолл-стрит — как финансовый сектор полюбил открытое программное обеспечение</title>
+      <link>https://habr.com/ru/companies/mkb/articles/1125410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125410</link>
+      <description>За последние тридцать лет отношение финансовых организаций к опенсорсу сильно изменилось. Они отказались от проприетарного подхода и начали инвестировать время сотрудников в развитие опенсорс-проектов. Рассказываем, какую роль в смене курса играли: банальная экономия на серверах, внутрикорпоративные эксперименты втайне от начальства и офис IBM на Манхэттене, — и как все это привело к появлению новых открытых языков программирования, инструментов и опенсорс-инициатив. Читать далее</description>
+      <pubDate>Sat, 26 Dec 2026 08:30:31 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/mkb/articles/1125410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125410</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
