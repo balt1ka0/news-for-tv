@@ -5,9 +5,57 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:24:57 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AnyDesk DeskRT VS Русский EVRTCK</title>
+      <link>https://habr.com/ru/articles/1125566/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125566</link>
+      <description>Начнём с того, что прямого сравнительного тестирования DeskRT и EVRTCK у меня нет. Но я уже готов бороться за право называться лучшим. Полгода я об этом не писал. Теперь позволю себе. За это время я экспериментировал с различными способами кодирования растрового изображения, исследовал аппаратный VP9 и полностью программный EVRTCK. Меня интересовал довольно простой вопрос: насколько далеко можно зайти в оптимизации специализированного кодека рабочего стола, не перекладывая вычисления на специали</description>
+      <pubDate>Sat, 26 Dec 2026 22:57:21 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125566/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125566</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
+      <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+      <description>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</description>
+      <pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам</title>
+      <link>https://habr.com/ru/articles/1125556/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125556</link>
+      <description>У системных интеграторов и в B2B-дистрибуции железа есть рутинная, но дорогая по времени задача. Менеджеру в Telegram падает запрос от заказчика в свободном стиле: «нужен сервер 2U под виртуализацию, два процессора EPYC, 512 ГБ памяти, быстрые NVMe, пара сетевых карт 25GbE SFP28, самый дешевый рабочий вариант из наличия в Москве». Дальше начинается раскопка прайсов крупных дистрибьюторов: проверить сотни строк по нескольким веткам каталога, не перепутать остатки по складам и валюты, прикинуть ан</description>
+      <pubDate>Sat, 26 Dec 2026 21:29:30 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125556/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125556</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>It’s a tough time for influencers</title>
+      <link>https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/</link>
+      <description>There’s been a sharp downturn in the financial prospects for most influencers.</description>
+      <pubDate>Sat, 26 Dec 2026 20:56:38 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор</title>
+      <link>https://habr.com/ru/articles/1125552/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125552</link>
+      <description>За последние пару недель в ленте накопилось слишком много однотипных постов. Сценарий везде примерно одинаковый: «месяц не открывал редактор кода», «агенты сами собрали и выкатили фичу на миллионы пользователей», «классической разработке конец». Если отложить эмоции и посмотреть на историю IT хотя бы на дистанции в 60–70 лет, становится видно, что этот сюжет повторяется уже не первый раз. И каждый раз людям внутри индустрии казалось, что «настоящая работа» закончилась. В 1957 году команда Джона </description>
+      <pubDate>Sat, 26 Dec 2026 20:55:49 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125552/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125552</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц</title>
+      <link>https://habr.com/ru/articles/1125546/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125546</link>
+      <description>В предыдущей публикации рассматривалась практическая реализация семантической связи (JSCC) для передачи коротких текстовых сообщений на КВ и УКВ поверх чирп-модуляции (CSS), позволяющая работать ниже уровня шумов и обходить классический "эффект обрыва" без кодов коррекции ошибок и CRC. В данной статье задача масштабируется на передачу цветного видео в радиоканале шириной 2 МГц со сжатием 192:1 при полном отказе от битов, кодеков H.264/H.265 и дискретных созвездий. Нейросетевые кодеки напрямую фо</description>
+      <pubDate>Sat, 26 Dec 2026 20:48:22 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125546/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125546</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
     <item>
       <title>Как я выкачал 8,2 ТБ снимков Марса и поднял свою карту (5 м/пиксель) на домашнем Proxmox с TiTiler и Nginx</title>
       <link>https://habr.com/ru/articles/1125530/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125530</link>
@@ -38,54 +86,6 @@
       <description>Как и многие научные открытия, это произошло по счастливой случайности. Случайный разговор в коридоре привел к созданию архитектуры для обработки языка, известной просто как "трансформер". Восемь человек, которые в итоге приняли участие в его создании, описали свою идею в короткой статье с названием: "Внимание – это все, что вам нужно". Название было отсылкой к песне Битлз «All You Need Is Love». Статья была впервые опубликована в июне 2017 года и положила начало совершенно новой эре искусственн</description>
       <pubDate>Sat, 26 Dec 2026 18:10:18 +0000</pubDate>
       <guid>https://habr.com/ru/articles/1122558/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122558</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Клод втихую стирает данные биологических проектов</title>
-      <link>https://habr.com/ru/articles/1125526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125526</link>
-      <description>Среди ученых Клод сейчас не пинает только ленивый, в чем-то (типа воровства данных для своих предсказаний), с моей точки зрения, не совсем справедливо, в чем-то - правильно. Среди основных претензий то, что он ограничивает работу с биологическими данными, с чем уже столкнулась куча народу (и я в том числе) и блокирует пользователей, о чем уже тоже не первый день талдычат. И вот новая: он оказывается, стал тихонько подтирать неугодные данные пользователей в ходе работы. В X и LinkedIn со вчера гу</description>
-      <pubDate>Sat, 26 Dec 2026 18:03:17 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125526</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>[Перевод] Продуктовая чуйка: как решить, что стоит выкатывать</title>
-      <link>https://habr.com/ru/articles/1125524/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125524</link>
-      <description>В статье представлен разбор разговора двух продакт -менеджеров из Google, которые делают AI-продукты. Выкатывать ли фичу, если прототип отлично показал себя на демо?Продакты предлагают приоритизировать AI-фичу по трём критериям - какую задачу хочет выполнить пользователь, сколько стоит неверный ответ и трудно ли заметить и исправить ошибку. Читать далее</description>
-      <pubDate>Sat, 26 Dec 2026 18:02:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125524/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125524</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Откуда берётся антигелий, и насколько реалистичен антизвёздный термоядерный синтез</title>
-      <link>https://habr.com/ru/articles/1125522/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125522</link>
-      <description>В науке известны примеры успешных экстраполяций. Частично представляя себе, какая картина складывается в исследуемой области, а также зная физические законы, действующие при заданном уровне энергий, мы можем смоделировать эту картину на кончике пера, а затем достроить экспериментально. Именно так был открыт Нептун , оставлены, а впоследствии заполнены пустые клетки в таблице Менделеева, а также открыты античастицы (позитроны). Антивещество (антиматерия) — это субстанция, которая с физической точ</description>
-      <pubDate>Sat, 26 Dec 2026 17:54:40 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125522/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125522</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>AI may have solved one of math’s greatest mysteries, but no human understands the proof</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261220235615.htm</link>
-      <description>After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.</description>
-      <pubDate>Sat, 26 Dec 2026 17:47:54 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/12/261220235615.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
-    </item>
-    <item>
-      <title>6 недель SEO и GEO на новом сайте: Cloudflare, AI-боты, Яндекс и итоги 2026</title>
-      <link>https://habr.com/ru/articles/1125516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125516</link>
-      <description>В начале декабря я публиковал разбор 70 000+ запросов AI-ботов на шести WordPress-проектах . В этом продолжении я намеренно сузил фокус до одного собственного сайта — rowan-web.ru . Ему всего 2–3 месяца, он собирался постепенно, без истории и без внешних ссылок. Именно поэтому в рамках эксперимента он даёт самый показательный срез: движение с нуля, через которое проходит любой новый проект. К тому же под первой статьёй на Хабре и в обсуждении в LinkedIn пришло несколько толковых технических вопр</description>
-      <pubDate>Sat, 26 Dec 2026 17:31:29 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125516</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Видимость в ответах LLM: как модель находит источники и что считать попаданием</title>
-      <link>https://habr.com/ru/articles/1125512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125512</link>
-      <description>«Нас Алиса процитировала». Хорошо. Где ссылка? — «Да там назвали нашу компанию». Открываю ответ. Компания действительно есть. А ссылка рядом ведет на обзор, где автор сравнивает трех поставщиков. Наша документация в ответе не появилась. И вот мы уже на одном слове «процитировала» успели договориться о двух разных вещах. Мне интереснее другая проверка. Есть вопрос, который клиент задает перед покупкой или в тот момент, когда у него что-то перестало работать. Есть страница, на которой мы вроде бы </description>
-      <pubDate>Sat, 26 Dec 2026 17:12:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125512</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
