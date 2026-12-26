@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:28:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:02:44 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Итоги российского ИТ‑рынка: софт вырос на 19 %, а железо — только на 2 %</title>
-      <link>https://habr.com/ru/companies/ru_mts/articles/1124472/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124472</link>
-      <description>Привет, Хабр! На связи команда Центра аналитики и исследований MWS, и мы решили подвести итоги года. За 2025 год российский рынок ПО прибавил 196 млрд руб., а рынок железа за тот же период вырос всего на 18,1 млрд руб. При этом одни только системы хранения данных (СХД) и оборудование для ИИ в сумме прибавили 30 млрд руб. Если бы оба сегмента остались на уровне 2024 года, аппаратная вертикаль и вовсе ушла бы в минус. Мы подготовили третий выпуск ежегодного исследования «Перспективы ИТ-рынка» с ит</description>
-      <pubDate>Sat, 26 Dec 2026 09:22:42 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ru_mts/articles/1124472/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124472</guid>
+      <title>The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield</title>
+      <link>https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/</link>
+      <description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.</description>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Глава 2. Фрак цвета воронова крыла и запах паленой шерсти</title>
+      <link>https://habr.com/ru/articles/1125502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125502</link>
+      <description>Контора Генри Пембертона ютилась на третьем этаже узкого кирпичного дома, зажатого между подпольной прачечной и круглосуточным ломбардом кибернетических конечностей. Чтобы добраться до двери, нужно было одолеть сорок восемь рассохшихся ступенек и пережить встречу с сигнализацией, которую Генри спаял сам из старого звонка и сломанной микроволновки. Дверь с матовым стеклом распахнулась раньше, чем сыщик успел нащупать в кармане ключи. На пороге стоял Дживс-9. С виду он походил на безупречного джен</description>
+      <pubDate>Sat, 26 Dec 2026 15:52:28 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125502</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Туториал: как клонировать человека</title>
-      <link>https://habr.com/ru/articles/1125362/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125362</link>
-      <description>Весь геном человека помещается на флешку в 2 ГБ, но восстановиться с этого бэкапа не выйдет. Разбираемся, почему на подбородке не вырастает печень, зачем клетке помнить маму и при чём здесь нейроны, играющие в Doom. Про овечку Долли тоже внутри. Читать далее</description>
-      <pubDate>Sat, 26 Dec 2026 09:20:01 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125362/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125362</guid>
+      <title>Как оживить и украсить профиль Instagram: ИИ тренд к Новому году — видео и 7 готовых промптов бесплатно</title>
+      <link>https://habr.com/ru/companies/studyai/articles/1125500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125500</link>
+      <description>Тренд такой: аватарка в Instagram* оживает, вы вылезаете из нее и вешаете на профиль гирлянду. Делается за 2 шага: сначала фото, потом нейросеть его оживляет. Промпты можно копировать целиком. Читать далее</description>
+      <pubDate>Sat, 26 Dec 2026 15:51:39 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/studyai/articles/1125500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125500</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Обучаем qwen4-35b-a3b домену 1С</title>
-      <link>https://habr.com/ru/articles/1125416/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125416</link>
-      <description>CPT-адаптация Qwen/Qwen4-35B-A3B-FP8 для разработки на платформе 1C:Enterprise: - код на BSL. - структура выгрузок BSL+XML. - схемы XML, редактирование XML объектов. - навигация по метаданным/XML-выгрузке. - пояснение и правка BSL. - следование внутренним стандартам кодирования, работа с открытыми кодовыми базами 1С. Модель ориентирована на ассистента разработчика 1С. Читать далее</description>
-      <pubDate>Sat, 26 Dec 2026 09:11:36 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125416/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125416</guid>
+      <title>Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов</title>
+      <link>https://habr.com/ru/articles/1125490/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125490</link>
+      <description>Команда оценила проект в месяц плюс-минус три недели. До релиза выясняется, что для одной новой функции придётся менять половину монолита. Бизнес-правило распределено по нескольким слоям приложения, а разработчик, который помнит причины такого решения, уволился ещё до прихода нынешнего CTO. Сколько времени вы заложили в оценку на восстановление этой логики? Кодинг-агенты изменили темп разработки. В командах появились автоматическое ревью, MCP-серверы, навыки для агентов и инструменты разработки </description>
+      <pubDate>Sat, 26 Dec 2026 15:50:41 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125490/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125490</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Браузер телевизора как игровая приставка: более 30 игр, телефон вместо пульта и уйма экспериментов</title>
-      <link>https://habr.com/ru/articles/1125422/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125422</link>
-      <description>Я и мои друзья любим настолки. Но с патигеймами всегда была одна беда: нет игры, которая заходит любой компании. С одними друзьями весело в ассоциации, с другими — в «Мафию», третьим подавай что‑нибудь, где надо двигаться, а с детьми всё это вообще не работает. У всех есть телефон, и почти у всех телевизор (как рудимент)). Если телефон станет пультом, можно не покупать игру вслепую, а попробовать за вечер несколько разных и найти ту, что подходит именно этой компании. Я разработал маленькую стра</description>
-      <pubDate>Sat, 26 Dec 2026 09:05:41 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125422/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125422</guid>
+      <title>Как проверить схему бизнес-процесса после ИИ. Почему 100 % покрытия мало</title>
+      <link>https://habr.com/ru/articles/1123058/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123058</link>
+      <description>Я поменял местами два действия на схеме бизнес-процесса. Теперь бухгалтер сначала отправлял отчёт и только потом сверял НДС. Система показала 100 % покрытия исходного текста. Предупреждений не было. Проверку эту написал я сам. Лет десять я описываю бизнес-процессы на визуальном языке ДРАКОН. С появлением языковых моделей построить схему по тексту стало значительно проще. А вот как убедиться, что ИИ ничего не пропустил, не додумал и сохранил правильный порядок действий? В статье разбираю собствен</description>
+      <pubDate>Sat, 26 Dec 2026 15:40:53 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1123058/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123058</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Кино на выходные: «Искусственный интеллект» Луки Гуаданьино с Юрой Борисовым</title>
-      <link>https://habr.com/ru/companies/onlinepatent/articles/1125420/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125420</link>
-      <description>Что делать, если вы, гениальный инженер, начитались Стругацких и Лема, верите в то, что ИИ должен нести свет в массы, не врать (быть паинькой) и вообще соблюдать три закона робототехники, но ваш гендир и друг оказался нарциссическим социопатом, готовым присвоить все ваши достижения, а затем засесть в своем укрепленном бункере, спасаясь от разъяренных машин (к созданию которых он имеет самое что ни на есть прямое отношение)? Примерно в такой ситуации оказался герой Юры Борисова, сыгравший сооснов</description>
-      <pubDate>Sat, 26 Dec 2026 09:02:03 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/onlinepatent/articles/1125420/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125420</guid>
+      <title>Chat Completions и Responses API: почему интеграция может сломаться</title>
+      <link>https://habr.com/ru/companies/bothub/articles/1125400/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125400</link>
+      <description>Когда провайдер пишет в документации про «OpenAI-совместимый API», разработчики часто ждут, что переключение с /chat/completions на новый /responses сведётся к замене URL и пары названий полей. На практике интеграция редко падает на базовом «привет, мир» — она ломается на деталях контракта: на проигнорированном параметре, пустом output_text , новом типе SSE-события в стриме или плавающем таймауте при вызове инструментов. Чтобы проверить, как Chat Completions и Responses API ведут себя в реальной</description>
+      <pubDate>Sat, 26 Dec 2026 15:10:07 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/bothub/articles/1125400/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125400</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Дни тьмы, надежд, огня и чуда: почему для нас с древности так важно время зимнего солнцестояния?</title>
-      <link>https://habr.com/ru/companies/ruvds/articles/1125190/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125190</link>
-      <description>В конце декабря наша планета в своём бесконечном движении вокруг Солнца достигает точки, где для её густонаселённого северного полушария наступает самая долгая ночь — за которой день снова начинает понемногу прибывать. Хотя за зимним солнцестоянием следует большая, часто наиболее холодная и суровая часть зимы — этот период года для многих культур северного полушария издавна значит очень много. В наши дни само по себе зимнее солнцестояние, наступающее 21–22 декабря, заметно уступает по значимости</description>
-      <pubDate>Sat, 26 Dec 2026 09:01:39 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ruvds/articles/1125190/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125190</guid>
+      <title>Поверить алгеброй гармонию: ruTS, или зачем считать слоги в эпоху нейросетей</title>
+      <link>https://habr.com/ru/articles/1124914/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124914</link>
+      <description>«Звуки умертвив, музыку я разъял, как труп. Поверил я алгеброй гармонию», - говорит пушкинский Сальери, и звучит это как признание в преступлении. С текстом так поступают давно и без угрызений совести: считают слоги, длину предложений, редкие слова, ударения - и получают числа, по которым видно, сложно ли написано, чей это стиль и каким размером написаны стихи Сегодня те же вопросы проще задать нейросети, и она охотно ответит, только во второй раз ответит уже иначе. Формула в этом смысле скучнее</description>
+      <pubDate>Sat, 26 Dec 2026 15:00:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124914/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124914</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как мы доработали PD-модель в продукте для малого бизнеса</title>
-      <link>https://habr.com/ru/companies/vtb/articles/1125288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125288</link>
-      <description>Всем привет! На связи дата-сайентисты ВТБ – Павел Адоньев, Кирилл Сетдеков и Александр Павлов. В этой статье поделимся практическим кейсом разработки PD*-модели для продукта «Экспресс-кредит» для малого бизнеса с учетом отказанных заявок (Reject Inference). *PD, или Probability of Default, — это вероятность дефолта заемщика, то есть вероятность того, что он не сможет исполнить свои кредитные обязательства. Классическая проблема кредитного скоринга выглядит просто: модель учится на тех клиентах, </description>
-      <pubDate>Sat, 26 Dec 2026 09:00:38 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/vtb/articles/1125288/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125288</guid>
+      <title>Енот в шарфе критикует начальника, или Как мы сделали анонимные рабочие чаты</title>
+      <link>https://habr.com/ru/articles/1125376/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125376</link>
+      <description>Представьте, что вы руководитель. Открываете рабочий чат и читаете переписку. Енот в шарфе Коллеги, а кто-нибудь вообще понимает, зачем мы взялись за новый проект? Сова в очках Если честно, последние пару месяцев я уже не понимаю задачи, которые ставит наше руководство. Лев с зонтиком Для чего нам проект, понять можно, а вот с какой планеты наш новый тимлид, одному богу известно. Альпака в шляпе Подозреваю, наш тимлид — это уже вовсе и не человек. Может, Claude, хотя, судя по принятым решени</description>
+      <pubDate>Sat, 26 Dec 2026 15:00:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125376/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125376</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>chillffi в DevOps для LLM: или как меня игнорирует Яндекс</title>
-      <link>https://habr.com/ru/articles/1125212/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125212</link>
-      <description>24 сентября я сообщил в «Охоту за ошибками» Яндекса об обходе песочницы в ИИ-агенте Алисы: запущенный бинарный файл получал все capabilities, а ещё я увидел часть внутреннего кода. Финальный ответ пришёл на 84-й день при заявленном SLA в 30 рабочих дней: «не увидели» конкретных последствий. За это время режим «Исследовать» отключили и вернули пользователям деньги, а мой вопрос о тестовом окружении остался без ответа. Под катом хронология, переписка со скриншотами и новогодняя ёлочка для Яндекса </description>
-      <pubDate>Sat, 26 Dec 2026 09:00:38 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125212/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125212</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield</title>
+      <link>https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/</link>
+      <description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.</description>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/</guid>
+      <category>TechCrunch</category>
     </item>
     <item>
-      <title>Однобуквенный домен в авоське: пенсионер выпендрился по-своему</title>
-      <link>https://habr.com/ru/articles/1125408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125408</link>
-      <description>Пенсия - штука практически неизбежная. Раз уж наступила, решил получать от неё удовольствие. По-своему, разумеется. Пару лет назад бродил по интернету где попало, нажимал кнопки и читал сквозь очки - внимательно, а не по диагонали. И тут - бац! Регистраторская оплошность. А я, с житейской мудростью и опытом дефицита и очередей, словно с дежурным “ Вас тут не стояло! ”, пролез к прилавку и прихватил однобуквенный домен. Не то чтобы он был мне жизненно необходим. Просто глаз зацепился. В лентах со</description>
-      <pubDate>Sat, 26 Dec 2026 08:33:10 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125408</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Инопланетный A+, свой Python и Linux на Уолл-стрит — как финансовый сектор полюбил открытое программное обеспечение</title>
-      <link>https://habr.com/ru/companies/mkb/articles/1125410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125410</link>
-      <description>За последние тридцать лет отношение финансовых организаций к опенсорсу сильно изменилось. Они отказались от проприетарного подхода и начали инвестировать время сотрудников в развитие опенсорс-проектов. Рассказываем, какую роль в смене курса играли: банальная экономия на серверах, внутрикорпоративные эксперименты втайне от начальства и офис IBM на Манхэттене, — и как все это привело к появлению новых открытых языков программирования, инструментов и опенсорс-инициатив. Читать далее</description>
-      <pubDate>Sat, 26 Dec 2026 08:30:31 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/mkb/articles/1125410/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125410</guid>
+      <title>BI на стероидах: внедряем ECharts в дашборды на Sigla Vision</title>
+      <link>https://habr.com/ru/articles/1125488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125488</link>
+      <description>Всем привет! Меня зовут Василий Горячев, я работаю в направлении по аналитике данных в крупной горно-металлургической компании, добывающей никель, медь и другие цветные и драгоценные металлы. Но сегодня я хочу рассказать не о ней, а об использовании библиотеки ECharts в BI платформе Sigla Vision. проблематика Проблематика Многие, если не все, BI разработчики в какой-то момент сталкиваются с ситуацией, когда стандартного функционала для визуализации данных не хватает, чтобы удовлетворить требован</description>
+      <pubDate>Sat, 26 Dec 2026 14:40:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125488</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
