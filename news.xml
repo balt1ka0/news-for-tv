@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:02:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:00:05 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield</title>
-      <link>https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/</link>
-      <description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.</description>
-      <pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/</guid>
+      <title>Как я выкачал 8,2 ТБ снимков Марса и поднял свою карту (5 м/пиксель) на домашнем Proxmox с TiTiler и Nginx</title>
+      <link>https://habr.com/ru/articles/1125530/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125530</link>
+      <description>Летом я наткнулся на глобальную карту Марса от Лаборатории Брюса Мюррея при Калифорнийском технологическом институте (Caltech). Это самая подробная карта Красной планеты на сегодня: разрешение 5 метров на пиксель, единое полотно размером 4 267 800 × 2 086 480 пикселей (8,9 терапикселей). Что меня больше всего удивило, так это то, что разрешение далёкого Марса — 5 м/пиксель, а близкой Луны (с кучей аппаратов на орбите) — максимум 10 м/пиксель от зонда Кагуя. Ну конечно, сверхдетализированные сним</description>
+      <pubDate>Sat, 26 Dec 2026 18:45:52 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125530/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125530</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта</title>
+      <link>https://habr.com/ru/articles/1124916/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124916</link>
+      <description>Я хотел выбрать одну локальную модель для OpenCode. Взял старые задачи из проекта на Go, Vue и PostgreSQL, подготовил копии кода без истории Git и отдал задачи трём моделям. После первых двенадцати я бы выбрал Mistral. Потом дал каждой ещё по пять задач, подождал четырнадцать часов и передумал. Читать далее</description>
+      <pubDate>Sat, 26 Dec 2026 18:44:04 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1124916/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124916</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
+      <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
+      <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</description>
+      <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Глава 2. Фрак цвета воронова крыла и запах паленой шерсти</title>
-      <link>https://habr.com/ru/articles/1125502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125502</link>
-      <description>Контора Генри Пембертона ютилась на третьем этаже узкого кирпичного дома, зажатого между подпольной прачечной и круглосуточным ломбардом кибернетических конечностей. Чтобы добраться до двери, нужно было одолеть сорок восемь рассохшихся ступенек и пережить встречу с сигнализацией, которую Генри спаял сам из старого звонка и сломанной микроволновки. Дверь с матовым стеклом распахнулась раньше, чем сыщик успел нащупать в кармане ключи. На пороге стоял Дживс-9. С виду он походил на безупречного джен</description>
-      <pubDate>Sat, 26 Dec 2026 15:52:28 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125502</guid>
+      <title>Как изобрели современный ИИ</title>
+      <link>https://habr.com/ru/articles/1122558/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122558</link>
+      <description>Как и многие научные открытия, это произошло по счастливой случайности. Случайный разговор в коридоре привел к созданию архитектуры для обработки языка, известной просто как "трансформер". Восемь человек, которые в итоге приняли участие в его создании, описали свою идею в короткой статье с названием: "Внимание – это все, что вам нужно". Название было отсылкой к песне Битлз «All You Need Is Love». Статья была впервые опубликована в июне 2017 года и положила начало совершенно новой эре искусственн</description>
+      <pubDate>Sat, 26 Dec 2026 18:10:18 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122558/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122558</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как оживить и украсить профиль Instagram: ИИ тренд к Новому году — видео и 7 готовых промптов бесплатно</title>
-      <link>https://habr.com/ru/companies/studyai/articles/1125500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125500</link>
-      <description>Тренд такой: аватарка в Instagram* оживает, вы вылезаете из нее и вешаете на профиль гирлянду. Делается за 2 шага: сначала фото, потом нейросеть его оживляет. Промпты можно копировать целиком. Читать далее</description>
-      <pubDate>Sat, 26 Dec 2026 15:51:39 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/studyai/articles/1125500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125500</guid>
+      <title>Клод втихую стирает данные биологических проектов</title>
+      <link>https://habr.com/ru/articles/1125526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125526</link>
+      <description>Среди ученых Клод сейчас не пинает только ленивый, в чем-то (типа воровства данных для своих предсказаний), с моей точки зрения, не совсем справедливо, в чем-то - правильно. Среди основных претензий то, что он ограничивает работу с биологическими данными, с чем уже столкнулась куча народу (и я в том числе) и блокирует пользователей, о чем уже тоже не первый день талдычат. И вот новая: он оказывается, стал тихонько подтирать неугодные данные пользователей в ходе работы. В X и LinkedIn со вчера гу</description>
+      <pubDate>Sat, 26 Dec 2026 18:03:17 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125526</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов</title>
-      <link>https://habr.com/ru/articles/1125490/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125490</link>
-      <description>Команда оценила проект в месяц плюс-минус три недели. До релиза выясняется, что для одной новой функции придётся менять половину монолита. Бизнес-правило распределено по нескольким слоям приложения, а разработчик, который помнит причины такого решения, уволился ещё до прихода нынешнего CTO. Сколько времени вы заложили в оценку на восстановление этой логики? Кодинг-агенты изменили темп разработки. В командах появились автоматическое ревью, MCP-серверы, навыки для агентов и инструменты разработки </description>
-      <pubDate>Sat, 26 Dec 2026 15:50:41 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125490/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125490</guid>
+      <title>[Перевод] Продуктовая чуйка: как решить, что стоит выкатывать</title>
+      <link>https://habr.com/ru/articles/1125524/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125524</link>
+      <description>В статье представлен разбор разговора двух продакт -менеджеров из Google, которые делают AI-продукты. Выкатывать ли фичу, если прототип отлично показал себя на демо?Продакты предлагают приоритизировать AI-фичу по трём критериям - какую задачу хочет выполнить пользователь, сколько стоит неверный ответ и трудно ли заметить и исправить ошибку. Читать далее</description>
+      <pubDate>Sat, 26 Dec 2026 18:02:00 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125524/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125524</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как проверить схему бизнес-процесса после ИИ. Почему 100 % покрытия мало</title>
-      <link>https://habr.com/ru/articles/1123058/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123058</link>
-      <description>Я поменял местами два действия на схеме бизнес-процесса. Теперь бухгалтер сначала отправлял отчёт и только потом сверял НДС. Система показала 100 % покрытия исходного текста. Предупреждений не было. Проверку эту написал я сам. Лет десять я описываю бизнес-процессы на визуальном языке ДРАКОН. С появлением языковых моделей построить схему по тексту стало значительно проще. А вот как убедиться, что ИИ ничего не пропустил, не додумал и сохранил правильный порядок действий? В статье разбираю собствен</description>
-      <pubDate>Sat, 26 Dec 2026 15:40:53 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1123058/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123058</guid>
+      <title>Откуда берётся антигелий, и насколько реалистичен антизвёздный термоядерный синтез</title>
+      <link>https://habr.com/ru/articles/1125522/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125522</link>
+      <description>В науке известны примеры успешных экстраполяций. Частично представляя себе, какая картина складывается в исследуемой области, а также зная физические законы, действующие при заданном уровне энергий, мы можем смоделировать эту картину на кончике пера, а затем достроить экспериментально. Именно так был открыт Нептун , оставлены, а впоследствии заполнены пустые клетки в таблице Менделеева, а также открыты античастицы (позитроны). Антивещество (антиматерия) — это субстанция, которая с физической точ</description>
+      <pubDate>Sat, 26 Dec 2026 17:54:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125522/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125522</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Chat Completions и Responses API: почему интеграция может сломаться</title>
-      <link>https://habr.com/ru/companies/bothub/articles/1125400/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125400</link>
-      <description>Когда провайдер пишет в документации про «OpenAI-совместимый API», разработчики часто ждут, что переключение с /chat/completions на новый /responses сведётся к замене URL и пары названий полей. На практике интеграция редко падает на базовом «привет, мир» — она ломается на деталях контракта: на проигнорированном параметре, пустом output_text , новом типе SSE-события в стриме или плавающем таймауте при вызове инструментов. Чтобы проверить, как Chat Completions и Responses API ведут себя в реальной</description>
-      <pubDate>Sat, 26 Dec 2026 15:10:07 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/bothub/articles/1125400/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125400</guid>
+      <title>AI may have solved one of math’s greatest mysteries, but no human understands the proof</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261220235615.htm</link>
+      <description>After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.</description>
+      <pubDate>Sat, 26 Dec 2026 17:47:54 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/12/261220235615.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
+    <item>
+      <title>6 недель SEO и GEO на новом сайте: Cloudflare, AI-боты, Яндекс и итоги 2026</title>
+      <link>https://habr.com/ru/articles/1125516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125516</link>
+      <description>В начале декабря я публиковал разбор 70 000+ запросов AI-ботов на шести WordPress-проектах . В этом продолжении я намеренно сузил фокус до одного собственного сайта — rowan-web.ru . Ему всего 2–3 месяца, он собирался постепенно, без истории и без внешних ссылок. Именно поэтому в рамках эксперимента он даёт самый показательный срез: движение с нуля, через которое проходит любой новый проект. К тому же под первой статьёй на Хабре и в обсуждении в LinkedIn пришло несколько толковых технических вопр</description>
+      <pubDate>Sat, 26 Dec 2026 17:31:29 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125516</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Поверить алгеброй гармонию: ruTS, или зачем считать слоги в эпоху нейросетей</title>
-      <link>https://habr.com/ru/articles/1124914/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124914</link>
-      <description>«Звуки умертвив, музыку я разъял, как труп. Поверил я алгеброй гармонию», - говорит пушкинский Сальери, и звучит это как признание в преступлении. С текстом так поступают давно и без угрызений совести: считают слоги, длину предложений, редкие слова, ударения - и получают числа, по которым видно, сложно ли написано, чей это стиль и каким размером написаны стихи Сегодня те же вопросы проще задать нейросети, и она охотно ответит, только во второй раз ответит уже иначе. Формула в этом смысле скучнее</description>
-      <pubDate>Sat, 26 Dec 2026 15:00:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1124914/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124914</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Енот в шарфе критикует начальника, или Как мы сделали анонимные рабочие чаты</title>
-      <link>https://habr.com/ru/articles/1125376/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125376</link>
-      <description>Представьте, что вы руководитель. Открываете рабочий чат и читаете переписку. Енот в шарфе Коллеги, а кто-нибудь вообще понимает, зачем мы взялись за новый проект? Сова в очках Если честно, последние пару месяцев я уже не понимаю задачи, которые ставит наше руководство. Лев с зонтиком Для чего нам проект, понять можно, а вот с какой планеты наш новый тимлид, одному богу известно. Альпака в шляпе Подозреваю, наш тимлид — это уже вовсе и не человек. Может, Claude, хотя, судя по принятым решени</description>
-      <pubDate>Sat, 26 Dec 2026 15:00:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125376/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125376</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield</title>
-      <link>https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/</link>
-      <description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.</description>
-      <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>BI на стероидах: внедряем ECharts в дашборды на Sigla Vision</title>
-      <link>https://habr.com/ru/articles/1125488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125488</link>
-      <description>Всем привет! Меня зовут Василий Горячев, я работаю в направлении по аналитике данных в крупной горно-металлургической компании, добывающей никель, медь и другие цветные и драгоценные металлы. Но сегодня я хочу рассказать не о ней, а об использовании библиотеки ECharts в BI платформе Sigla Vision. проблематика Проблематика Многие, если не все, BI разработчики в какой-то момент сталкиваются с ситуацией, когда стандартного функционала для визуализации данных не хватает, чтобы удовлетворить требован</description>
-      <pubDate>Sat, 26 Dec 2026 14:40:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125488</guid>
+      <title>Видимость в ответах LLM: как модель находит источники и что считать попаданием</title>
+      <link>https://habr.com/ru/articles/1125512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125512</link>
+      <description>«Нас Алиса процитировала». Хорошо. Где ссылка? — «Да там назвали нашу компанию». Открываю ответ. Компания действительно есть. А ссылка рядом ведет на обзор, где автор сравнивает трех поставщиков. Наша документация в ответе не появилась. И вот мы уже на одном слове «процитировала» успели договориться о двух разных вещах. Мне интереснее другая проверка. Есть вопрос, который клиент задает перед покупкой или в тот момент, когда у него что-то перестало работать. Есть страница, на которой мы вроде бы </description>
+      <pubDate>Sat, 26 Dec 2026 17:12:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125512</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
