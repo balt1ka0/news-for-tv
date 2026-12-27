@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:49:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:55:07 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Маршрутизация запросов в LLM как задача управления</title>
-      <link>https://habr.com/ru/companies/bothub/articles/1125802/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125802</link>
-      <description>У всякой команды, держущей LLM в продакшене, со временем вырастает портфель моделей. Условно, дешевые берут на себя рутину, средние тянут основной поток, а флагманам достаются особенно тяжелые случаи. Внутри такого портфеля цены могут весьма различаться. Логичный шаг — это роутер, когда запросы классифицируются и прикидывается сложность, после отправляется его той модели, которой подходит по характеристикам. Этот шаг вполне рабочий, но у него есть несколько слепых зон. Например, своё суждение ро</description>
-      <pubDate>Sun, 27 Dec 2026 17:38:32 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/bothub/articles/1125802/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125802</guid>
+      <title>Почему ИИ никогда не будет нести ответственность</title>
+      <link>https://habr.com/ru/articles/1125820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125820</link>
+      <description>Давеча на Хабре наткнулся на интересную дискуссию об ответственности ИИ и решил стряхнуть пыль со своего юридического образования. Как руководителю компании мне очень нравится идея, что искусственный интеллект будет самостоятельно нести ответственность за свои ошибки. А вот как клиенту компании, руководителю которой тоже понравилась эта идея, мне уже не так весело. Читать далее</description>
+      <pubDate>Sun, 27 Dec 2026 21:19:25 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125820</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Vodafone says cyberattack affected ‘limited information about some customers’</title>
-      <link>https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/</link>
-      <description>Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers."</description>
-      <pubDate>Sun, 27 Dec 2026 17:18:49 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/</guid>
+      <title>Как мне пришлось стать из солодевелопера солобезопасником, и как я настроил агентов на защиту от атак на мой сервис</title>
+      <link>https://habr.com/ru/articles/1125466/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125466</link>
+      <description>Я - солодевелопер. Делаю один финансовый сервис, и судя по всему достаточно успешно: в последнее время меня нон-стоп атакуют из дата-центров со всего мира. Сводка по последней атаке выглядит так: Первые трое суток, когда это началось несколько месяцев назад, я практически не спал - к такому напору я оказался совсем не готов. Наверное, мне повезло - ничего не украли, никуда не пролезли, но я ходил по очень тонкому льду. Все происходило так: в режиме реального времени я видел, куда пытаются пролез</description>
+      <pubDate>Sun, 27 Dec 2026 21:02:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125466/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125466</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Тайна исчезнувшей цивилизации-3: Гассульская культура и ее влияние на ближневосточные культы (реконструкция)</title>
+      <link>https://habr.com/ru/articles/1125464/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125464</link>
+      <description>Продолжение. Начало в статьях “Тайна исчезнувшей цивилизации:” и “Тайна исчезнувшей цивилизации-2:” . В этой статье мы докажем существование культа гассульской богини-ткачихи, о котором ученые пока даже не подозревают, представим косвенные доказательства того, что гассульская культура никуда не исчезла, а наоборот — дала импульс всей ближневосточной культуре, и узнаем, кто же на самом деле спрятал клад из Нахаль-Мишмара. Читать далее</description>
+      <pubDate>Sun, 27 Dec 2026 20:04:11 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125464/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125464</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>LLM Wiki + Beads — что агент знает и что он делает</title>
+      <link>https://habr.com/ru/articles/1125836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125836</link>
+      <description>Wiki хорошо отвечает на вопрос «что мы знаем о системе». Но в многодневной работе агенту каждое утро нужно другое: где мы остановились, что уже проверено и чего пока нельзя делать. Статусы, записанные в wiki, быстро устаревают, но продолжают находиться поиском, а план в Markdown через пару сессий перестаёт отличать проверенный вывод от гипотезы. Рассказываю, как разделил память coding-агента на две части. LLM Wiki с поиском QMD хранит выводы и их основания, Beads — ход работ в виде графа задач с</description>
+      <pubDate>Sun, 27 Dec 2026 19:57:45 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125836</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Написание технических статей стало совершенно бессмысленным</title>
+      <link>https://habr.com/ru/articles/1125834/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125834</link>
+      <description>В свете активного освоения ИИ я переосмыслил свои статьи на хабре и понял что они целиком потеряли актуальность. Сейчас никому не интересны подробности запуска кубера на мини ноде на ладоне, или построение графиков на основе mikrotik / victorialogs. ИИ даже на локальной видюхе с 8G VRAM сделает то что описано и, даже, наверняка, лучше. Главное - правильно описать задачу. Кажется что технические подробности (и привет, математики !) потеряли вообще какой-то смысл. Статьи станут примерно такими - "</description>
+      <pubDate>Sun, 27 Dec 2026 19:55:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125834/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125834</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Как я слежу за командой ИИ-агентов по выражению лица их руководителя</title>
+      <link>https://habr.com/ru/articles/1125550/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125550</link>
+      <description>Разработка с использованием ИИ-агентов становится привычным делом: даже у проекта, которому автор уделяет внимание только по вечерам, теперь может быть «команда», которая пишет код и разбирает задачи сутками напролёт. С выходом новых моделей такой команде можно поручать всё больше. Высокая автономность агентов напрямую влияет на темп работы, стремительно повышая его и требуя, если не досконально контролировать процесс, то хотя бы наблюдать за ним. И такое наблюдение само по себе можно стать прив</description>
+      <pubDate>Sun, 27 Dec 2026 19:44:20 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125550/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125550</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
+      <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
+      <description>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</description>
+      <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Asia-Pacific ends 2026 on high cyber alert</title>
-      <link>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</link>
-      <description>Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.</description>
-      <pubDate>Sun, 27 Dec 2026 17:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>[Перевод] Улучшение эвристик для поиска пути A*</title>
-      <link>https://habr.com/ru/articles/1116642/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116642</link>
-      <description>В 2005 году Google представила сервис Google Maps, позволяющий перетаскивать карту, а не перезагружать страницу, как это делали MapQuest и другие карты. Эта фича привлекла всеобщее внимание. Но моё внимание привлекла фича, добавленная в 2007 году: пользователь теперь мог перетаскивать точки начала/конца маршрута , а сервис автоматически пересчитывал кратчайший путь. То есть у Google появился быстрый поиск пути A* для всего мира, в котором миллионы дорог. Как компании это удалось? Я уже исследова</description>
-      <pubDate>Sun, 27 Dec 2026 16:53:11 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1116642/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116642</guid>
+      <title>Пример использования Bootstrap</title>
+      <link>https://habr.com/ru/articles/1125830/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125830</link>
+      <description>Всем привет. Как использовать Bootstrap найдете в документации по ссылке: https://getbootstrap.su/ Там ничего сложного (базовые знания html). А так покажу до и после: Читать далее</description>
+      <pubDate>Sun, 27 Dec 2026 18:51:17 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125830/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125830</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Ahrefs DR4 на восьми доменах: 0 для рабочих сайтов, 27 для ошибки 404 и конец общей линейки</title>
-      <link>https://habr.com/ru/articles/1125786/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125786</link>
-      <description>В ноябре 2026 года Ahrefs выкатил превью Domain Rating 4 (DR4) и собирался перевести на него индекс к 1 декабря. После критики сообщества запуск отложили , а к 23 декабря формулу так и не успокоили: между пересчётами оценки отдельных доменов пролетают по 25 пунктов вверх и обратно в ноль за считанные дни. Для нас проблема не в том, что какие-то сайты потеряли баллы. Сам по себе Domain Rating никогда ничего не значил для поисковиков — ни Google, ни «Яндекс» на него не смотрят. Вся практическая по</description>
-      <pubDate>Sun, 27 Dec 2026 16:22:47 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125786/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125786</guid>
+      <title>Рак митохондрии и BDNF</title>
+      <link>https://habr.com/ru/articles/1125826/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125826</link>
+      <description>В опухолевых клетках я насчитал 93,2% всех обнаруженных молекулярных меток BDNF. Уже прикидывал, как сформулировать этот результат, когда решил добавить в таблицу ещё одну колонку. Идентификатор пациента. Первые две строки заняли почти весь график. Читать далее</description>
+      <pubDate>Sun, 27 Dec 2026 18:33:04 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125826/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125826</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как мы разложили историю российского IT на 11 тыс эпизодов</title>
-      <link>https://habr.com/ru/articles/1125784/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125784</link>
-      <description>Представьте, что вы записываете историю целой отрасли. Два издания называют разную сумму одной и той же сделки. О заметном конструкторе известно многое, кроме пяти лет его жизни. А ИИ, который помогает собирать факты, уверенно приносит ссылку, составленную по догадке. Что из этого записать в справочник и как? С этими вопросами я столкнулся в декабре. Ещё в ноябре я задумал серию постов о людях нашей индустрии, которых уже нет. До постов руки не дошли, зато из этой мысли вырос открытый справочник</description>
-      <pubDate>Sun, 27 Dec 2026 16:17:25 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125784/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125784</guid>
+      <title>Я создал свой ЯП, используя нейросети (что получилось)</title>
+      <link>https://habr.com/ru/articles/1125818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125818</link>
+      <description>Не самая увлекательная (но и не сучная) История о создании своего языка с использованием ИИ и обзор этого языка Читать далее...</description>
+      <pubDate>Sun, 27 Dec 2026 18:12:26 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125818</guid>
       <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Два года с ИИ: опыт, боль и эра плохого года</title>
-      <link>https://habr.com/ru/articles/1125782/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125782</link>
-      <description>В начале 2025 я только начинал тыкать ИИ-шку. Помню, как впервые отдал чатугпт код на рефакторинг и получил на выходе такую фигню, что начал подбирать промпты, гуглить, экспериментировать и пытаться понять, как уменьшить количество галлюцинаций и заставить модель выдавать хоть что-то адекватное. Уже тогда я заметил у модели человеческую лень, причём в усиленном виде. Просишь выполнить задачу целиком, а получаешь половину реализации с комментарием о том, что остальное можно сделать по аналогии. Ч</description>
-      <pubDate>Sun, 27 Dec 2026 16:08:26 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125782/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125782</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Hardly anyone uses this surprisingly simple way to lower blood pressure</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261221080327.htm</link>
-      <description>A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.</description>
-      <pubDate>Sun, 27 Dec 2026 16:03:59 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/12/261221080327.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
-    </item>
-    <item>
-      <title>Шесть моделей написали тетрис с ботом. Три вспомнили одни и те же коэффициенты</title>
-      <link>https://habr.com/ru/articles/1125778/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125778</link>
-      <description>Шесть языковых моделей получили один и тот же промпт: написать тетрис и бота, который сам в него играет. Ответы разошлись в цене в 151 раз, а результаты почти совпали. Причина нашлась в коде: пять ботов из шести опираются на два известных набора весов, которым больше десяти лет. Почему я вообще это проверяю? При выходе новой модели, особенно флагмана, идет намеренный маркетинговый шум и те самые +3% к каждому бенчмарку. По делу почти никакой информации нет. Чтобы действительно проверить модель, </description>
-      <pubDate>Sun, 27 Dec 2026 16:01:15 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125778/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125778</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield</title>
-      <link>https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/</link>
-      <description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.</description>
-      <pubDate>Sun, 27 Dec 2026 16:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/</guid>
-      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
