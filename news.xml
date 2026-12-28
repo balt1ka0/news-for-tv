@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:57:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:24:46 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Плыть, не видя горизонта. Зачем я снимал независимую фантастику?</title>
-      <link>https://habr.com/ru/articles/1115260/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115260</link>
-      <description>Я снял полнометражный фильм «Тупик». Это независимая фантастика. И тут, по идее, должна идти вдохновляющая история, как мне не хватало твердой фантастики в кино, как я с детства любил книгу-источник и манифест в таком ключе. А на самом деле я не знаю, зачем вообще снял это кино. Точнее, не знал еще пару дней назад. И мне захотелось самому разобраться – зачем и куда я потратил столько лет. А то выходило, будто все вышло просто так. Хотя снять фильм просто так вроде бы нельзя. Это точно было не дл</description>
-      <pubDate>Mon, 28 Dec 2026 00:51:42 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1115260/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115260</guid>
+      <title>Социометрия Морено глазами учителя: чтобы каждого ученика кто-то выбрал</title>
+      <link>https://habr.com/ru/articles/1126032/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126032</link>
+      <description>Почти в каждом классе есть ребёнок, которого никто не выбирает в пару. Ещё в 1930-х психиатр Якоб Морено, придумавший социометрию, рисовал такие классы графами. Если дети всегда садятся с кем хотят, этот граф застывает: те же пары, те же одиночки. Я долго не знал, что с этим делать, пока не наткнулся на способ, которым составляют турниры «каждый с каждым»: по такому расписанию за четверть каждый ученик поработает с каждым. Читать далее</description>
+      <pubDate>Mon, 28 Dec 2026 09:14:33 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126032/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126032</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Домашняя генерация на Qwen4: ~23 ток/с. Рабочее место за 6 368 рублей</title>
-      <link>https://habr.com/ru/articles/1125872/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125872</link>
-      <description>Вместо вступления Куплено на Авито: Материнка Tyan S2932 с двумя CPU Opteron и 64 гб DDR2 - 3 868 руб. P104-100 8 гб, это майнинговая GTX 1070 - 2 500 руб. Итого: 6 368 руб. На Хабре постоянно выходят статьи про локальные нейросети. Почти всегда там рассказывают про барское железо, которое стоит конь и ждать его тоже конь. После такого кажется, что локальная LLM - это для тех, у кого лишние полмиллиона. У меня вышло иначе и началось это случайно. Откуда взялась идея Я, некоторое время назад, рас</description>
-      <pubDate>Mon, 28 Dec 2026 00:35:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125872/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125872</guid>
+      <title>Basalt-Ampere. Да здравствует Ampere</title>
+      <link>https://habr.com/ru/articles/1126028/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126028</link>
+      <description>Как я выжимал максимум из Qwen4-35B-A3B на RTX 3080 с 20 ГБ памяти под Windows Цель эксперимента - получить максимальную производительность Qwen4-35B-A3B на RTX 3080 с 20 ГБ памяти. На одном и том же запросе с входом в 29 408 токенов llama.cpp выдавал короткий JSON со скоростью 99,73 ток/с, а Basalt-Ampere - 385,34 ток/с . Оба ответа верны. Для прямого сравнения я зафиксировал окно в 65 536 токенов и подавал обоим серверам одни и те же файлы. Отдельно измерял скорость обработки входа, скорость г</description>
+      <pubDate>Mon, 28 Dec 2026 09:09:01 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126028/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126028</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке</title>
-      <link>https://habr.com/ru/articles/1125866/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125866</link>
-      <description>Сможет ли крошечная модель от Telegram обогнать Whisper и GigaAM, если ей оставить только процессор, а соперникам дать видеокарту? На 775 коротких записях TinyASR справилась быстрее обеих моделей. Дали им одну длинную планёрку, и порядок на финише поменялся. А потом мы всё-таки дали TinyASR видеокарту. Сравнить результаты</description>
-      <pubDate>Sun, 27 Dec 2026 23:57:13 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125866/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125866</guid>
+      <title>ИИ не заменил разработчиков. Он сломал процессы вокруг них</title>
+      <link>https://habr.com/ru/companies/timeweb/articles/1125794/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125794</link>
+      <description>Если сравнить мой обычный рабочий день в январе 2026 года и сейчас, в конце декабря, разница оказывается больше, чем за предыдущие три года вместе взятые. Вокруг ИИ в этом году особенно много крайностей: в ленте постоянно сменяют друг друга тексты в духе «агенты нас всех заменят» и восторженные рассказы про дивный новый мир. Мне ближе спокойный взгляд по фактам: за этот год агентская разработка перестала быть экспериментом на полях и добралась до самых скучных и инерционных вещей вроде процессов</description>
+      <pubDate>Mon, 28 Dec 2026 09:05:12 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/timeweb/articles/1125794/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125794</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Чем заняться в праздники: бесплатные курсы по DevOps, K8s, бизнесу, журналистике, корректуре и т.п. на damn.academy</title>
-      <link>https://habr.com/ru/articles/1125864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125864</link>
-      <description>Damn.academy не стоит на месте. Прямо сейчас активно идет работа над несколькими новыми курсами и профессиями и допиливанием уже открытых. Скорее всего, до середины января буду плотно заниматься только ими + тремя курсами для редакторов (карьера редактора, построение контент-стратегии, ИТ-редактура). Уже сейчас можно посмотреть на промежуточные результаты по большинству из них и оставить на сайте свои комментарии и пожелания (пока контент в новых курсах сыроват, язык плоховат, так что не пугайте</description>
-      <pubDate>Sun, 27 Dec 2026 23:00:42 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125864</guid>
+      <title>Гуманоидные роботы: когда они появятся в каждом доме?</title>
+      <link>https://habr.com/ru/companies/ruvds/articles/1123560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123560</link>
+      <description>Рабство было частью жизни многих обществ на протяжении тысячелетий. Казалось бы, в современном мире ему давно не должно быть места, но это не так. Например, в Бразилии тысячи людей до сих пор работают в чужих домах практически в положении рабов. Ещё детьми их забирали из бедных сельских семей , обещая лучшую жизнь. В итоге они годами убирают, готовят и присматривают за детьми своих хозяев, иногда обслуживая несколько поколений одной семьи . При этом хозяева не считают себя эксплуататорами: они у</description>
+      <pubDate>Mon, 28 Dec 2026 09:00:11 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ruvds/articles/1123560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123560</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как я решил сэкономить на мониторинге видеорекламы и при чём тут шоколадный батончик</title>
-      <link>https://habr.com/ru/articles/1125862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125862</link>
-      <description>Открываю я как-то в декабре карточку ролика, который мой сборщик поймал на RUTUBE. Включаю ролик. Там рекламируют шоколадный батончик. Смотрю, кто в карточке указан рекламодателем. А там компания, которая производит средства женской гигиены. Я, конечно, допускаю, что, пока я занимался разработкой этого софта, ребята могли довольно-таки сильно диверсифицировать свой бизнес. Но меня больше всего порадовало другое. По этому рекламодателю у меня было восемь подтверждений. Читать далее</description>
-      <pubDate>Sun, 27 Dec 2026 22:54:10 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125862</guid>
+      <title>Аутентификация и авторизация ИИ-агентов</title>
+      <link>https://habr.com/ru/articles/1126018/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126018</link>
+      <description>Обзор моделей доступа для ИИ-агентов: от статических ключей и сервисных учёток до workload identity, делегирования через OAuth 2.0 Token Exchange и разрешений на одну операцию с Rich Authorization Requests. Разбираем, как совместить права агента, права пользователя и рамки задачи, где эти проверки должны выполняться в архитектуре с MCP и что происходит с полномочиями, когда агент передаёт работу субагенту. Читать далее</description>
+      <pubDate>Mon, 28 Dec 2026 08:59:51 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126018/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126018</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как я за день сделал себе симулятор местоположения</title>
-      <link>https://habr.com/ru/articles/1125860/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125860</link>
-      <description>Была одна линия сборки. Мы её собирали и, соответственно, тестировали. В конце стоял принтер, который печатал этикетки, и на этикетке печаталось местоположение: страна производства, город, завод. Это давало traceability, прослеживаемость. Цепочка была такая: GPS-трекер, компьютер, принтер. Принтер получал данные из геолокации компьютера. Читать далее</description>
-      <pubDate>Sun, 27 Dec 2026 22:47:13 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125860/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125860</guid>
+      <title>НДС на зарубежные покупки в 2027 году. Что перепутали СМИ и кому придётся платить?</title>
+      <link>https://habr.com/ru/articles/1126014/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126014</link>
+      <description>Читаю, что пишут по поводу введения с 1 января НДС на зарубежные покупки, и у меня складывается впечатление, что до настоящего времени всю импортную технику в Россию завозили без уплаты НДС. Разве российские организации, которые ввозят из Китая те же смартфоны для последующей реализации, сейчас НДС не платят? Платят. И по ставке 22% платят уже почти год, с 1 января 2026 года. А вот если я как физическое лицо закажу телефон у китайского продавца с доставкой из Китая в Россию на моё имя, меня эти </description>
+      <pubDate>Mon, 28 Dec 2026 08:58:42 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126014/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126014</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>От коннектома дрозофилы до человеческого бессмертия. Как я придумал «Инерцию Пустоты»</title>
-      <link>https://habr.com/ru/articles/1125858/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125858</link>
-      <description>Виртуальная муха чистит передними лапками запылившиеся усики. Как нейробиолог я понятия не имею, чувствует ли она при этом хоть что-нибудь. А вот как писатель могу позволить себе предположить, что чувствует. Теперь представьте, что вы пришли в клинику на сканирование мозга. Закрыли глаза, а открыли их в новом, молодом и совершенно здоровом теле. Процедура прошла исключительно успешно. Осталось только зайти в соседний кабинет и сообщить об этом самому себе. «Рубеж» — научно-фантастический роман о</description>
-      <pubDate>Sun, 27 Dec 2026 22:35:16 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125858/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125858</guid>
+      <title>Почему мы девять лет не дарим клиентам новогодние подарки</title>
+      <link>https://habr.com/ru/articles/1126010/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126010</link>
+      <description>Меня зовут Алексей Постригайло, я старший партнер ИТ-интегратора «Энсайн». Обычно здесь я рассказываю о технологиях, наших проектах, удачных и не очень управленческих решениях. Но сегодня, в преддверии Нового года, хочется поговорить немного о другом. Девять лет назад мы с партнерами решили отказаться от корпоративных новогодних подарков. Средства, которые могли бы потратить на них, вместе с определенным процентом от годовой выручки компании мы стали направлять на адресную помощь детям с инвалид</description>
+      <pubDate>Mon, 28 Dec 2026 08:57:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126010/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126010</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Я решил проверить, на что способны ИИ-агенты в 3D — через 14 дней пришлось писать свой движок на Rust и WebGPU</title>
-      <link>https://habr.com/ru/articles/1125856/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125856</link>
-      <description>Вечером 13 декабря я не поверил, что нейросеть способна собрать приличную 3D-сцену в браузере, и решил проверить сам — без Unity и Blender. Через 14 дней спор вышел из-под контроля: пришлось чистить нейросетевой UI, чинить физику по стандартам ISO и писать свой рендерер на Rust и WebGPU, потому что Three.js сломался об Safari. Внутри — честные грабли, цифры и ссылка поиграть прямо в браузере. Читать далее</description>
-      <pubDate>Sun, 27 Dec 2026 22:35:12 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125856/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125856</guid>
+      <title>Сделал клон Advent of Code, но с визуальными пазлами — 50к игроков за месяц, читеры и сколько заработал</title>
+      <link>https://habr.com/ru/articles/1126006/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126006</link>
+      <description>Идея была простая: с 1 по 25 декабря каждый день открывается новый мини-пазл со своей механикой. Без скачивания и без обязательной регистрации, просто зайти с телефона или компьютера на 5-10 минут. 25 декабря открылся последний пазл. За месяц хотя бы один пазл прошло больше 50 тысяч игроков (на момент написания статьи, 26.12.2026 - 50 004), в сумме они решили мои пазлы больше 300 тысяч раз (306 451), а 4 405 человек дошли до самого конца и собрали все 25 звёзд. Ниже - коротко про то, как всё про</description>
+      <pubDate>Mon, 28 Dec 2026 08:52:48 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126006/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126006</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</title>
-      <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
-      <description>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."</description>
-      <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</guid>
-      <category>TechCrunch</category>
+      <title>Правда ли дорогая нейросеть экономит деньги: считаем цену задачи в digital</title>
+      <link>https://habr.com/ru/companies/bothub/articles/1125884/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125884</link>
+      <description>Я работаю с коммерческими и банковскими текстами. Когда копирайтер, редактор или SMM-специалист только начинает работать с нейросетями, он обычно смотрит на цену за миллион токенов в прайсе. Такой расчёт отвечает на вопрос, сколько стоит отправить модели один запрос. На вопрос, сколько стоит получить готовый рабочий результат, тариф не отвечает. На практике в SMM и копирайтинге почти никто не покупает самые тяжёлые модели, потому что переплата на текстах не окупается. Реальный выбор для новичка </description>
+      <pubDate>Mon, 28 Dec 2026 08:38:45 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/bothub/articles/1125884/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125884</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Tired of doomscrolling? Try these apps instead</title>
-      <link>https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/</link>
-      <description>It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.</description>
-      <pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/</guid>
-      <category>TechCrunch</category>
+      <title>Дубли имён в ZIP. Два вызова read() в Python вернули одну и ту же инструкцию</title>
+      <link>https://habr.com/ru/articles/1125990/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125990</link>
+      <description>В учебном ZIP-архиве две инструкции для печати. Первая задаёт ширину принта 80 мм, вторая увеличивает её до 95 мм. Скрипт дважды вызывает read() и оба раза получает width=95 . Если тест проверяет только количество результатов, он проходит. Обе инструкции лежат в архиве под одним именем job/print.txt . Чтобы прочитать каждую по отдельности, в Python достаточно передать методу ZipFile.read() объект ZipInfo из infolist() . Если же в очередь печати должна попасть ровно одна версия, сначала придётся </description>
+      <pubDate>Mon, 28 Dec 2026 08:37:24 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125990/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125990</guid>
+      <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
 </rss>
