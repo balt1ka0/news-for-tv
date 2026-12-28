@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:55:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:57:10 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Почему ИИ никогда не будет нести ответственность</title>
-      <link>https://habr.com/ru/articles/1125820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125820</link>
-      <description>Давеча на Хабре наткнулся на интересную дискуссию об ответственности ИИ и решил стряхнуть пыль со своего юридического образования. Как руководителю компании мне очень нравится идея, что искусственный интеллект будет самостоятельно нести ответственность за свои ошибки. А вот как клиенту компании, руководителю которой тоже понравилась эта идея, мне уже не так весело. Читать далее</description>
-      <pubDate>Sun, 27 Dec 2026 21:19:25 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125820</guid>
+      <title>Плыть, не видя горизонта. Зачем я снимал независимую фантастику?</title>
+      <link>https://habr.com/ru/articles/1115260/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115260</link>
+      <description>Я снял полнометражный фильм «Тупик». Это независимая фантастика. И тут, по идее, должна идти вдохновляющая история, как мне не хватало твердой фантастики в кино, как я с детства любил книгу-источник и манифест в таком ключе. А на самом деле я не знаю, зачем вообще снял это кино. Точнее, не знал еще пару дней назад. И мне захотелось самому разобраться – зачем и куда я потратил столько лет. А то выходило, будто все вышло просто так. Хотя снять фильм просто так вроде бы нельзя. Это точно было не дл</description>
+      <pubDate>Mon, 28 Dec 2026 00:51:42 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1115260/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1115260</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как мне пришлось стать из солодевелопера солобезопасником, и как я настроил агентов на защиту от атак на мой сервис</title>
-      <link>https://habr.com/ru/articles/1125466/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125466</link>
-      <description>Я - солодевелопер. Делаю один финансовый сервис, и судя по всему достаточно успешно: в последнее время меня нон-стоп атакуют из дата-центров со всего мира. Сводка по последней атаке выглядит так: Первые трое суток, когда это началось несколько месяцев назад, я практически не спал - к такому напору я оказался совсем не готов. Наверное, мне повезло - ничего не украли, никуда не пролезли, но я ходил по очень тонкому льду. Все происходило так: в режиме реального времени я видел, куда пытаются пролез</description>
-      <pubDate>Sun, 27 Dec 2026 21:02:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125466/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125466</guid>
+      <title>Домашняя генерация на Qwen4: ~23 ток/с. Рабочее место за 6 368 рублей</title>
+      <link>https://habr.com/ru/articles/1125872/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125872</link>
+      <description>Вместо вступления Куплено на Авито: Материнка Tyan S2932 с двумя CPU Opteron и 64 гб DDR2 - 3 868 руб. P104-100 8 гб, это майнинговая GTX 1070 - 2 500 руб. Итого: 6 368 руб. На Хабре постоянно выходят статьи про локальные нейросети. Почти всегда там рассказывают про барское железо, которое стоит конь и ждать его тоже конь. После такого кажется, что локальная LLM - это для тех, у кого лишние полмиллиона. У меня вышло иначе и началось это случайно. Откуда взялась идея Я, некоторое время назад, рас</description>
+      <pubDate>Mon, 28 Dec 2026 00:35:37 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125872/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125872</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Тайна исчезнувшей цивилизации-3: Гассульская культура и ее влияние на ближневосточные культы (реконструкция)</title>
-      <link>https://habr.com/ru/articles/1125464/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125464</link>
-      <description>Продолжение. Начало в статьях “Тайна исчезнувшей цивилизации:” и “Тайна исчезнувшей цивилизации-2:” . В этой статье мы докажем существование культа гассульской богини-ткачихи, о котором ученые пока даже не подозревают, представим косвенные доказательства того, что гассульская культура никуда не исчезла, а наоборот — дала импульс всей ближневосточной культуре, и узнаем, кто же на самом деле спрятал клад из Нахаль-Мишмара. Читать далее</description>
-      <pubDate>Sun, 27 Dec 2026 20:04:11 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125464/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125464</guid>
+      <title>TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке</title>
+      <link>https://habr.com/ru/articles/1125866/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125866</link>
+      <description>Сможет ли крошечная модель от Telegram обогнать Whisper и GigaAM, если ей оставить только процессор, а соперникам дать видеокарту? На 775 коротких записях TinyASR справилась быстрее обеих моделей. Дали им одну длинную планёрку, и порядок на финише поменялся. А потом мы всё-таки дали TinyASR видеокарту. Сравнить результаты</description>
+      <pubDate>Sun, 27 Dec 2026 23:57:13 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125866/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125866</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>LLM Wiki + Beads — что агент знает и что он делает</title>
-      <link>https://habr.com/ru/articles/1125836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125836</link>
-      <description>Wiki хорошо отвечает на вопрос «что мы знаем о системе». Но в многодневной работе агенту каждое утро нужно другое: где мы остановились, что уже проверено и чего пока нельзя делать. Статусы, записанные в wiki, быстро устаревают, но продолжают находиться поиском, а план в Markdown через пару сессий перестаёт отличать проверенный вывод от гипотезы. Рассказываю, как разделил память coding-агента на две части. LLM Wiki с поиском QMD хранит выводы и их основания, Beads — ход работ в виде графа задач с</description>
-      <pubDate>Sun, 27 Dec 2026 19:57:45 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125836</guid>
+      <title>Чем заняться в праздники: бесплатные курсы по DevOps, K8s, бизнесу, журналистике, корректуре и т.п. на damn.academy</title>
+      <link>https://habr.com/ru/articles/1125864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125864</link>
+      <description>Damn.academy не стоит на месте. Прямо сейчас активно идет работа над несколькими новыми курсами и профессиями и допиливанием уже открытых. Скорее всего, до середины января буду плотно заниматься только ими + тремя курсами для редакторов (карьера редактора, построение контент-стратегии, ИТ-редактура). Уже сейчас можно посмотреть на промежуточные результаты по большинству из них и оставить на сайте свои комментарии и пожелания (пока контент в новых курсах сыроват, язык плоховат, так что не пугайте</description>
+      <pubDate>Sun, 27 Dec 2026 23:00:42 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125864/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125864</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Написание технических статей стало совершенно бессмысленным</title>
-      <link>https://habr.com/ru/articles/1125834/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125834</link>
-      <description>В свете активного освоения ИИ я переосмыслил свои статьи на хабре и понял что они целиком потеряли актуальность. Сейчас никому не интересны подробности запуска кубера на мини ноде на ладоне, или построение графиков на основе mikrotik / victorialogs. ИИ даже на локальной видюхе с 8G VRAM сделает то что описано и, даже, наверняка, лучше. Главное - правильно описать задачу. Кажется что технические подробности (и привет, математики !) потеряли вообще какой-то смысл. Статьи станут примерно такими - "</description>
-      <pubDate>Sun, 27 Dec 2026 19:55:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125834/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125834</guid>
+      <title>Как я решил сэкономить на мониторинге видеорекламы и при чём тут шоколадный батончик</title>
+      <link>https://habr.com/ru/articles/1125862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125862</link>
+      <description>Открываю я как-то в декабре карточку ролика, который мой сборщик поймал на RUTUBE. Включаю ролик. Там рекламируют шоколадный батончик. Смотрю, кто в карточке указан рекламодателем. А там компания, которая производит средства женской гигиены. Я, конечно, допускаю, что, пока я занимался разработкой этого софта, ребята могли довольно-таки сильно диверсифицировать свой бизнес. Но меня больше всего порадовало другое. По этому рекламодателю у меня было восемь подтверждений. Читать далее</description>
+      <pubDate>Sun, 27 Dec 2026 22:54:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125862/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125862</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как я слежу за командой ИИ-агентов по выражению лица их руководителя</title>
-      <link>https://habr.com/ru/articles/1125550/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125550</link>
-      <description>Разработка с использованием ИИ-агентов становится привычным делом: даже у проекта, которому автор уделяет внимание только по вечерам, теперь может быть «команда», которая пишет код и разбирает задачи сутками напролёт. С выходом новых моделей такой команде можно поручать всё больше. Высокая автономность агентов напрямую влияет на темп работы, стремительно повышая его и требуя, если не досконально контролировать процесс, то хотя бы наблюдать за ним. И такое наблюдение само по себе можно стать прив</description>
-      <pubDate>Sun, 27 Dec 2026 19:44:20 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125550/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125550</guid>
+      <title>Как я за день сделал себе симулятор местоположения</title>
+      <link>https://habr.com/ru/articles/1125860/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125860</link>
+      <description>Была одна линия сборки. Мы её собирали и, соответственно, тестировали. В конце стоял принтер, который печатал этикетки, и на этикетке печаталось местоположение: страна производства, город, завод. Это давало traceability, прослеживаемость. Цепочка была такая: GPS-трекер, компьютер, принтер. Принтер получал данные из геолокации компьютера. Читать далее</description>
+      <pubDate>Sun, 27 Dec 2026 22:47:13 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125860/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125860</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
-      <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
-      <description>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</description>
-      <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</guid>
+      <title>От коннектома дрозофилы до человеческого бессмертия. Как я придумал «Инерцию Пустоты»</title>
+      <link>https://habr.com/ru/articles/1125858/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125858</link>
+      <description>Виртуальная муха чистит передними лапками запылившиеся усики. Как нейробиолог я понятия не имею, чувствует ли она при этом хоть что-нибудь. А вот как писатель могу позволить себе предположить, что чувствует. Теперь представьте, что вы пришли в клинику на сканирование мозга. Закрыли глаза, а открыли их в новом, молодом и совершенно здоровом теле. Процедура прошла исключительно успешно. Осталось только зайти в соседний кабинет и сообщить об этом самому себе. «Рубеж» — научно-фантастический роман о</description>
+      <pubDate>Sun, 27 Dec 2026 22:35:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125858/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125858</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Я решил проверить, на что способны ИИ-агенты в 3D — через 14 дней пришлось писать свой движок на Rust и WebGPU</title>
+      <link>https://habr.com/ru/articles/1125856/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125856</link>
+      <description>Вечером 13 декабря я не поверил, что нейросеть способна собрать приличную 3D-сцену в браузере, и решил проверить сам — без Unity и Blender. Через 14 дней спор вышел из-под контроля: пришлось чистить нейросетевой UI, чинить физику по стандартам ISO и писать свой рендерер на Rust и WebGPU, потому что Three.js сломался об Safari. Внутри — честные грабли, цифры и ссылка поиграть прямо в браузере. Читать далее</description>
+      <pubDate>Sun, 27 Dec 2026 22:35:12 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125856/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125856</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</title>
+      <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
+      <description>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."</description>
+      <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Пример использования Bootstrap</title>
-      <link>https://habr.com/ru/articles/1125830/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125830</link>
-      <description>Всем привет. Как использовать Bootstrap найдете в документации по ссылке: https://getbootstrap.su/ Там ничего сложного (базовые знания html). А так покажу до и после: Читать далее</description>
-      <pubDate>Sun, 27 Dec 2026 18:51:17 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125830/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125830</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Рак митохондрии и BDNF</title>
-      <link>https://habr.com/ru/articles/1125826/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125826</link>
-      <description>В опухолевых клетках я насчитал 93,2% всех обнаруженных молекулярных меток BDNF. Уже прикидывал, как сформулировать этот результат, когда решил добавить в таблицу ещё одну колонку. Идентификатор пациента. Первые две строки заняли почти весь график. Читать далее</description>
-      <pubDate>Sun, 27 Dec 2026 18:33:04 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125826/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125826</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Я создал свой ЯП, используя нейросети (что получилось)</title>
-      <link>https://habr.com/ru/articles/1125818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125818</link>
-      <description>Не самая увлекательная (но и не сучная) История о создании своего языка с использованием ИИ и обзор этого языка Читать далее...</description>
-      <pubDate>Sun, 27 Dec 2026 18:12:26 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125818</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Tired of doomscrolling? Try these apps instead</title>
+      <link>https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/</link>
+      <description>It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.</description>
+      <pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/</guid>
+      <category>TechCrunch</category>
     </item>
   </channel>
 </rss>
