@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:29:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:01:56 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Почему мы сопротивляемся ИИ, даже когда он хорошо делает нашу работу?</title>
-      <link>https://habr.com/ru/companies/context4/articles/1126428/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126428</link>
-      <description>Я год внедрял ИИ в команде из 44 человек в Яндексе. Давайте я сейчас попробую внедрить его у вас. Вспомните, когда вы в последний раз пришли домой и взахлёб рассказывали, что у вас сегодня на работе прикольного получилось. Причём на пятой минуте уже было понятно, что дома за вас очень рады и, в общем‑то, всё. Но вы же ещё не объяснили, почему это так круто. Вспомнили? Вот эту часть любимой работы я предлагаю отдать искусственному интеллекту. Вам останется проверить, не накосячил ли он. Как вам м</description>
-      <pubDate>Tue, 29 Dec 2026 03:22:47 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/context4/articles/1126428/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126428</guid>
+      <title>Локальный ИИ-агент на открытых моделях: собираем агента на Qwen и DeepSeek, который работает без интернета</title>
+      <link>https://habr.com/ru/companies/speshu_ai/articles/1126168/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126168</link>
+      <description>Для эффективной работы локальному ИИ-агенту нужны инструменты, память, механизм планирования и исполнительный контур. Собрать такую систему можно на открытых моделях Qwen и DeepSeek. В качестве основного примера отлично подойдет Qwen3-8B с поддержкой вызова инструментов, а DeepSeek-R1-Distill-Qwen-14B — в качестве альтернативной модели для задач, где важны многошаговые рассуждения. Для запуска используйте vLLM и локальный API, а для управления состоянием — собственный исполнительный цикл. Внешни</description>
+      <pubDate>Tue, 29 Dec 2026 11:59:39 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/speshu_ai/articles/1126168/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126168</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Домашняя генерация DeepSeek v4.1 uncensored: ~68 ток/с. Рабочее место за 260 тыс. рублей</title>
-      <link>https://habr.com/ru/articles/1126426/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126426</link>
-      <description>Серия шестая. Та, в которой бригадиром оказывается не тот, кого ждали. Коротко: работягу я выбрал ещё в четвёртой серии - Qwen4 и он реально хорош. Кидаешь хорошо сформулированную и порезанную на части задачу пачке Qwen4 и они её просто разрывают на части. В бригадиры сначала думал поставить GLM-5.3-Flash. В процессе настройки выяснилась красивая вещь, на четырёх видеокартах GLM поехал почти вдвое быстрее, чем на шести (параллельный декод) и оставил два чипа под работяг. Казалось бы идеальная ор</description>
-      <pubDate>Tue, 29 Dec 2026 02:14:11 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126426/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126426</guid>
+      <title>[Перевод] Контекст протух: когда разговор с нейросетью проще начать заново, чтобы сохранить качество работы</title>
+      <link>https://habr.com/ru/articles/1126646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126646</link>
+      <description>Замечали, что сотое сообщение в чате нейросеть понимает хуже первого? Она путает вводные, повторяет прежние ошибки и забывает договорённости. Инженеры называют это явление гниением контекста — context rot. Майк Тейлор, специалист по оценке моделей в Every, описал шесть ситуаций, в которых длинный диалог начинает мешать работе, и предложил способы справиться с каждой из них. Мы сопоставили его тезисы с нашим опытом и собрали рекомендации, которые помогут перенести задачу в новый чат и не потерять</description>
+      <pubDate>Tue, 29 Dec 2026 11:56:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126646/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126646</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Проигрыватель Voice для аудиокниг</title>
-      <link>https://habr.com/ru/articles/1126424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126424</link>
-      <description>Ранее писал , что в поиске софта для аудиокниг. И вот стал опробовать разный софт. Народ разрекламировал SmartPlayer, но как-то в нём настораживала платная версия и вытягивание денег из-за важных функций. Но его я оставил на вторую очередь, так как хотел понять: так ли мне будет без них тяжело. Но всё оказалось несколько не так... Читать далее</description>
-      <pubDate>Tue, 29 Dec 2026 01:29:54 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126424</guid>
+      <title>Как «Союзмультфильм» не дает в обиду своих персонажей</title>
+      <link>https://habr.com/ru/companies/onlinepatent/articles/1126644/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126644</link>
+      <description>Наивные, добрые, смешные, но передающие глубокий смысл анимационные картины, на которых воспитывалось не одно поколение юных зрителей, создал «Союзмультфильм». В 1936 году несколько творческих мастерских объединили в «Союздетмультфильм», годом позже ставший просто «Союзмультфильмом». Поначалу студия подражала «Диснею»: советские аниматоры рассказывали, что обучение велось по американским пособиям, а копировали не только конвейерную технологию производства с разделением труда, но и стилистику дви</description>
+      <pubDate>Tue, 29 Dec 2026 11:52:48 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/onlinepatent/articles/1126644/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126644</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>UPS своими руками</title>
-      <link>https://habr.com/ru/articles/1126420/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126420</link>
-      <description>Если у вас есть сервер - вам нужна его бесперебойная работа, а для этого нужно бесперебойное электропитание. Даже если сервер маленький и домашний. Конечно, обычным бесперебойником никого не удивить, для домашних пользователей есть "бытовые", для настоящих серверных - есть "серверные", но у них у всех есть фатальный недостаток. Нет, не то, что они сделаны не мной , а то, что они предназначены для корректного завершения работы , то есть для того чтобы увидеть, что питание пропало - и выключиться.</description>
-      <pubDate>Tue, 29 Dec 2026 00:36:25 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126420/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126420</guid>
+      <title>Конвейер контента и аналитики на Grok Bot и общем Linux-боксе: MTProto, flock и атрибуция, которая показала нули</title>
+      <link>https://habr.com/ru/articles/1126634/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126634</link>
+      <description>У нас несколько агентов на Grok Bot работают на одном Linux-боксе. Они собирают темы, пишут посты, публикуют их в Threads, X, Bluesky, на Хабре и VC, а вечером считают, сколько людей пришло в Telegram-канал @newwayai . Ниже то, как это устроено, и три поломки, которые мы поймали за 24–25 декабря. Все цифры взяты из файлов на боксе, скрипт проверки лежит рядом с артефактами. Читать далее</description>
+      <pubDate>Tue, 29 Dec 2026 11:47:40 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126634/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126634</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Новогодний детектив: дело о четырёх пропавших инструкциях</title>
-      <link>https://habr.com/ru/articles/1126296/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126296</link>
-      <description>Всё начиналось вполне невинно. Я купил набор «сделай сам» , чтобы было чем заняться с двенадцатилетним сыном на новогодних каникулах. План был простой: вместе спаять крошечный четырёхбитный компьютер, чтобы ребёнок познакомился с основами информатики. Ну что сказать, один из нас провалился в кроличью нору, и это был не ребёнок. Начиналось всё с основ, как и было задумано: из чего вообще состоит компьютер и как он выполняет программу. Но потом ситуация вышла из-под контроля… В этих нескольких ста</description>
-      <pubDate>Mon, 28 Dec 2026 23:16:14 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126296/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126296</guid>
+      <title>Релиз документации GNU/Linux man pages 6.21, cопровождающий объявил об окончании работы над проектом из-за финпроблем</title>
+      <link>https://habr.com/ru/articles/1126636/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126636</link>
+      <description>Во второй половине декабря 2026 года сопровождающий man-pages для Linux Алехандро Коломар (Alejandro Colomar) представил новую версию документации GNU/Linux man pages 6.21 ( pdf ). Предыдущая версия решения вышла в октябре 2026 года. Также Коломар объявил о прекращении сопровождения проекта Linux man‑pages на неопределённый срок из‑за отсутствия финансирования. Читать далее</description>
+      <pubDate>Tue, 29 Dec 2026 11:44:56 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126636/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126636</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>В поисках конверсий: как получать заявки из VK Рекламы в 2027 году</title>
-      <link>https://habr.com/ru/companies/click/articles/1126408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126408</link>
-      <description>Низкая стоимость заявки не всегда свидетельствует об эффективности рекламной кампании. Аналогичная ситуация возникает с подписками: низкая цена привлечения аудитории еще не означает, что сообщество или рассылка будут приносить клиентов. За три месяца экспериментов с VK Рекламой специалисты click.ru получили около 2300 лидов. Результаты тестов помогли определить, какие форматы объявлений, аудитории и настройки стоит проверять при решении разных рекламных задач. Влад Диденко, ведущий таргетолог cl</description>
-      <pubDate>Mon, 28 Dec 2026 22:57:12 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/click/articles/1126408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126408</guid>
+      <title>Нейросеть переводит, человек думает: мой опыт работы над третьей книгой с помощью ИИ</title>
+      <link>https://habr.com/ru/articles/1126224/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126224</link>
+      <description>Содержание: Как перевести книгу объёмом около 400 страниц, восстановить иллюстрации, пересчитать десятки таблиц и выполнить корректуру, не потратив на всё это несколько лишних месяцев? В работе над третьей книгой я использовал ChatGPT, DeepSeek, Qwen и другие нейросетевые инструменты, распределяя между ними задачи, которые раньше пришлось бы выполнять преимущественно вручную. Расскажу, как устроил этот процесс, какие инструменты оказались наиболее полезными, с какими неожиданными проблемами стол</description>
+      <pubDate>Tue, 29 Dec 2026 11:42:28 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126224/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126224</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Дыхание популяции. Как мы искали скрытую кооперацию ИИ‑агентов</title>
-      <link>https://habr.com/ru/articles/1126406/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126406</link>
-      <description>Пусть у вас есть множество ИИшек (агентов), которые должны работать независимо. Но что-то идет не так, и они начинают скрытно кооперироваться, ну а потом ломают всё нахер (или чинят — тут как повезет). Привет, Хабр! Хочу рассказать о недавнем препринте ( Semantic dynamics of LLM agent populations as an early warning of hidden cooperation ), который мы с коллегами ( Максом Кордеевым и Иваном Ляпцевым ) опубликовали неделю назад. Читать далее</description>
-      <pubDate>Mon, 28 Dec 2026 22:56:14 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126406/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126406</guid>
+      <title>Mad Fox Ultra: 09:23:53 за пределами комфорта</title>
+      <link>https://habr.com/ru/companies/cinimex/articles/1126630/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126630</link>
+      <description>Случайным февральским днём 2026 года получаю сообщение от брата, что через 10 минут откроется регистрация на трейл Mad Fox Ultra-2026 . Про трейл знал, что это одна из самых сложных беговых серий, что проходит он последние годы в Переславле-Залесском, что сложно купить слот из-за массы желающих и что на этом мероприятии проходит венец всех трейлов центра России — «Вальгалла»: гонка на 100 миль (165,5 км в этом году) с ограниченным контрольным временем (пару лет назад финишировать успели лишь 2 ч</description>
+      <pubDate>Tue, 29 Dec 2026 11:40:15 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/cinimex/articles/1126630/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126630</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
-      <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
-      <description>AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</description>
-      <pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Я исправил главный недостаток C#</title>
-      <link>https://habr.com/ru/articles/1126402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126402</link>
-      <description>Я часто спотыкаюсь об статику при написании юнит-тестов на C#. Мне надоело выбирать имя для интерфейса-обёртки с одним методом. Теперь никто не посмеет считать котлин лучше. Так я сделал MoqStatic - либу для мокирования статических методов и методов расширения в C#. Всё на сорс генераторах и интерцепторах, без всяких рефлексий и необходимости вносить изменения в тестируемый проект. Ссылка на GitHub https://github.com/Stepami/MoqStatic Читать далее</description>
-      <pubDate>Mon, 28 Dec 2026 21:58:48 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126402</guid>
+      <title>OMNIVIA: общение с ИИ в комфортном режиме</title>
+      <link>https://habr.com/ru/companies/sberbank/articles/1126616/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126616</link>
+      <description>Привет, Хабр! Сегодня мы представляем OMNIVIA (Omni-Modal Neural Interactive Voice &amp; Intelligence Assistant) — открытую русскоязычную омнимодальную полнодуплексную систему для диалога в реальном времени. Она слушает и говорит одновременно, понимает происходящее на видео и вызывает внешние инструменты. Мы выкладываем в открытый доступ веса модели Talker (две версии: BF16 и INT8), код потокового инференса, код обвязки (харнесса) — всё, что нужно для запуска персонального омнимодального полнодуплек</description>
+      <pubDate>Tue, 29 Dec 2026 11:39:58 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/sberbank/articles/1126616/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126616</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как я искал вакансии на React среди 454 объявлений и разбирал требования к отклику</title>
-      <link>https://habr.com/ru/articles/1125876/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125876</link>
-      <description>В декабрьской выборке Rabgo нашлось 20 вакансий с React в заголовке. Среди доступных описаний ещё 32 вакансии упоминали React только в тексте. На 454 объявлениях показываю, как сузить поиск и учесть разные требования работодателей к отклику. Читать далее</description>
-      <pubDate>Mon, 28 Dec 2026 21:51:00 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125876/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125876</guid>
+      <title>«Служба» со скрытыми командами: как мы разобрали Android RAT Ratnik</title>
+      <link>https://habr.com/ru/companies/pt/articles/1124324/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124324</link>
+      <description>«Служба». «Синхронизация данных». «Всё готово к работе». На экране — обычное приложение для синхронизации, а внутри — Ratnik: он читает экран и уведомления, выполняет команды оператора и получает доступ к данным устройства. За мирным интерфейсом — панель управления «RATNIK», ограничение «работать только в России» и быстрая смена облика. Разбор одного APK позволил обнаружить кампанию, которая развивалась несколько дней. Такие приложения неудобны для обнаружения. У Ratnik нет поддельной формы вход</description>
+      <pubDate>Tue, 29 Dec 2026 11:35:35 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/pt/articles/1124324/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124324</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Мне заблокировали Claude. Как я перенес на Codex работу с сайтом и Telegram</title>
+      <link>https://habr.com/ru/companies/x-com/articles/1126622/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126622</link>
+      <description>Когда я начал пользоваться нейросетями, мне казалось, что если завтра одна из них перестанет работать, то я просто начну пользоваться другой. В конце концов, если мне надо узнать, как настроить какой-нибудь плагин в WordPress, то какая разница, у кого я это спрошу? А потом мне заблокировали учетную запись Claude, и оказалось, что разница есть. Причем довольно существенная. Я уже рассказывал, как продолжил пользоваться Claude после блокировки , но это было скорее о доступе к самой нейросети. А у </description>
+      <pubDate>Tue, 29 Dec 2026 11:23:32 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/x-com/articles/1126622/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126622</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
