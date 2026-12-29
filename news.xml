@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:38:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:29:19 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
-      <link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link>
-      <description>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.</description>
-      <pubDate>Mon, 28 Dec 2026 20:33:01 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</guid>
+      <title>Почему мы сопротивляемся ИИ, даже когда он хорошо делает нашу работу?</title>
+      <link>https://habr.com/ru/companies/context4/articles/1126428/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126428</link>
+      <description>Я год внедрял ИИ в команде из 44 человек в Яндексе. Давайте я сейчас попробую внедрить его у вас. Вспомните, когда вы в последний раз пришли домой и взахлёб рассказывали, что у вас сегодня на работе прикольного получилось. Причём на пятой минуте уже было понятно, что дома за вас очень рады и, в общем‑то, всё. Но вы же ещё не объяснили, почему это так круто. Вспомнили? Вот эту часть любимой работы я предлагаю отдать искусственному интеллекту. Вам останется проверить, не накосячил ли он. Как вам м</description>
+      <pubDate>Tue, 29 Dec 2026 03:22:47 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/context4/articles/1126428/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126428</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Домашняя генерация DeepSeek v4.1 uncensored: ~68 ток/с. Рабочее место за 260 тыс. рублей</title>
+      <link>https://habr.com/ru/articles/1126426/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126426</link>
+      <description>Серия шестая. Та, в которой бригадиром оказывается не тот, кого ждали. Коротко: работягу я выбрал ещё в четвёртой серии - Qwen4 и он реально хорош. Кидаешь хорошо сформулированную и порезанную на части задачу пачке Qwen4 и они её просто разрывают на части. В бригадиры сначала думал поставить GLM-5.3-Flash. В процессе настройки выяснилась красивая вещь, на четырёх видеокартах GLM поехал почти вдвое быстрее, чем на шести (параллельный декод) и оставил два чипа под работяг. Казалось бы идеальная ор</description>
+      <pubDate>Tue, 29 Dec 2026 02:14:11 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126426/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126426</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Проигрыватель Voice для аудиокниг</title>
+      <link>https://habr.com/ru/articles/1126424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126424</link>
+      <description>Ранее писал , что в поиске софта для аудиокниг. И вот стал опробовать разный софт. Народ разрекламировал SmartPlayer, но как-то в нём настораживала платная версия и вытягивание денег из-за важных функций. Но его я оставил на вторую очередь, так как хотел понять: так ли мне будет без них тяжело. Но всё оказалось несколько не так... Читать далее</description>
+      <pubDate>Tue, 29 Dec 2026 01:29:54 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126424</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>UPS своими руками</title>
+      <link>https://habr.com/ru/articles/1126420/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126420</link>
+      <description>Если у вас есть сервер - вам нужна его бесперебойная работа, а для этого нужно бесперебойное электропитание. Даже если сервер маленький и домашний. Конечно, обычным бесперебойником никого не удивить, для домашних пользователей есть "бытовые", для настоящих серверных - есть "серверные", но у них у всех есть фатальный недостаток. Нет, не то, что они сделаны не мной , а то, что они предназначены для корректного завершения работы , то есть для того чтобы увидеть, что питание пропало - и выключиться.</description>
+      <pubDate>Tue, 29 Dec 2026 00:36:25 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126420/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126420</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Новогодний детектив: дело о четырёх пропавших инструкциях</title>
+      <link>https://habr.com/ru/articles/1126296/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126296</link>
+      <description>Всё начиналось вполне невинно. Я купил набор «сделай сам» , чтобы было чем заняться с двенадцатилетним сыном на новогодних каникулах. План был простой: вместе спаять крошечный четырёхбитный компьютер, чтобы ребёнок познакомился с основами информатики. Ну что сказать, один из нас провалился в кроличью нору, и это был не ребёнок. Начиналось всё с основ, как и было задумано: из чего вообще состоит компьютер и как он выполняет программу. Но потом ситуация вышла из-под контроля… В этих нескольких ста</description>
+      <pubDate>Mon, 28 Dec 2026 23:16:14 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126296/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126296</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>В поисках конверсий: как получать заявки из VK Рекламы в 2027 году</title>
+      <link>https://habr.com/ru/companies/click/articles/1126408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126408</link>
+      <description>Низкая стоимость заявки не всегда свидетельствует об эффективности рекламной кампании. Аналогичная ситуация возникает с подписками: низкая цена привлечения аудитории еще не означает, что сообщество или рассылка будут приносить клиентов. За три месяца экспериментов с VK Рекламой специалисты click.ru получили около 2300 лидов. Результаты тестов помогли определить, какие форматы объявлений, аудитории и настройки стоит проверять при решении разных рекламных задач. Влад Диденко, ведущий таргетолог cl</description>
+      <pubDate>Mon, 28 Dec 2026 22:57:12 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/click/articles/1126408/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126408</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Дыхание популяции. Как мы искали скрытую кооперацию ИИ‑агентов</title>
+      <link>https://habr.com/ru/articles/1126406/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126406</link>
+      <description>Пусть у вас есть множество ИИшек (агентов), которые должны работать независимо. Но что-то идет не так, и они начинают скрытно кооперироваться, ну а потом ломают всё нахер (или чинят — тут как повезет). Привет, Хабр! Хочу рассказать о недавнем препринте ( Semantic dynamics of LLM agent populations as an early warning of hidden cooperation ), который мы с коллегами ( Максом Кордеевым и Иваном Ляпцевым ) опубликовали неделю назад. Читать далее</description>
+      <pubDate>Mon, 28 Dec 2026 22:56:14 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126406/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126406</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
+      <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
+      <description>AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</description>
+      <pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Talk softly and carry a smart ring? Six dictation gadgets for the new year</title>
-      <link>https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/</link>
-      <description>Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.</description>
-      <pubDate>Mon, 28 Dec 2026 19:41:10 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Model Protocols: инженерное введение в обучение и трансформацию моделей</title>
-      <link>https://habr.com/ru/articles/1126352/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126352</link>
-      <description>Disclaimer: Я этот “курс” сделал для себя. Делаю на его базе прототипы. Но, самое главное, использую его для разговоров с инженерами клиента. Инженеры предпочитают видеть код и его результаты, а не молоть языком. Уже не знаю, как без него я смогу QLoRA показать и не сойти с ума :) Современная AI-инженерия редко терпит неудачу из-за того, что разработчик не умеет вызывать высокоуровневый API. Проблемы начинаются, когда команды относятся к обучению, адаптации и сжатию моделей как к непрозрачным ри</description>
-      <pubDate>Mon, 28 Dec 2026 19:38:02 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126352/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126352</guid>
+      <title>Я исправил главный недостаток C#</title>
+      <link>https://habr.com/ru/articles/1126402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126402</link>
+      <description>Я часто спотыкаюсь об статику при написании юнит-тестов на C#. Мне надоело выбирать имя для интерфейса-обёртки с одним методом. Теперь никто не посмеет считать котлин лучше. Так я сделал MoqStatic - либу для мокирования статических методов и методов расширения в C#. Всё на сорс генераторах и интерцепторах, без всяких рефлексий и необходимости вносить изменения в тестируемый проект. Ссылка на GitHub https://github.com/Stepami/MoqStatic Читать далее</description>
+      <pubDate>Mon, 28 Dec 2026 21:58:48 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126402/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126402</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>How Hinge is courting an AI-wary Gen Z</title>
-      <link>https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/</link>
-      <description>Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.</description>
-      <pubDate>Mon, 28 Dec 2026 19:08:14 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Обзор пакетов Dynablox и FreeDOM</title>
-      <link>https://habr.com/ru/articles/1126338/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126338</link>
-      <description>Dynablox и FreeDOM: два пакета для поиска динамики на лидаре — TSDF-сетка против рейкастинга, тесты в помещении и на улице, дальность обнаружения пешеходов и машин Читать далее</description>
-      <pubDate>Mon, 28 Dec 2026 18:57:53 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126338/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126338</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Мне не хватало Punto Switcher в Linux. Но теперь у нас есть нейросети</title>
-      <link>https://habr.com/ru/articles/1126322/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126322</link>
-      <description>Когда я много лет назад переходил с Windows на Linux, мне, в общем-то, хватало для жизни всего, за исключением одной мелочи - Punto Switcher. Мне нужны были всего три горячие клавиши. Причём автоматическое переключение раскладки я всегда отключал. В этот раз вместо очередного поиска аналогов я решил попробовать написать свою программу для KDE вместе с Codex. В какой-то момент у меня на компьютере уже работала вторая Plasma, в которой робот открывал меню «Пуск» и пытался найти калькулятор. Начина</description>
-      <pubDate>Mon, 28 Dec 2026 18:31:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126322/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126322</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Почему известность вашего IT-стартапа может ничего не стоить</title>
-      <link>https://habr.com/ru/articles/1126316/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126316</link>
-      <description>У вашего стартапа 20 тысяч звезд на GitHub, несколько публикаций в зарубежных IT-медиа, неплохой трафик на сайт. Тем временем в Slack одной из потенциальных команд обсуждают, какой инструмент поставить для автоматического ревью кода. Кто-то скидывает ссылку на знакомый репозиторий, кто-то вспоминает продукт, который недавно разбирали на Hacker News. Вашего стартапа в обсуждении нет, хотя вполне возможно, что половина участников уже о нем слышала. Мне кажется, это одна из самых интересных проблем</description>
-      <pubDate>Mon, 28 Dec 2026 18:13:21 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126316/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126316</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Я заставил четырёх гуру рынка разметить один график. А потом подсунул им перетасованную колоду</title>
-      <link>https://habr.com/ru/articles/1126312/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126312</link>
-      <description>Я перевёл на Python четыре знаменитых учения о рынке: волны Эллиотта, углы Ганна, метод Вайкоффа и Smart Money. Теперь график размечает код, а ему всё равно, вырастет биткоин или упадёт. Сначала он находил линии, которые пересеклись раньше, чем появились, и видел "раздачу" на самом дне. Когда я это починил, остался главный вопрос: а что он увидит там, где видеть нечего? Я взял свечи биткоина, перемешал их, как колоду карт, и отдал тому же коду. Он нашёл в этом мусоре всё то же, что и на рынке. В</description>
-      <pubDate>Mon, 28 Dec 2026 18:12:41 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126312/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126312</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Эффект пещерного человека</title>
-      <link>https://habr.com/ru/articles/1126290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126290</link>
-      <description>Технический прогресс мчится вверх по экспоненте, а человеческая психика меняется со скоростью эволюции — то есть почти незаметно. На стыке этих двух скоростей возникает внутреннее сопротивление всему новому, которое физик Митио Каку назвал «принципом пещерного человека». Поговорим о том, почему этот эффект до сих пор заставляет нас предпочитать живой театр трансляции, бумажную книгу — электронной, а привычные методы работы — модным технологическим новинкам. Читать далее</description>
-      <pubDate>Mon, 28 Dec 2026 18:01:46 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126290</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>SpeakerLab 1.2.3: получение Root, постоянный SSH/SFTP и модификация прошивки Xiaomi Mi Smart Speaker с марусей</title>
-      <link>https://habr.com/ru/articles/1126308/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126308</link>
-      <description>В первой статье я описал SpeakerLab 1.0. Тогда SSH запускался из пользовательского раздела DATA. Меня это устраивало до первого эксперимента с другой системой. У колонки два загрузочных слота, а настройки и скрипты в DATA общие. Я мог поменять систему и снова получить старый автозапуск. В SpeakerLab 1.2.3 я перенёс SSH и SFTP в системный раздел и собрал установщик для USB. Я проверил SpeakerLab 1.2.3 на российской Xiaomi Mi Smart Speaker с Марусей, плата AS09A VER0201. Утилита сработала под Wind</description>
-      <pubDate>Mon, 28 Dec 2026 17:46:16 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126308/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126308</guid>
+      <title>Как я искал вакансии на React среди 454 объявлений и разбирал требования к отклику</title>
+      <link>https://habr.com/ru/articles/1125876/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125876</link>
+      <description>В декабрьской выборке Rabgo нашлось 20 вакансий с React в заголовке. Среди доступных описаний ещё 32 вакансии упоминали React только в тексте. На 454 объявлениях показываю, как сузить поиск и учесть разные требования работодателей к отклику. Читать далее</description>
+      <pubDate>Mon, 28 Dec 2026 21:51:00 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125876/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125876</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
