@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:51:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:40:24 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Локальная LLM Qwen4 35B-A3B управляет Blender: тестирую MCP, автоматизацию 3D и безопасность окружения</title>
-      <link>https://habr.com/ru/articles/1126816/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126816</link>
-      <description>Я проверил, сможет ли локальная языковая модель через MCP самостоятельно работать в Blender как технический артист: строить сцены, делать процедурную геометрию, анимацию и риги. В статье я разбираю шесть экспериментов: 1) Моделирование интерьера по изображению и текстовому описанию; 2) Создание 10-секундного аниматика драки Нео и Агента Смита в метро; 3) Моделирование снежного шара с окружением и падающим снегом; 4) Создание процедурного летающего острова на Geometry Nodes; 5) Создание параметри</description>
-      <pubDate>Wed, 30 Dec 2026 16:46:22 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126816/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126816</guid>
+      <title>Как Silero научила Supertonic 3 говорить по-русски</title>
+      <link>https://habr.com/ru/articles/1127224/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127224</link>
+      <description>Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть интересно. Читать далее</description>
+      <pubDate>Wed, 30 Dec 2026 22:31:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127224/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127224</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>СУЩЕСТВОВАНИЕ УСЛОВНОСТЕЙ, ГДЕ ОНО ПРОИСХОДИТ? НЕБОЛЬШОЙ СЕМАНТИЧЕСКИЙ РАЗБОР ДЛЯ ПРОДВИНУТЫХ</title>
-      <link>https://habr.com/ru/articles/1127178/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127178</link>
-      <description>НЕМНОГО ФИЛОСОФИИ Публикуя на днях текст о том, где существует сознание, никак не предполагал, что само понятие «существование» может быть не понято в рассматриваемом контексте. Поскольку мысли невозможно переложить в виде готовых к употреблению впечатлений непосредственно из одной головы в другую, приходится их формулировать словами, и уже в таком виде передавать окружающим в надежде, что они поймут тебя правильно. Однако, понимание напрямую зависит сразу от двух моментов: от внятности изложени</description>
-      <pubDate>Wed, 30 Dec 2026 16:45:10 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127178/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127178</guid>
+      <title>Юбилейный новогодний Хабрачат 2027</title>
+      <link>https://habr.com/ru/articles/1127158/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127158</link>
+      <description>Уважаемые граждане Мира! Дорогие друзья! Вот и настало 31 декабря и мы, по привычной традиции, перезапускаем наш хабрачат . Да, многое поменялось и люди стали чаще общаться с роботами ( а может и этот текст написал ИИ? Да не, бред какой-то ). Но мы считаем, что живое общение - главное в нашей жизни и в этом году его особенно не хватает. Ждем вас во всех возможных мостах. Ссылки на чаты: SSH: 45.151.180.31 или habra.chat или habra-chat.ru IRC: #habrachat @ libera.chat XMPP: ny@conference.helldev.</description>
+      <pubDate>Wed, 30 Dec 2026 22:03:36 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127158/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127158</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Geothermal promises to start reshaping the grid in 2027</title>
-      <link>https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/</link>
-      <description>Geothermal power made big strides in the past year, setting it up for a big 2027.</description>
-      <pubDate>Wed, 30 Dec 2026 16:45:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/</guid>
+      <title>Календарная сезонность доходности BTC и ETH</title>
+      <link>https://habr.com/ru/articles/1127216/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127216</link>
+      <description>Исследуем, зависит ли движение цены криптовалют от дня недели, часа входа и срока экспирации, и что это может дать для исследования стратегии продажи опционов. Читать далее</description>
+      <pubDate>Wed, 30 Dec 2026 20:50:57 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127216/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127216</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>[Перевод] Паттерны проектирования API, о которых вам никто не расскажет</title>
+      <link>https://habr.com/ru/articles/1127206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127206</link>
+      <description>На самом деле, никто не учит вас по‑настоящему важным паттернам проектирования API — версионированию, идемпотентности, пагинации, контрактам ошибок. Именно в этих секретах заключается разница между теми API, что спокойно масштабируются, и теми, что падают в три часа утра. Позвольте обрисую. Уже поздно, бэкендер пушит небольшое изменение — переименует поле с user_name на username . Выглядит безобидно, просто немного подчистил. А наутро мобильное приложение не открывается у 2 миллионов пользовател</description>
+      <pubDate>Wed, 30 Dec 2026 19:48:55 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127206</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>40 сломанных сканер-колец за год: как, решая проблему учёта, я создал ТСД за 3000 ₽</title>
+      <link>https://habr.com/ru/articles/1127204/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127204</link>
+      <description>Я работал на большом РЦ и видел, как склад теряет около 400 тысяч рублей в год — и не из-за краж, а потому что сканер-кольца невозможно было отследить: маленькие, круглосуточно в работе, ходят по рукам. Батарея садится — сотрудник меняет кольцо, и кто держал его до него, уже не спросишь. Мне нужен был учёт не ради галочки, а чтобы понять причину поломок: где естественный износ, а где чьи-то руки. Казалось, учесть их нереально. Но в попытке решить эту задачу я пришёл к методу столбика, сделал пар</description>
+      <pubDate>Wed, 30 Dec 2026 19:22:38 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127204/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127204</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>[Перевод] Система управления авиаперелётами США наконец-то отказывается от дискет</title>
+      <link>https://habr.com/ru/articles/1121920/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121920</link>
+      <description>На дворе 2026 год, но где-то в американском центре управления воздушным движением сотрудник берёт дискету объёмом 1,44 МБ и вставляет её в дисковод, чтобы услышать знакомое механическое жужжание, пока дискета выполняет свою работу — обновляет несколько критически важных информационных табло. Странное положение дел, учитывая, что в современном мире обычный человек забыл о существовании дискет добрых два десятилетия назад. Такое положение дел продлится уже недолго. Ну, ещё пару лет. 5 ноября Федер</description>
+      <pubDate>Wed, 30 Dec 2026 19:14:52 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1121920/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121920</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Is Kalshi stacked against the little guy?</title>
+      <link>https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/</link>
+      <description>Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.</description>
+      <pubDate>Wed, 30 Dec 2026 18:49:46 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Криптомайнер-кампания «85QgKs»: дроппер, этика и две руки (27–30 декабря 2026)</title>
-      <link>https://habr.com/ru/articles/1127172/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127172</link>
-      <description>На днях разобрал серию свежих файлов с Malware Bazaar. Это — классический «чанковый» дроппер майнера. Файл ELF, разрезанный на части, каждая в отдельном TAR, склейка по номеру — осознанный обход сканирования: цельные файлы в очереди доставки отсутствуют. В каждом куске — несвязанные байты без семантики исполнения. И вот тут для меня, как автора собственного АВ, вплывает вопрос: а имеет ли HAV право вообще детектировать опущенные респектабельными АВ файлы? Ведь другие, включая ведущие, антивирусы</description>
-      <pubDate>Wed, 30 Dec 2026 16:32:48 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127172/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127172</guid>
+      <title>Trump signs ban on prediction market gambling involving war and death</title>
+      <link>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</link>
+      <description>On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]</description>
+      <pubDate>Wed, 30 Dec 2026 18:25:25 +0000</pubDate>
+      <guid>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>«Яндекс» прекратил оказание услуг по размещению рекламы и монетизации каналов в Telegram и YouTube в России</title>
+      <link>https://habr.com/ru/articles/1127198/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127198</link>
+      <description>«Яндекс» с 30 декабря 2026 года прекратил размещение рекламы и монетизацию каналов в Telegram и YouTube в России. Читать далее</description>
+      <pubDate>Wed, 30 Dec 2026 18:10:55 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127198/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127198</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Генетическая компания заявила, что воссоздала вымерших ужасных волков. Вот что произошло на самом деле</title>
-      <link>https://habr.com/ru/articles/1127156/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127156</link>
-      <description>Когда в прошлом году биотехнологическая компания Colossal Biosciences, оцениваемая в 10 миллиардов долларов, представила трёх белых волков, её руководители объявили их первыми животными, возвращёнными к жизни после вымирания. По заявлению компании, это были доисторические ужасные волки , вновь появившиеся на Земле спустя более 12 500 лет благодаря генетической модификации современных серых волков, проведённой Colossal. СМИ восторженно освещали событие, а министр внутренних дел США Дуг Бергам при</description>
-      <pubDate>Wed, 30 Dec 2026 16:10:16 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127156/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127156</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Life on Mars could be hiding just millimeters beneath the surface</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261230080907.htm</link>
-      <description>Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.</description>
-      <pubDate>Wed, 30 Dec 2026 15:49:22 +0000</pubDate>
-      <guid>https://www.sciencedaily.com/releases/2026/12/261230080907.htm</guid>
-      <category>All Top News -- ScienceDaily</category>
-    </item>
-    <item>
-      <title>ИИ мы как-нибудь переживем. Это более-менее понятное. А вот что будет за ним, довольно туманно</title>
-      <link>https://habr.com/ru/articles/1127154/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127154</link>
-      <description>За советом – только к людям. Извините. Я не могу доверять чему-то, у чего нет жизненного опыта. Оно не выгорало, не было в депрессии, его не любили, не выбирали, не предавали. Оно и есть – нежить , которым пугали в сказках. Магия, если хотите. Не работало раньше, заработало? Как? Магия. Оно, в конце-концов, не теряло работу, не переживало нехватку денег перед Новым годом, не понимает, что такое кредиты и долги. Эмоционально всего не ощущало. Не тратило столько времени и нервов, глядя на то, как </description>
-      <pubDate>Wed, 30 Dec 2026 15:48:20 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127154/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127154</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare</title>
-      <link>https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/</link>
-      <description>While both have plenty to offer, there are differences that could make one a better fit than the other for you.</description>
-      <pubDate>Wed, 30 Dec 2026 15:43:18 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Как мы научили AI-агентов разбирать банковские расхождения и ускорили работу с тысячами операций</title>
-      <link>https://habr.com/ru/companies/yoomoney/articles/1127150/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127150</link>
-      <description>Привет! Я Владимир, ML-инженер в ЮMoney. Расскажу, как построили AI-агентов для разбора банковских расхождений: — почему взяли готовый harness вместо своего; — как параллельно обрабатываем тысячи операций; — как бизнес сам настраивает агентов; — как защитились от ошибок LLM. Статья для разработчиков AI-агентов и LLM-сервисов, ML- и Data Science-инженеров и всех, кто внедряет генеративный ИИ там, где много данных и строгая безопасность. Читать далее</description>
-      <pubDate>Wed, 30 Dec 2026 15:40:08 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/yoomoney/articles/1127150/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127150</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Учёные продемонстрировали, как разучиться ездить на велосипеде за пять минут (но не навсегда)</title>
-      <link>https://habr.com/ru/articles/1127148/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127148</link>
-      <description>Езда на велосипеде — навык, который невозможно забыть, даже если не садиться в седло много лет. Однако учёные продемонстрировали, что могут временно нарушить мышечную память человека, заставив его разучиться ездить на велосипеде всего за пять минут. Если изменить рулевое управление обычного двухколёсного велосипеда таким образом, чтобы при повороте руля влево велосипед ехал вправо, и наоборот, даже самого опытного велосипедиста можно превратить в неуклюжего новичка, неспособного удержать равнове</description>
-      <pubDate>Wed, 30 Dec 2026 15:35:57 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127148/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127148</guid>
+      <title>Полностью рабочая коза, проверено программистами</title>
+      <link>https://habr.com/ru/articles/1127022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127022</link>
+      <description>Щас я вам расскажу как за один восьмичасовой рабочий день можно украсть у студии сорок часов рабочего времени, прийдя на работу вовремя, весь день продуктивно просидев за компьютером, практически не вылезая из Visual Studio, и даже задержавшись потом на пару часов, чтобы закончить задачу. Для этого желательно в течение дня ни разу не запустить игру, которую вы разрабатываете, собственно, последнее очень часто и позволяет добиться таких впечатляющих результатов. Описанное ниже, конечно же художес</description>
+      <pubDate>Wed, 30 Dec 2026 17:57:27 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127022</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
