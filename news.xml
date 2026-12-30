@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:51:09 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Крупнейшие ИИ‑артисты на Spotify потеряли 66% слушателей за полгода</title>
-      <link>https://habr.com/ru/articles/1126968/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126968</link>
-      <description>Крупнейшие ИИ‑артисты на Spotify потеряли 66% слушателей за последние шесть месяцев, подсчитал проект Soulless. Падение наблюдается во всех жанрах. Наиболее резкое снижение Soulless зафиксировал у исполнителей VAELORA (87%), Red Village (81%) и The Naughty Jukebox (80%). Если в июне у нескольких исполнителей было более 1 млн слушателей в месяц, то сейчас их число варьируется от 200 тыс. до 300 тыс. Читать далее</description>
-      <pubDate>Wed, 30 Dec 2026 08:57:12 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126968/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126968</guid>
+      <title>Локальная LLM Qwen4 35B-A3B управляет Blender: тестирую MCP, автоматизацию 3D и безопасность окружения</title>
+      <link>https://habr.com/ru/articles/1126816/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126816</link>
+      <description>Я проверил, сможет ли локальная языковая модель через MCP самостоятельно работать в Blender как технический артист: строить сцены, делать процедурную геометрию, анимацию и риги. В статье я разбираю шесть экспериментов: 1) Моделирование интерьера по изображению и текстовому описанию; 2) Создание 10-секундного аниматика драки Нео и Агента Смита в метро; 3) Моделирование снежного шара с окружением и падающим снегом; 4) Создание процедурного летающего острова на Geometry Nodes; 5) Создание параметри</description>
+      <pubDate>Wed, 30 Dec 2026 16:46:22 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126816/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126816</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>nanoCAD BIM Вентиляция, версия 26.1</title>
-      <link>https://habr.com/ru/companies/nanosoft/articles/1126964/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126964</link>
-      <description>Компания «Нанософт», ведущий российский разработчик САПР/ТИМ-решений, объявляет о выходе версии 26.1 программного продукта nanoCAD BIM Вентиляция. nanoCAD BIM Вентиляция – BIM/ТИМ-решение на Платформе nanoCAD для проектирования и расчета моделей систем вентиляции и кондиционирования. Узнать, что нового</description>
-      <pubDate>Wed, 30 Dec 2026 08:53:40 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/nanosoft/articles/1126964/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126964</guid>
+      <title>СУЩЕСТВОВАНИЕ УСЛОВНОСТЕЙ, ГДЕ ОНО ПРОИСХОДИТ? НЕБОЛЬШОЙ СЕМАНТИЧЕСКИЙ РАЗБОР ДЛЯ ПРОДВИНУТЫХ</title>
+      <link>https://habr.com/ru/articles/1127178/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127178</link>
+      <description>НЕМНОГО ФИЛОСОФИИ Публикуя на днях текст о том, где существует сознание, никак не предполагал, что само понятие «существование» может быть не понято в рассматриваемом контексте. Поскольку мысли невозможно переложить в виде готовых к употреблению впечатлений непосредственно из одной головы в другую, приходится их формулировать словами, и уже в таком виде передавать окружающим в надежде, что они поймут тебя правильно. Однако, понимание напрямую зависит сразу от двух моментов: от внятности изложени</description>
+      <pubDate>Wed, 30 Dec 2026 16:45:10 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127178/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127178</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Как я за пять дней обучил с нуля LLM на 70 МБ и почти догнал Qwen3-0.6B на поисковых запросах</title>
-      <link>https://habr.com/ru/companies/otus/articles/1119054/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119054</link>
-      <description>За пять дней я с нуля обучил небольшую языковую модель с 62 млн параметров, которая отвечает на вопросы на основе результатов поиска. Она занимает всего 70 МБ и рассчитана на работу на смартфонах. На тесте из 258 реальных поисковых запросов Google модель показала такой же результат, как Qwen3-0.6B, а более крупная модель, обученная на подготовленных мной данных, даже превзошла её: 214 против 206. Изучить эксперимент</description>
-      <pubDate>Wed, 30 Dec 2026 08:45:19 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/otus/articles/1119054/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119054</guid>
+      <title>Geothermal promises to start reshaping the grid in 2027</title>
+      <link>https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/</link>
+      <description>Geothermal power made big strides in the past year, setting it up for a big 2027.</description>
+      <pubDate>Wed, 30 Dec 2026 16:45:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Криптомайнер-кампания «85QgKs»: дроппер, этика и две руки (27–30 декабря 2026)</title>
+      <link>https://habr.com/ru/articles/1127172/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127172</link>
+      <description>На днях разобрал серию свежих файлов с Malware Bazaar. Это — классический «чанковый» дроппер майнера. Файл ELF, разрезанный на части, каждая в отдельном TAR, склейка по номеру — осознанный обход сканирования: цельные файлы в очереди доставки отсутствуют. В каждом куске — несвязанные байты без семантики исполнения. И вот тут для меня, как автора собственного АВ, вплывает вопрос: а имеет ли HAV право вообще детектировать опущенные респектабельными АВ файлы? Ведь другие, включая ведущие, антивирусы</description>
+      <pubDate>Wed, 30 Dec 2026 16:32:48 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127172/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127172</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>База Deep Learning (DL) — карта знаний в 2026г</title>
-      <link>https://habr.com/ru/articles/1126960/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126960</link>
-      <description>Как и обещал ранее (см. Классический ML - карта знаний в 2026г ), дополню материал карты знаний по ML аналогичной структурой по базовым знаниям в области глубокого обучения нейросетей (Deep Learning). Для освоения данного материала необходимо 2-3 месяца (настолько рассчитана программа обучения). Чтобы разобраться, нужно иметь понимание классического ML (без этого тоже можно, при этом придется часть информации принимать как есть, не понимая сути). Сама карта является моими персональными заметками</description>
-      <pubDate>Wed, 30 Dec 2026 08:43:37 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126960/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126960</guid>
+      <title>[Перевод] Генетическая компания заявила, что воссоздала вымерших ужасных волков. Вот что произошло на самом деле</title>
+      <link>https://habr.com/ru/articles/1127156/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127156</link>
+      <description>Когда в прошлом году биотехнологическая компания Colossal Biosciences, оцениваемая в 10 миллиардов долларов, представила трёх белых волков, её руководители объявили их первыми животными, возвращёнными к жизни после вымирания. По заявлению компании, это были доисторические ужасные волки , вновь появившиеся на Земле спустя более 12 500 лет благодаря генетической модификации современных серых волков, проведённой Colossal. СМИ восторженно освещали событие, а министр внутренних дел США Дуг Бергам при</description>
+      <pubDate>Wed, 30 Dec 2026 16:10:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127156/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127156</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>80 ГБ HBM2 по цене одной RTX 3090</title>
-      <link>https://habr.com/ru/articles/1126954/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126954</link>
-      <description>Друзья, привет! С наступающим Новым годом. С моей последней статьи на Хабре прошло несколько лет, и многое изменилось: построен дом, начат запуск собственного проекта контейнерных ферм ( нагротех.рф ). ИИ пришёл в проект как инструмент по пути его реализации. Готовые сервисы оказались слишком тесны (читай сливали бюджет), и я, конечно, с удовольствием собрал собственный изолированный стенд. На нём я смоделировал архитектуру процессов, в том числе те, с которыми сталкивался в своей многолетней пр</description>
-      <pubDate>Wed, 30 Dec 2026 08:34:51 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126954/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126954</guid>
+      <title>Life on Mars could be hiding just millimeters beneath the surface</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261230080907.htm</link>
+      <description>Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.</description>
+      <pubDate>Wed, 30 Dec 2026 15:49:22 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/12/261230080907.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
+    <item>
+      <title>ИИ мы как-нибудь переживем. Это более-менее понятное. А вот что будет за ним, довольно туманно</title>
+      <link>https://habr.com/ru/articles/1127154/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127154</link>
+      <description>За советом – только к людям. Извините. Я не могу доверять чему-то, у чего нет жизненного опыта. Оно не выгорало, не было в депрессии, его не любили, не выбирали, не предавали. Оно и есть – нежить , которым пугали в сказках. Магия, если хотите. Не работало раньше, заработало? Как? Магия. Оно, в конце-концов, не теряло работу, не переживало нехватку денег перед Новым годом, не понимает, что такое кредиты и долги. Эмоционально всего не ощущало. Не тратило столько времени и нервов, глядя на то, как </description>
+      <pubDate>Wed, 30 Dec 2026 15:48:20 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127154/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127154</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как считать серию входов, если пятницу отменили, а полночь наступила дважды</title>
-      <link>https://habr.com/ru/articles/1126944/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126944</link>
-      <description>В четверг человек зашёл в игру. На следующий день снова зашёл. Сервер посмотрел на дату последнего входа и начал серию с единицы. В базе лежали 29 и 31 декабря. Обе записи правильные. Это воспроизводимый тест на календаре Самоа. В 2011 году страна сменила сторону линии перемены дат, и пятницы, 30 декабря, там не было. Я взял этот случай, чтобы проверить довольно скучную строчку из серверного кода нашей игры. К концу эксперимента пришлось разделить три задачи. Как назвать день, как определить его</description>
-      <pubDate>Wed, 30 Dec 2026 08:33:48 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126944/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126944</guid>
+      <title>Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare</title>
+      <link>https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/</link>
+      <description>While both have plenty to offer, there are differences that could make one a better fit than the other for you.</description>
+      <pubDate>Wed, 30 Dec 2026 15:43:18 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Как мы научили AI-агентов разбирать банковские расхождения и ускорили работу с тысячами операций</title>
+      <link>https://habr.com/ru/companies/yoomoney/articles/1127150/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127150</link>
+      <description>Привет! Я Владимир, ML-инженер в ЮMoney. Расскажу, как построили AI-агентов для разбора банковских расхождений: — почему взяли готовый harness вместо своего; — как параллельно обрабатываем тысячи операций; — как бизнес сам настраивает агентов; — как защитились от ошибок LLM. Статья для разработчиков AI-агентов и LLM-сервисов, ML- и Data Science-инженеров и всех, кто внедряет генеративный ИИ там, где много данных и строгая безопасность. Читать далее</description>
+      <pubDate>Wed, 30 Dec 2026 15:40:08 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/yoomoney/articles/1127150/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127150</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>10 перспективных российских стартапов – ноябрь 2026 года</title>
-      <link>https://habr.com/ru/companies/productradar/articles/1126952/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126952</link>
-      <description>Мы собрали подборку из топ-10 проектов по рейтингу на сайте Product Radar за ноябрь 2026 года. Это проекты, за которые проголосовало большинство пользователей сайта. Product Radar — здесь каждую неделю публикуются лучшие онлайн-сервисы и железки от русскоязычных команд. Это площадка, где энтузиасты из мира технологий делятся своими идеями, обсуждают и создают вместе новые продукты, чтобы делать жизнь людей лучше. Читать далее</description>
-      <pubDate>Wed, 30 Dec 2026 08:29:27 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/productradar/articles/1126952/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126952</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Компания под одну сделку: как устроена SPV и что получает инвестор</title>
-      <link>https://habr.com/ru/companies/trinfico_private/articles/1126950/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126950</link>
-      <description>До IPO акции компании не торгуются на бирже — их покупают в раундах или у действующих акционеров, а эмитент контролирует, кто входит в капитал. Один из распространённых инструментов для таких сделок — SPV (Special Purpose Vehicle, компания специального назначения). Эта структура объединяет средства нескольких инвесторов, покупает на них акции и попадает в реестр как один акционер. В статье разбираем, как устроена SPV, что в ней принадлежит инвестору, кто ею управляет и что происходит с долей пос</description>
-      <pubDate>Wed, 30 Dec 2026 08:23:08 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/trinfico_private/articles/1126950/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126950</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>[Перевод] Что, если фундаментальные константы Вселенной непостоянны?</title>
-      <link>https://habr.com/ru/articles/1126788/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126788</link>
-      <description>Каждую секунду Вселенная расширяется. Расстояния между галактиками увеличиваются, и они с ускорением удаляются друг от друга по мере течения времени. Однако фундаментальные константы, управляющие Вселенной, по‑видимому, остаются неизменными с самого момента её возникновения. Если бы эти законы изменились хотя бы на ничтожную величину, реальность могла бы преобразиться до полной неузнаваемости. Атомы могли бы раствориться в квантовом шуме, превратиться в ионизированную плазму или полностью распас</description>
-      <pubDate>Wed, 30 Dec 2026 08:13:17 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126788/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126788</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>4. От чертежей к первому запуску: собираем прототип иммерсионного охлаждения ПК</title>
-      <link>https://habr.com/ru/articles/1104500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1104500</link>
-      <description>Привет, Хабр! В прошлой статье одним из требований к конструкции корпуса мы обозначили удобный доступ к комплектующим для сборки и обслуживания ПК. Проверить, насколько хорошо мы справились с этим пунктом технического задания, нам пришлось при первом же запуске системы. У нас сгорела материнская плата. К этому моменту мы уже успели напечатать корпус, собрать систему охлаждения. Читать далее</description>
-      <pubDate>Wed, 30 Dec 2026 08:12:20 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1104500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1104500</guid>
+      <title>Учёные продемонстрировали, как разучиться ездить на велосипеде за пять минут (но не навсегда)</title>
+      <link>https://habr.com/ru/articles/1127148/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127148</link>
+      <description>Езда на велосипеде — навык, который невозможно забыть, даже если не садиться в седло много лет. Однако учёные продемонстрировали, что могут временно нарушить мышечную память человека, заставив его разучиться ездить на велосипеде всего за пять минут. Если изменить рулевое управление обычного двухколёсного велосипеда таким образом, чтобы при повороте руля влево велосипед ехал вправо, и наоборот, даже самого опытного велосипедиста можно превратить в неуклюжего новичка, неспособного удержать равнове</description>
+      <pubDate>Wed, 30 Dec 2026 15:35:57 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127148/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127148</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
