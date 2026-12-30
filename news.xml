@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:45:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:12:39 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>SpaceX made Future Ventures’ investors a lot of money. Now they want more.</title>
-      <link>https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/</link>
-      <description>Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.</description>
-      <pubDate>Tue, 29 Dec 2026 19:44:30 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/</guid>
+      <title>Маскировать данные на проводе: зачем приложению прокси между клиентом и Postgres</title>
+      <link>https://habr.com/ru/articles/1126860/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126860</link>
+      <description>Приложение редко видит базу «как есть». Между ними стоят ORM, пулы соединений, кэш, иногда отдельный API. Но чувствительные колонки — email, телефон, номер карты, имя — всё равно приезжают в результате SELECT , если запрос их выбрал. Дальше их маскирует уже сам код: в сервисе, в DTO, на фронте. Это работает, пока клиентов мало и все они ваши. Стоит появиться psql , DBeaver, отчёту на Python или второму сервису — и правило «не показывать карту целиком» приходится повторять в каждом месте. decor-p</description>
+      <pubDate>Wed, 30 Dec 2026 01:07:34 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126860/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126860</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
+      <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
+      <description>If you think anything is private anymore, ask Alexandr Wang how his day is going.</description>
+      <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Автономный AI-комбайн без платных API: две AMD MI50, бот-архитектор и гибридный стек в проде (Часть 3)</title>
-      <link>https://habr.com/ru/articles/1126820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126820</link>
-      <description>В первых двух частях цикла я оживлял пару серверных ускорителей AMD Instinct MI50 16 ГБ: в первой собрал стенд за 32 тысячи рублей и получил базовые 60 ток/с, во второй настроил развёртку wave64, переехал на движок Ruby 2.1.3 и разогнал генерацию до 137–148 токенов в секунду. Железо настроено и генерирует быстрее, чем человек читает. Главный вопрос третьей части — практический: какую реальную работу приносит такая домашняя нода в одного разработчика, если поставить поверх неё бота-архитектора с </description>
-      <pubDate>Tue, 29 Dec 2026 19:39:29 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126820/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126820</guid>
+      <title>Trump’s strikes on Cuba put key energy shipping routes at risk</title>
+      <link>https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs</link>
+      <description>The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]</description>
+      <pubDate>Tue, 29 Dec 2026 23:24:45 +0000</pubDate>
+      <guid>https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
+      <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</link>
+      <description>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.</description>
+      <pubDate>Tue, 29 Dec 2026 23:23:56 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>The zombie fungus that inspired “The Last of Us” has a disturbing new secret</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261229020627.htm</link>
+      <description>Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.</description>
+      <pubDate>Tue, 29 Dec 2026 23:18:10 +0000</pubDate>
+      <guid>https://www.sciencedaily.com/releases/2026/12/261229020627.htm</guid>
+      <category>All Top News -- ScienceDaily</category>
+    </item>
+    <item>
+      <title>Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик</title>
+      <link>https://habr.com/ru/articles/1126854/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126854</link>
+      <description>После переноса DOSBox 0.50 на Windows NT 3.1 возник закономерный вопрос: а можно ли с помощью ИИ поставить такие бэкпорты на поток и поэтапно спустить на платформу 1993 года более свежую версию — DOSBox 0.63 ? За 15 часов на выходных в обычном браузерном чате с DeepSeek я прошёл этот путь по ступеням компиляторов: за 8 часов победил битые проекты и костыли STL в Visual C++ 6.0 (скриншот рабочего результата — прямо над катом), а затем за 7 часов упёрся в лавину из 729 ошибок на Visual C++ 5.0 . В</description>
+      <pubDate>Tue, 29 Dec 2026 23:06:45 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126854/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126854</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>DBML Diagram 3: сравниваем DBML с PostgreSQL и готовим частичную миграцию в IntelliJ IDEA</title>
-      <link>https://habr.com/ru/articles/1126818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126818</link>
-      <description>ривет, Хабр! Продолжаем развивать DBML Diagram в Boost for Java. В прошлой статье мы показывали цветные группы таблиц и свободное рабочее поле. Теперь разберём другой рабочий сценарий: описание схемы в репозитории и структура работающей PostgreSQL разошлись. Как увидеть эти отличия прямо в IDE и подготовить SQL для выбранных изменений? Примеры ниже подготовлены для сборки DBML Diagram 3.0.2 . Возьмём учебную базу Hogwarts и последовательно воспроизведём четыре ситуации: новых колонок ещё нет в Б</description>
-      <pubDate>Tue, 29 Dec 2026 18:59:39 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126818/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126818</guid>
+      <title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
+      <description>Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, "We're such retards. Humans are so […]</description>
+      <pubDate>Tue, 29 Dec 2026 22:44:41 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Идеальная SCADA: что изменилось за 10 лет?</title>
+      <link>https://habr.com/ru/articles/1126844/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126844</link>
+      <description>Какой была бы SCADA, если бы её можно было спроектировать заново, без оглядки на решения, принятые много лет назад? В январе 2017 года на Хабре вышла статья «SCADA: в поисках идеала» . Её автор рассуждал о высокой скорости, открытых форматах, минимуме кода и современной среде разработки с контролем версий. В комментариях добавили повторное использование: одинаковые установки на практике приходится размножать копированием. И советовали сразу писать для веба. Прошло почти десять лет, часть возможн</description>
+      <pubDate>Tue, 29 Dec 2026 21:33:42 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126844/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126844</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>1090 МГц, PPM и код Гиллама: декодируем сигналы самолётов ADS-B на чистом Python</title>
-      <link>https://habr.com/ru/articles/1126786/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126786</link>
-      <description>Продолжая тему навигации: если в прошлый раз мы считали движение объекта по его собственным датчикам (ESKF), то теперь посмотрим со стороны земного приёмника. Как из 28 шестнадцатеричных символов на частоте 1090 МГц получить позывной KLM1023, высоту 38000 футов и координаты с точностью в пять метров — без единой сторонней библиотеки, на чистом Python? Разбираем PPM и преамбулу, ловушки адресного паритета AP, исправление одиночной ошибки по таблице синдромов CRC-24 (починим кадр до RYR1069), стар</description>
-      <pubDate>Tue, 29 Dec 2026 18:17:33 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126786/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126786</guid>
+      <title>Качественный сдвиг: как прошёл этап «Комплексирование» конкурса «Экспедиция. Data Science»</title>
+      <link>https://habr.com/ru/articles/1126836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126836</link>
+      <description>Полгода назад мы писали об итогах Конкурса отдельных заданий №2 «Сканирование». Теперь речь о следующей вехе — КОЗ №3 «Комплексирование». Это третий из четырёх этапов технологического конкурса «Экспедиция. Data Science», который проводит Фонд поддержки проектов Национальной технологической инициативы в экосистеме «UpGreat» вместе с Phystech.Genesis. В «Экспедиции. Data Science» команды со всей страны преодолевают технологический барьер — работают над системами ИИ по распознаванию археологических</description>
+      <pubDate>Tue, 29 Dec 2026 20:47:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126836</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как из рогатки на Canvas выросла 3D‑игра с кооперативом</title>
-      <link>https://habr.com/ru/articles/1126810/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126810</link>
-      <description>Трижды нажимаю «Продолжить». Трижды открывается то же самое меню паузы. На часах как было 7:31, так и осталось. За эти три клика босс теряет 325 единиц здоровья. Я делаю Coffee Games , браузерную игру про баристу с кофейной пушкой. Для этой статьи я поднял старую сборку и воспроизвёл один из самых странных багов в истории проекта. Узнал я о нём из короткого сообщения. Читать далее</description>
-      <pubDate>Tue, 29 Dec 2026 18:13:54 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126810/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126810</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Итоги 2026 года в ИИ</title>
-      <link>https://habr.com/ru/articles/1126808/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126808</link>
-      <description>2026 год, безусловно, можно считать прорывным в сфере ИИ. Мы получили в свое распоряжение модели, которые могут работать часами и помогать в решении сложнейших задач с переднего края науки. Ниже подборка итогов этого года по мнению автора в десяти номинациях (в комментариях можете оставлять свои версии, аргументированное общение это то, ради чего и создаются статьи). Читать далее</description>
-      <pubDate>Tue, 29 Dec 2026 18:13:44 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126808/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126808</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Железный закон управления проектами</title>
-      <link>https://habr.com/ru/articles/1098806/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1098806</link>
-      <description>В книге How Big Things Get Done («Как делаются большие дела») обобщены исследования о доле неудач крупных проектов и о том, как правильно ими управлять. Читать дальше →</description>
-      <pubDate>Tue, 29 Dec 2026 18:10:16 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1098806/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1098806</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Итоги года: гонка ИИ ускорилась в 3,5 раза</title>
-      <link>https://habr.com/ru/articles/1126800/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126800</link>
-      <description>Есть ощущение, что следить за развитием искусственного интеллекта становится физически невозможно. Пока разбираешься с возможностями одной модели, на завтра уже выходит следующая. Но действительно ли индустрия ускоряется? Или мы просто стали больше читать об искусственном интеллекте? Мы решили попробовать измерить это ускорение. Для этого посмотрели на 2527 классифицированных события за два года, изучили календарь выхода моделей, интервалы между релизами флагманов трёх крупнейших лабораторий и д</description>
-      <pubDate>Tue, 29 Dec 2026 17:48:22 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126800/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126800</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Мессенджер «Молния» от китайской Passion и «Ред Софт» стал бесплатным в RuStore, кто купил его ранее получит Premium</title>
-      <link>https://habr.com/ru/articles/1126782/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126782</link>
-      <description>Российская компании «Ред Софт» и китайская Passion Tech обновили правила получения в RuStore отечественного мессенджера «Молния» для смартфонов на Android. Проект предназначен для замены иностранных сервисов и объединяет соцсети, короткие видео, трансляции, платежи и трансграничную торговлю. Ранее за скачивание этого мессенджера из RuStore нужно было заплатить 750 рублей. Теперь приложение проекта стало бесплатным и опубликована его обновлённая версия в RuStore. Читать далее</description>
-      <pubDate>Tue, 29 Dec 2026 16:44:57 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126782/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126782</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>HighLoad на пяти пользователях: что показал смоллтех в Москве</title>
-      <link>https://habr.com/ru/companies/oleg-bunin/articles/1124858/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124858</link>
-      <description>В 9:00 в систему зашли пятеро сотрудников компании. В 9:05 она упала. Так у SaaS-платформы начался первый день в проде. Команда из четырех PHP-разработчиков, фронтендера и дизайнера писала ее сразу на микросервисах и рассчитывала на две тысячи пользователей в день. Читать далее</description>
-      <pubDate>Tue, 29 Dec 2026 16:30:10 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/oleg-bunin/articles/1124858/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124858</guid>
+      <title>Ужасы цифровой обработки сигналов (квазиматематические опусы)</title>
+      <link>https://habr.com/ru/articles/1126822/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126822</link>
+      <description>Глава 1 Итак, что же такое происходит с делением на ноль? Исторические хроники умалчивают, чем закончилась научная полемика Инженера и Математика. Возможно, математик заявил, что деление на ноль — это табу, и его, как шулера, побили канделябрами. Произвольно менять правила ни есть стратегия, способствующая долголетию. Возможно его просто съели, ибо времена были лихие, примерно, как наши «святые 90-е». Но проблему нуля сие не решило. Можно сколько угодно есть математиков, можно сколько угодно кор</description>
+      <pubDate>Tue, 29 Dec 2026 20:39:26 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1126822/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126822</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
