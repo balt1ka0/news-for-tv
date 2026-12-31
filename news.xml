@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:57:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:36:37 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Новости маркетинга 31 декабря 2026: Яндекс Фьюжн и Google</title>
-      <link>https://habr.com/ru/articles/1127290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127290</link>
-      <description>Можно годами карабкаться на первую строчку Яндекса и однажды обнаружить, что её больше не показывают. В тесте новой выдачи сайт-лидер сразу виден лишь в 65 запросах из 132 . В остальных его надо искать под кнопками и в списке источников. Ещё сегодня: последний день рекламы в Telegram без штрафов, почему опасно просто менять 2026 на 2027, Алиса сама заполняет заявки, Claude попался на скрытом сборе данных, а в Японии люди устроились работать нейросетью. Читать далее</description>
-      <pubDate>Thu, 31 Dec 2026 11:49:36 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127290</guid>
+      <title>AI is coming up with math that even experts find strange</title>
+      <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
+      <description>AI may be coming up with ideas of its own now, including a strange new kind of math.</description>
+      <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>What made California storms bad enough to postpone the Rose Parade</title>
+      <link>https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year</link>
+      <description>California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting "extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California," officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]</description>
+      <pubDate>Thu, 31 Dec 2026 19:24:54 +0000</pubDate>
+      <guid>https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
+      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
+      <description>From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.</description>
+      <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Ушёл с Excel и собрал свою бухгалтерию на Kotlin Multiplatform: Android, Desktop, Web и платный PRO на самозанятого</title>
+      <link>https://habr.com/ru/articles/1127342/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127342</link>
+      <description>Личные и семейные финансы я долго вёл в Excel. За компьютером таблица устраивает почти всем: формулы остатка, лимиты по категориям, сводные суммы. Проблемы начинаются в магазине на кассе. Открывать мелкую таблицу на телефоне неудобно, чек откладывается на вечер, а через две недели половина трат уже потеряна, или трудно вспоминать, поднимать истории трат. Готовые приложения из сторов я тоже пробовал, но почти везде упирался в одно и то же: навязчивые запросы доступа к банковским СМС и уведомления</description>
+      <pubDate>Thu, 31 Dec 2026 18:19:36 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127342/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127342</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Четыре блока питания, три подстанции и один кабель, или зачем архитектору ходить в серверную</title>
-      <link>https://habr.com/ru/articles/1127286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127286</link>
-      <description>Приближаются новогодние праздники, перед которыми особенно приятно осознавать, что в твоей инфраструктуре всё предусмотрено, рассчитано и зарезервировано. В связи с этим вспомнилась мне одна история. В здание приходили три независимых ввода электропитания от разных подстанций. У двух серверов, на которых работала корпоративная интеграционная шина, было четыре исправных блока питания. Чтобы обесточить оба сервера, оказалось достаточно выдернуть один кабель. Предвижу вопрос: а куда в это время смо</description>
-      <pubDate>Thu, 31 Dec 2026 11:36:51 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127286</guid>
+      <title>Elizabeth Holmes heads into 2027 still fighting her conviction</title>
+      <link>https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/</link>
+      <description>Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.</description>
+      <pubDate>Thu, 31 Dec 2026 18:13:23 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/</guid>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Что переживает поворот экрана в Compose — remember, retain и rememberSaveable</title>
+      <link>https://habr.com/ru/articles/1127334/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127334</link>
+      <description>Допустим, на экране профиля можно поменять имя. Вводим «Роман», поворачиваем телефон и снова видим «Роман». По одному полю кажется, что всё осталось как было. Текст мог остаться в прежнем объекте или восстановиться внутри нового. После завершения процесса разница становится видна. В тестовом приложении три заметки. Каждая хранит в объекте Note текст и состояние галочки «Важная заметка». Для создания объектов по очереди используем remember, retain и rememberSaveable. При создании Note получает но</description>
+      <pubDate>Thu, 31 Dec 2026 16:56:24 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127334/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127334</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Вайбкодинг на минималках: как я навайбкодил утилиту для вайбкодинга через веб-чат</title>
-      <link>https://habr.com/ru/articles/1127284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127284</link>
-      <description>Всем привет и с наступающим Новым годом! 🎄 релиз (для win)[ github ] ссылка на репозиторий [ github ] Нет желания платить за дорогие API-токены и отдавать весь проект на откуп автономным агентам, а локальные llm комп тянет разве что qwen 3.6 MoE и с тормозами, а от ручного Ctrl+C / Ctrl+V между браузерным чатом и IDE уже дёргается глаз? Выход есть! Под Новый год выкладываю в опенсорс десктопную утилиту на Python, которую написал для себя. Она сама собирает нужный контекст проекта, ловит ответы н</description>
-      <pubDate>Thu, 31 Dec 2026 11:31:52 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127284</guid>
+      <title>Эволюция RxJS</title>
+      <link>https://habr.com/ru/articles/1007472/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1007472</link>
+      <description>В Angular 2 я никак не мог понять, зачем мне Observable, если уже есть Promise. Десять лет спустя у нас есть еще и Signals. На примере поиска с подсказками покажу, где мне хватает браузерных API, где я оставил бы RxJS и что изменится при переходе на девятку. Читать далее</description>
+      <pubDate>Thu, 31 Dec 2026 16:33:28 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1007472/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1007472</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как показать в Three.js 14 тысяч камней из Blender, не загружая их модели</title>
-      <link>https://habr.com/ru/articles/1127282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127282</link>
-      <description>На склонах долины в Blender лежат 14 240 камней, ещё три валуна стоят перед камерой. В браузерной версии Luma камни по-прежнему на месте, хотя у них нет собственной геометрии. Из Blender в браузер передаём высоты склона и два снимка с одной точки. На первом камни освещены холодным светом, на втором под дугами горит ещё и лампа. Если из второго снимка вычесть первый, останется тёплый отсвет на камнях. Его яркость в шейдере регулирует одно число. Читать далее</description>
-      <pubDate>Thu, 31 Dec 2026 11:29:50 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127282</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>The next wave of fusion power startups promise to do it cheaper and faster</title>
+      <link>https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/</link>
+      <description>AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.</description>
+      <pubDate>Thu, 31 Dec 2026 16:10:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/</guid>
+      <category>TechCrunch</category>
     </item>
     <item>
-      <title>Roundcube Webmail на рабочем столе, а не в браузере? Делаю почтовый клиент Roundcube Desktop с помощью NativePHP</title>
-      <link>https://habr.com/ru/articles/1127268/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127268</link>
-      <description>Привет, Хабр! Накануне нового года решил поделиться очередным своим homebrew проектом, будущее которого пока туманно. В среде системных администраторов и прочих причастных миллениалов и старше Roundcube Webmail известен, как более современная альтернатива ископаемым вроде SquirrelMail с весьма обширными возможностями кастомизации при помощи плагинов. Логика работы RC мне всегда нравилась и было интересно, получится ли сделать из него полноценное десктопное приложение, которое сможет составить ко</description>
-      <pubDate>Thu, 31 Dec 2026 11:25:16 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127268/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127268</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Nearly 190 new unicorns were minted in 2026 — here they are</title>
+      <link>https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/</link>
+      <description>In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.</description>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/</guid>
+      <category>TechCrunch</category>
     </item>
     <item>
-      <title>Лауреата множества премий по литературе обвинили в повсеместном использовании ИИ</title>
-      <link>https://habr.com/ru/articles/1127276/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127276</link>
-      <description>За 2026 год австралийский писатель и художник Кайлум Грейвс получил минимум восемь местных и международных литературных премий за стихи и прозу. До 2026 года этот автор не опубликовал ни одного литературного произведения. Его статьи и стихи публиковали более чем 10 австралийских и зарубежных журналов. Однако в ноябре многочисленные издательства и организаторы вручения наград получили анонимные письма с обвинениями Грейвса в повсеместном использовании инструментов искусственного интеллекта при ра</description>
-      <pubDate>Thu, 31 Dec 2026 11:12:46 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127276/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127276</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Оператор «ГосТех» с первой попытки не смог найти ЦОД в Москве для размещения части своего оборудования</title>
-      <link>https://habr.com/ru/companies/ruvds/articles/1127252/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127252</link>
-      <description>Cnews сообщает, что оператор единой цифровой платформы «ГосТех», на базе которой создаются и работают государственные информационные системы, с первой попытки не смог найти ЦОД в Москве для размещения части своего оборудования. О том, чем вызвана такая ситуация, изданию рассказал наш гендиректор Никита Цаплин: - Отсутствие участников закупки, вероятно, вызвано совокупностью нескольких факторов: за последний год значительно увеличилась стоимость услуг коммерческих ДЦ, выросли расходы на электроэн</description>
-      <pubDate>Thu, 31 Dec 2026 11:01:47 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ruvds/articles/1127252/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127252</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Невидимая граница: как моделировать свет в оптическом волокне без отражений от краёв расчётной сетки</title>
-      <link>https://habr.com/ru/articles/1125480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125480</link>
-      <description>Аннотация. Свет в оптическом волокне считают методом BPM (beam propagation method, метод распространения пучка). Излучение, уходящее из сердцевины в оболочку, на границе расчётного окна с условием Дирихле отражается обратно: на трассе с двумя модами относительная ошибка поля (норма разности с эталоном, отнесённая к норме эталонного поля; максимум по трассе) достигает %, а расширять окно невыгодно — число узлов, память и время на шаг растут пропорционально его ширине. Для радиотрасс [1] построено</description>
-      <pubDate>Thu, 31 Dec 2026 11:00:39 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1125480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125480</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Сера в составе РНК архей — первая доказанная природная модификация такого рода</title>
-      <link>https://habr.com/ru/articles/1127270/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127270</link>
-      <description>Посттранскрипционных модификаций РНК известно много - после синтеза к РНК присоединяют метильные и другие группы, которые имеют регуляторную, защитную и другие функции. Однако все известные до сих пор модификации касаются либо азотистых оснований, либо сахара -рибозы. Для третьего компонента молекулы РНК - фосфатной цепи, - которая скрепляет нуклеотиды, до сих пор не было известно каких-либо изменений. Да, в 2020 году было одно сообщение о том, что один из атомов кислорода фосфатной группы у нек</description>
-      <pubDate>Thu, 31 Dec 2026 10:29:07 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127270/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127270</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>[Перевод] ИИ помог обнаружить скрытый мир в нашей Солнечной системе. И это только начало</title>
-      <link>https://habr.com/ru/articles/1127174/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127174</link>
-      <description>Нолан Коблишке понятия не имел, чего ожидать, когда попросил модель искусственного интеллекта поискать в астрономических архивах Девятую планету , гипотетическую гигантскую планету, которую учёные пытаются обнаружить уже десять лет. Ответ он получил всего через несколько часов. «Я дал ей промпт : „Пожалуйста, найди Девятую планету“, а затем продолжил заниматься своими делами, закрыл ноутбук и ушёл с работы домой», — рассказал Коблишке, аспирант‑астрофизик из Университета Торонто. «Лишь гораздо п</description>
-      <pubDate>Thu, 31 Dec 2026 10:00:42 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127174/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127174</guid>
+      <title>Опус, сделай мне единорога. Или кого всё-таки уволят в 2027 году</title>
+      <link>https://habr.com/ru/articles/1127328/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127328</link>
+      <description>Весь год нас пугали, что программистов вот-вот уволят. Я решил проверить, на что реально способны лучшие нейросети накануне 2027 года. Три задания: поздравить собачку, снять видео с выдуманной девушкой и её четырьмя братьями, создать работающий новогодний сервис. Потратил деньги, удивился результатам и даже немного поменял своё мнение об ИИ. Читать далее</description>
+      <pubDate>Thu, 31 Dec 2026 15:52:11 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127328/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127328</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
