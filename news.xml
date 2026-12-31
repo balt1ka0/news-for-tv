@@ -5,9 +5,49 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:40:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:26:36 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Процессор ЭВМ ЕС-1022. Общие сведения, элементная база, структура</title>
+      <link>https://habr.com/ru/articles/1127236/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127236</link>
+      <description>ЕС-1022 была самой массовой ЭВМ Единой Системы, выпускавшейся с середины 1970-х годов. Хотя она была довольно медленной — это, всё-таки, модель начального уровня, — по соотношению «цена/производительность», если под ценой понимать число логических элементов (или, если угодно, транзисторов), она была одной из лучших, если не лучшей машиной своей архитектуры. Читать далее</description>
+      <pubDate>Thu, 31 Dec 2026 02:59:18 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127236/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127236</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Разметка ударений без учителя. Определение стихотворного размера на корпусе поэзии</title>
+      <link>https://habr.com/ru/articles/1122552/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122552</link>
+      <description>Стихотворный текст за счёт своей особой организации хранит в себе ритмическую информацию. Недавно мне удалось обнаружить несколько зацепок, позволивших разглядеть силлабо-тонику в сыром неразмеченном тексте. В этой статье я продемонстрирую, как удалось верно расставить ударения более чем в 125 тысячах русских словоформ, не опираясь при обучении на какие-либо готовые фонетические данные. Читать далее</description>
+      <pubDate>Thu, 31 Dec 2026 02:45:42 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1122552/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122552</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Почему вы гарантированно проиграете в казино и лотерею: ловушки мозга, на которых зарабатывают миллиарды</title>
+      <link>https://habr.com/ru/articles/1127234/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127234</link>
+      <description>Вечером 18 августа 1913 года в казино Монте-Карло за столом рулетки собралась толпа. Шарик упал на чёрное десять раз подряд. Игроки начали массово ставить на красное — по житейской логике, после такой серии баланс обязан выровняться. Шарик снова лёг на чёрное. На пятнадцатом спине ставки на красное удвоили. На двадцатом — за столом уже ставили последние деньги. В ту ночь чёрное выпало 26 раз подряд . Шанс увидеть такую серию конкретного цвета на европейской рулетке — примерно 1 к 136,8 миллионам</description>
+      <pubDate>Thu, 31 Dec 2026 00:48:43 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127234/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127234</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Вайбкодинг 2026: Итоги года</title>
+      <link>https://habr.com/ru/articles/1127230/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127230</link>
+      <description>В августе я писал , как в одиночку делать то, что раньше требовало команды. А в декабре мой друг начал разрабатывать собственные проекты. Но дело в том, что до этого он вообще никогда не занимался программированием. И вот что забавно. Когда я могу обойтись без целой команды разработчиков, я на радостях пишу об этом статью. Но когда выясняется, что кто-то точно так же может обойтись без меня, мне уже не так смешно. И невольно закрадывается мысль. А вдруг ИИ и правда всех заменит? Ещё до появления</description>
+      <pubDate>Thu, 31 Dec 2026 00:12:58 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127230/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127230</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>The EPA won’t pull the plug on its online archive just yet</title>
+      <link>https://www.theverge.com/policy/1063798/epa-web-archive-delay</link>
+      <description>After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]</description>
+      <pubDate>Wed, 30 Dec 2026 22:59:07 +0000</pubDate>
+      <guid>https://www.theverge.com/policy/1063798/epa-web-archive-delay</guid>
+      <category>The Verge</category>
+    </item>
     <item>
       <title>Как Silero научила Supertonic 3 говорить по-русски</title>
       <link>https://habr.com/ru/articles/1127224/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127224</link>
@@ -41,51 +81,11 @@
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>40 сломанных сканер-колец за год: как, решая проблему учёта, я создал ТСД за 3000 ₽</title>
+      <title>40 сломанных сканер‑колец за год: как, решая проблему учёта, я создал ТСД за 3000 ₽</title>
       <link>https://habr.com/ru/articles/1127204/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127204</link>
       <description>Я работал на большом РЦ и видел, как склад теряет около 400 тысяч рублей в год — и не из-за краж, а потому что сканер-кольца невозможно было отследить: маленькие, круглосуточно в работе, ходят по рукам. Батарея садится — сотрудник меняет кольцо, и кто держал его до него, уже не спросишь. Мне нужен был учёт не ради галочки, а чтобы понять причину поломок: где естественный износ, а где чьи-то руки. Казалось, учесть их нереально. Но в попытке решить эту задачу я пришёл к методу столбика, сделал пар</description>
       <pubDate>Wed, 30 Dec 2026 19:22:38 +0000</pubDate>
       <guid>https://habr.com/ru/articles/1127204/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127204</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>[Перевод] Система управления авиаперелётами США наконец-то отказывается от дискет</title>
-      <link>https://habr.com/ru/articles/1121920/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121920</link>
-      <description>На дворе 2026 год, но где-то в американском центре управления воздушным движением сотрудник берёт дискету объёмом 1,44 МБ и вставляет её в дисковод, чтобы услышать знакомое механическое жужжание, пока дискета выполняет свою работу — обновляет несколько критически важных информационных табло. Странное положение дел, учитывая, что в современном мире обычный человек забыл о существовании дискет добрых два десятилетия назад. Такое положение дел продлится уже недолго. Ну, ещё пару лет. 5 ноября Федер</description>
-      <pubDate>Wed, 30 Dec 2026 19:14:52 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1121920/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121920</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Is Kalshi stacked against the little guy?</title>
-      <link>https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/</link>
-      <description>Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.</description>
-      <pubDate>Wed, 30 Dec 2026 18:49:46 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Trump signs ban on prediction market gambling involving war and death</title>
-      <link>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</link>
-      <description>On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]</description>
-      <pubDate>Wed, 30 Dec 2026 18:25:25 +0000</pubDate>
-      <guid>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>«Яндекс» прекратил оказание услуг по размещению рекламы и монетизации каналов в Telegram и YouTube в России</title>
-      <link>https://habr.com/ru/articles/1127198/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127198</link>
-      <description>«Яндекс» с 30 декабря 2026 года прекратил размещение рекламы и монетизацию каналов в Telegram и YouTube в России. Читать далее</description>
-      <pubDate>Wed, 30 Dec 2026 18:10:55 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127198/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127198</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Полностью рабочая коза, проверено программистами</title>
-      <link>https://habr.com/ru/articles/1127022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127022</link>
-      <description>Щас я вам расскажу как за один восьмичасовой рабочий день можно украсть у студии сорок часов рабочего времени, прийдя на работу вовремя, весь день продуктивно просидев за компьютером, практически не вылезая из Visual Studio, и даже задержавшись потом на пару часов, чтобы закончить задачу. Для этого желательно в течение дня ни разу не запустить игру, которую вы разрабатываете, собственно, последнее очень часто и позволяет добиться таких впечатляющих результатов. Описанное ниже, конечно же художес</description>
-      <pubDate>Wed, 30 Dec 2026 17:57:27 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127022/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127022</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
