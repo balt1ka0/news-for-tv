@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:26:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:57:38 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Процессор ЭВМ ЕС-1022. Общие сведения, элементная база, структура</title>
-      <link>https://habr.com/ru/articles/1127236/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127236</link>
-      <description>ЕС-1022 была самой массовой ЭВМ Единой Системы, выпускавшейся с середины 1970-х годов. Хотя она была довольно медленной — это, всё-таки, модель начального уровня, — по соотношению «цена/производительность», если под ценой понимать число логических элементов (или, если угодно, транзисторов), она была одной из лучших, если не лучшей машиной своей архитектуры. Читать далее</description>
-      <pubDate>Thu, 31 Dec 2026 02:59:18 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127236/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127236</guid>
+      <title>Новости маркетинга 31 декабря 2026: Яндекс Фьюжн и Google</title>
+      <link>https://habr.com/ru/articles/1127290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127290</link>
+      <description>Можно годами карабкаться на первую строчку Яндекса и однажды обнаружить, что её больше не показывают. В тесте новой выдачи сайт-лидер сразу виден лишь в 65 запросах из 132 . В остальных его надо искать под кнопками и в списке источников. Ещё сегодня: последний день рекламы в Telegram без штрафов, почему опасно просто менять 2026 на 2027, Алиса сама заполняет заявки, Claude попался на скрытом сборе данных, а в Японии люди устроились работать нейросетью. Читать далее</description>
+      <pubDate>Thu, 31 Dec 2026 11:49:36 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127290/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127290</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Разметка ударений без учителя. Определение стихотворного размера на корпусе поэзии</title>
-      <link>https://habr.com/ru/articles/1122552/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122552</link>
-      <description>Стихотворный текст за счёт своей особой организации хранит в себе ритмическую информацию. Недавно мне удалось обнаружить несколько зацепок, позволивших разглядеть силлабо-тонику в сыром неразмеченном тексте. В этой статье я продемонстрирую, как удалось верно расставить ударения более чем в 125 тысячах русских словоформ, не опираясь при обучении на какие-либо готовые фонетические данные. Читать далее</description>
-      <pubDate>Thu, 31 Dec 2026 02:45:42 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1122552/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122552</guid>
+      <title>Четыре блока питания, три подстанции и один кабель, или зачем архитектору ходить в серверную</title>
+      <link>https://habr.com/ru/articles/1127286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127286</link>
+      <description>Приближаются новогодние праздники, перед которыми особенно приятно осознавать, что в твоей инфраструктуре всё предусмотрено, рассчитано и зарезервировано. В связи с этим вспомнилась мне одна история. В здание приходили три независимых ввода электропитания от разных подстанций. У двух серверов, на которых работала корпоративная интеграционная шина, было четыре исправных блока питания. Чтобы обесточить оба сервера, оказалось достаточно выдернуть один кабель. Предвижу вопрос: а куда в это время смо</description>
+      <pubDate>Thu, 31 Dec 2026 11:36:51 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127286/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127286</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Почему вы гарантированно проиграете в казино и лотерею: ловушки мозга, на которых зарабатывают миллиарды</title>
-      <link>https://habr.com/ru/articles/1127234/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127234</link>
-      <description>Вечером 18 августа 1913 года в казино Монте-Карло за столом рулетки собралась толпа. Шарик упал на чёрное десять раз подряд. Игроки начали массово ставить на красное — по житейской логике, после такой серии баланс обязан выровняться. Шарик снова лёг на чёрное. На пятнадцатом спине ставки на красное удвоили. На двадцатом — за столом уже ставили последние деньги. В ту ночь чёрное выпало 26 раз подряд . Шанс увидеть такую серию конкретного цвета на европейской рулетке — примерно 1 к 136,8 миллионам</description>
-      <pubDate>Thu, 31 Dec 2026 00:48:43 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127234/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127234</guid>
+      <title>Вайбкодинг на минималках: как я навайбкодил утилиту для вайбкодинга через веб-чат</title>
+      <link>https://habr.com/ru/articles/1127284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127284</link>
+      <description>Всем привет и с наступающим Новым годом! 🎄 релиз (для win)[ github ] ссылка на репозиторий [ github ] Нет желания платить за дорогие API-токены и отдавать весь проект на откуп автономным агентам, а локальные llm комп тянет разве что qwen 3.6 MoE и с тормозами, а от ручного Ctrl+C / Ctrl+V между браузерным чатом и IDE уже дёргается глаз? Выход есть! Под Новый год выкладываю в опенсорс десктопную утилиту на Python, которую написал для себя. Она сама собирает нужный контекст проекта, ловит ответы н</description>
+      <pubDate>Thu, 31 Dec 2026 11:31:52 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127284/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127284</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Вайбкодинг 2026: Итоги года</title>
-      <link>https://habr.com/ru/articles/1127230/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127230</link>
-      <description>В августе я писал , как в одиночку делать то, что раньше требовало команды. А в декабре мой друг начал разрабатывать собственные проекты. Но дело в том, что до этого он вообще никогда не занимался программированием. И вот что забавно. Когда я могу обойтись без целой команды разработчиков, я на радостях пишу об этом статью. Но когда выясняется, что кто-то точно так же может обойтись без меня, мне уже не так смешно. И невольно закрадывается мысль. А вдруг ИИ и правда всех заменит? Ещё до появления</description>
-      <pubDate>Thu, 31 Dec 2026 00:12:58 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127230/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127230</guid>
+      <title>Как показать в Three.js 14 тысяч камней из Blender, не загружая их модели</title>
+      <link>https://habr.com/ru/articles/1127282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127282</link>
+      <description>На склонах долины в Blender лежат 14 240 камней, ещё три валуна стоят перед камерой. В браузерной версии Luma камни по-прежнему на месте, хотя у них нет собственной геометрии. Из Blender в браузер передаём высоты склона и два снимка с одной точки. На первом камни освещены холодным светом, на втором под дугами горит ещё и лампа. Если из второго снимка вычесть первый, останется тёплый отсвет на камнях. Его яркость в шейдере регулирует одно число. Читать далее</description>
+      <pubDate>Thu, 31 Dec 2026 11:29:50 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127282/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127282</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>The EPA won’t pull the plug on its online archive just yet</title>
-      <link>https://www.theverge.com/policy/1063798/epa-web-archive-delay</link>
-      <description>After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]</description>
-      <pubDate>Wed, 30 Dec 2026 22:59:07 +0000</pubDate>
-      <guid>https://www.theverge.com/policy/1063798/epa-web-archive-delay</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Как Silero научила Supertonic 3 говорить по-русски</title>
-      <link>https://habr.com/ru/articles/1127224/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127224</link>
-      <description>Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть интересно. Читать далее</description>
-      <pubDate>Wed, 30 Dec 2026 22:31:10 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127224/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127224</guid>
+      <title>Roundcube Webmail на рабочем столе, а не в браузере? Делаю почтовый клиент Roundcube Desktop с помощью NativePHP</title>
+      <link>https://habr.com/ru/articles/1127268/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127268</link>
+      <description>Привет, Хабр! Накануне нового года решил поделиться очередным своим homebrew проектом, будущее которого пока туманно. В среде системных администраторов и прочих причастных миллениалов и старше Roundcube Webmail известен, как более современная альтернатива ископаемым вроде SquirrelMail с весьма обширными возможностями кастомизации при помощи плагинов. Логика работы RC мне всегда нравилась и было интересно, получится ли сделать из него полноценное десктопное приложение, которое сможет составить ко</description>
+      <pubDate>Thu, 31 Dec 2026 11:25:16 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127268/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127268</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Юбилейный новогодний Хабрачат 2027</title>
-      <link>https://habr.com/ru/articles/1127158/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127158</link>
-      <description>Уважаемые граждане Мира! Дорогие друзья! Вот и настало 31 декабря и мы, по привычной традиции, перезапускаем наш хабрачат . Да, многое поменялось и люди стали чаще общаться с роботами ( а может и этот текст написал ИИ? Да не, бред какой-то ). Но мы считаем, что живое общение - главное в нашей жизни и в этом году его особенно не хватает. Ждем вас во всех возможных мостах. Ссылки на чаты: SSH: 45.151.180.31 или habra.chat или habra-chat.ru IRC: #habrachat @ libera.chat XMPP: ny@conference.helldev.</description>
-      <pubDate>Wed, 30 Dec 2026 22:03:36 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127158/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127158</guid>
+      <title>Лауреата множества премий по литературе обвинили в повсеместном использовании ИИ</title>
+      <link>https://habr.com/ru/articles/1127276/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127276</link>
+      <description>За 2026 год австралийский писатель и художник Кайлум Грейвс получил минимум восемь местных и международных литературных премий за стихи и прозу. До 2026 года этот автор не опубликовал ни одного литературного произведения. Его статьи и стихи публиковали более чем 10 австралийских и зарубежных журналов. Однако в ноябре многочисленные издательства и организаторы вручения наград получили анонимные письма с обвинениями Грейвса в повсеместном использовании инструментов искусственного интеллекта при ра</description>
+      <pubDate>Thu, 31 Dec 2026 11:12:46 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127276/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127276</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Календарная сезонность доходности BTC и ETH</title>
-      <link>https://habr.com/ru/articles/1127216/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127216</link>
-      <description>Исследуем, зависит ли движение цены криптовалют от дня недели, часа входа и срока экспирации, и что это может дать для исследования стратегии продажи опционов. Читать далее</description>
-      <pubDate>Wed, 30 Dec 2026 20:50:57 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127216/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127216</guid>
+      <title>Оператор «ГосТех» с первой попытки не смог найти ЦОД в Москве для размещения части своего оборудования</title>
+      <link>https://habr.com/ru/companies/ruvds/articles/1127252/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127252</link>
+      <description>Cnews сообщает, что оператор единой цифровой платформы «ГосТех», на базе которой создаются и работают государственные информационные системы, с первой попытки не смог найти ЦОД в Москве для размещения части своего оборудования. О том, чем вызвана такая ситуация, изданию рассказал наш гендиректор Никита Цаплин: - Отсутствие участников закупки, вероятно, вызвано совокупностью нескольких факторов: за последний год значительно увеличилась стоимость услуг коммерческих ДЦ, выросли расходы на электроэн</description>
+      <pubDate>Thu, 31 Dec 2026 11:01:47 +0000</pubDate>
+      <guid>https://habr.com/ru/companies/ruvds/articles/1127252/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127252</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>[Перевод] Паттерны проектирования API, о которых вам никто не расскажет</title>
-      <link>https://habr.com/ru/articles/1127206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127206</link>
-      <description>На самом деле, никто не учит вас по‑настоящему важным паттернам проектирования API — версионированию, идемпотентности, пагинации, контрактам ошибок. Именно в этих секретах заключается разница между теми API, что спокойно масштабируются, и теми, что падают в три часа утра. Позвольте обрисую. Уже поздно, бэкендер пушит небольшое изменение — переименует поле с user_name на username . Выглядит безобидно, просто немного подчистил. А наутро мобильное приложение не открывается у 2 миллионов пользовател</description>
-      <pubDate>Wed, 30 Dec 2026 19:48:55 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127206/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127206</guid>
+      <title>Невидимая граница: как моделировать свет в оптическом волокне без отражений от краёв расчётной сетки</title>
+      <link>https://habr.com/ru/articles/1125480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125480</link>
+      <description>Аннотация. Свет в оптическом волокне считают методом BPM (beam propagation method, метод распространения пучка). Излучение, уходящее из сердцевины в оболочку, на границе расчётного окна с условием Дирихле отражается обратно: на трассе с двумя модами относительная ошибка поля (норма разности с эталоном, отнесённая к норме эталонного поля; максимум по трассе) достигает %, а расширять окно невыгодно — число узлов, память и время на шаг растут пропорционально его ширине. Для радиотрасс [1] построено</description>
+      <pubDate>Thu, 31 Dec 2026 11:00:39 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1125480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125480</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>40 сломанных сканер‑колец за год: как, решая проблему учёта, я создал ТСД за 3000 ₽</title>
-      <link>https://habr.com/ru/articles/1127204/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127204</link>
-      <description>Я работал на большом РЦ и видел, как склад теряет около 400 тысяч рублей в год — и не из-за краж, а потому что сканер-кольца невозможно было отследить: маленькие, круглосуточно в работе, ходят по рукам. Батарея садится — сотрудник меняет кольцо, и кто держал его до него, уже не спросишь. Мне нужен был учёт не ради галочки, а чтобы понять причину поломок: где естественный износ, а где чьи-то руки. Казалось, учесть их нереально. Но в попытке решить эту задачу я пришёл к методу столбика, сделал пар</description>
-      <pubDate>Wed, 30 Dec 2026 19:22:38 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127204/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127204</guid>
+      <title>Сера в составе РНК архей — первая доказанная природная модификация такого рода</title>
+      <link>https://habr.com/ru/articles/1127270/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127270</link>
+      <description>Посттранскрипционных модификаций РНК известно много - после синтеза к РНК присоединяют метильные и другие группы, которые имеют регуляторную, защитную и другие функции. Однако все известные до сих пор модификации касаются либо азотистых оснований, либо сахара -рибозы. Для третьего компонента молекулы РНК - фосфатной цепи, - которая скрепляет нуклеотиды, до сих пор не было известно каких-либо изменений. Да, в 2020 году было одно сообщение о том, что один из атомов кислорода фосфатной группы у нек</description>
+      <pubDate>Thu, 31 Dec 2026 10:29:07 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127270/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127270</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>[Перевод] ИИ помог обнаружить скрытый мир в нашей Солнечной системе. И это только начало</title>
+      <link>https://habr.com/ru/articles/1127174/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127174</link>
+      <description>Нолан Коблишке понятия не имел, чего ожидать, когда попросил модель искусственного интеллекта поискать в астрономических архивах Девятую планету , гипотетическую гигантскую планету, которую учёные пытаются обнаружить уже десять лет. Ответ он получил всего через несколько часов. «Я дал ей промпт : „Пожалуйста, найди Девятую планету“, а затем продолжил заниматься своими делами, закрыл ноутбук и ушёл с работы домой», — рассказал Коблишке, аспирант‑астрофизик из Университета Торонто. «Лишь гораздо п</description>
+      <pubDate>Thu, 31 Dec 2026 10:00:42 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127174/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127174</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
