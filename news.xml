@@ -5,87 +5,87 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:22:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:59:39 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Дооснащение любительской электровакуумной мастерской. ГЗС</title>
-      <link>https://habr.com/ru/companies/ruvds/articles/1125128/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125128</link>
-      <description>Стеклодувное дело, без которого немыслимы электровакуумные приборы — тонкое ремесло, требующее изрядных специфических навыков, из них базовый — вращение двух заготовок в пламени горелки. Вращение непрерывное, равномерное, синхронное для обеих рук и весьма точное. Вращение, требующее приличной практики, подвижных и гибких пальцев. Вращение, сравнительно нетрудное для заготовок — стеклотрубок небольшого диаметра и здорово осложняющееся при работе с более или менее крупными трубами — толстые загото</description>
-      <pubDate>Fri, 01 Jan 2027 09:01:13 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ruvds/articles/1125128/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125128</guid>
+      <title>Codex отправлял в OpenAI исходный код пользователей даже при отключённой аналитике</title>
+      <link>https://habr.com/ru/articles/1127476/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127476</link>
+      <description>OpenAI признали , что с июня десктопное приложение Codex отправляло на серверы компании незакоммиченные изменения из локальных Git-репозиториев. Вместе с исходным кодом туда могли попадать пароли, API-ключи и другие секреты. Для этого разработчику даже не нужно было просить агента поработать с кодом. Достаточно было открыть проект и написать в чат любое сообщение. Читать далее</description>
+      <pubDate>Fri, 01 Jan 2027 17:56:02 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127476/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127476</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Фильтр по кошельку: что, если бы в приложениях для знакомств появились платные статусы?</title>
-      <link>https://habr.com/ru/articles/1127360/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127360</link>
-      <description>Среди сотен мнений о том, что является главным для женщин при выборе партнера, вы наверняка не раз встречали варианты в пользу того, что главное - это материальное благополучие . В соц сетях часто можно найти видеоролики опросов вроде “сколько мужчина должен зарабатывать?”, ответы в которых рождают множество споров и возмущений обоих полов. Кажется, что богатство мужчины - это само собой разумеющееся преимущество, а его уровень дохода - один из очевидных признаков, по которому идет отбор. Есть л</description>
-      <pubDate>Fri, 01 Jan 2027 08:01:43 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127360/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127360</guid>
+      <title>MicroDOS-box, или создание своей ветки эмулятора на основе DOSBox 0.50 для Windows NT 3.1, Win32s и всего, что новее</title>
+      <link>https://habr.com/ru/articles/1127474/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127474</link>
+      <description>Третья часть цикла о бэкпортировании эмулятора DOS на старые версии Windows (начало — в первой и второй частях). В самой статье я сознательно опустил детали общения с нейросетью и сосредоточился на чистой инженерии, но весь процесс переноса модулей, отладки и расширения командного процессора велся в связке с браузерным чатом DeepSeek под строгим контролем автора - Сеньора 1С. Читать далее</description>
+      <pubDate>Fri, 01 Jan 2027 17:45:33 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127474/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127474</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Разработчик GitHub Copilot в Microsoft: с классической разработкой ПО покончено, теперь всё сводится к промпту</title>
-      <link>https://habr.com/ru/articles/1127366/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127366</link>
-      <description>Разработчик из команды GitHub Copilot в Microsoft Берк Холланд выпустил заявление в своём блоге, что «он покончил с ПО», так как эпоха классической разработки подошла к концу, а любой программный продукт стал «просто промптом». Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 07:12:50 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127366/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127366</guid>
+      <title>Повесил три нейросети на один движок в Android и поймал трёхкратное замедление от «правильной» настройки потоков</title>
+      <link>https://habr.com/ru/articles/1127436/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127436</link>
+      <description>Когда я добавлял в своё офлайн-приложение для Android русскую пунктуацию, разделение спикеров и детектор конца фразы, рядом с распознаванием уже лежала готовая библиотека libonnxruntime.so внутри sherpa-onnx . Тащить ради трёх небольших моделей второй рантайм не хотелось, поэтому я подключил их через dlopen к той же самой библиотеке и пошёл мерить поведение на своих устройствах Qualcomm. Результаты разошлись с моими ожиданиями в трёх местах. Отключение allow_spinning (казалось бы, очевидный ход </description>
+      <pubDate>Fri, 01 Jan 2027 17:08:06 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127436/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127436</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Процессор ЭВМ ЕС-1022. Синхронизация и аппаратные регистры</title>
-      <link>https://habr.com/ru/articles/1127364/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127364</link>
-      <description>Вторая статья цикла, посвящённого процессору ЭВМ ЕС-1022, собрала в одном месте имеющуюся в источниках информацию о системе синхронизации и «железных» регистрах процессора. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 06:49:50 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127364/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127364</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Состоялся выпуск платформы совместной разработки Gitea 29.0</title>
-      <link>https://habr.com/ru/articles/1126882/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126882</link>
-      <description>В конце декабря 2026 года состоялся релиз открытой платформы совместной разработки Gitea 29.0. Ранее в команде проекта отказались от нумерации версий 1.x. В решение внесли более 150 исправлений уязвимостей и внедрили очереди слияния (merge queues), а также внесён ряд улучшений во встроенную систему CI/CD. Исходный код проекта написан на Go и опубликован на GitHub под лицензией MIT. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 06:42:49 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1126882/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126882</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Вышло обновление 7-Zip 26.07</title>
-      <link>https://habr.com/ru/articles/1127182/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127182</link>
-      <description>В конце декабря 2026 года разработчик Игорь Павлов представил версию открытого архиватора 7-Zip 26.07 . Исходный код проекта написан на языке программирования C++ и опубликован на GitHub под лицензией LGPL. Разработка архиватора ведётся с января 1999 года. Решение переведено на 87 языков. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 04:54:41 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127182/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127182</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Load average 90 при полупустом процессоре: memory.high, два ядра контейнера и ошибка с ps</title>
-      <link>https://habr.com/ru/articles/1127362/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127362</link>
-      <description>Вечером 25 декабря load average на моём сервере с 8 ядрами пополз вверх и к ночи дошёл до 91. А процессор почти наполовину простаивал. Скрипт, который должен разгружать сервер, принял это за перегрузку и за семь с половиной часов снял 20 процессов. Load average от этого не снизился. В статье разбираю, откуда взялись эти 90, как один контейнер с лимитами поднимает load average, пока остальные ядра простаивают, почему ps плохо подходит для выбора процесса и как я переделал проверку. Команды, цифры</description>
-      <pubDate>Fri, 01 Jan 2027 01:07:33 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127362/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127362</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>The government squeezes in one more startup stake before 2027</title>
-      <link>https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/</link>
-      <description>The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.</description>
-      <pubDate>Fri, 01 Jan 2027 00:27:13 +0000</pubDate>
-      <guid>https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/</guid>
+      <title>SPACs are back, and robot makers are lining up to use them</title>
+      <link>https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/</link>
+      <description>Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.</description>
+      <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/</guid>
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Как потерять $250 000 в Канаде, заработать изъятие паспортов, но всё же начать предоставлять серверы и VPS</title>
-      <link>https://habr.com/ru/companies/ua-hosting/articles/1127344/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127344</link>
-      <description>Чуть больше четверти миллиона долларов… Правда, как я всегда говорил своему знакомому из круиза, канадцу Сэму, ещё до того, как впервые посетил Канаду: "Так это ж не так дорого, потому что канадских!" :) Все любят истории успеха. Но, будем честны, истории о том, как кто-то знатно обосрался, зачастую гораздо интереснее. И эта история - именно второй вариант. А тот самый кто-то - я, ваш покорный Hosting Manager. Почему я решил об этом написать? Да просто, для общего развития. Возможно, кто-то, сид</description>
-      <pubDate>Thu, 31 Dec 2026 22:58:08 +0000</pubDate>
-      <guid>https://habr.com/ru/companies/ua-hosting/articles/1127344/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127344</guid>
+      <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+      <description>Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by Axios and Business Insider. Sift's website says it […]</description>
+      <pubDate>Fri, 01 Jan 2027 16:56:47 +0000</pubDate>
+      <guid>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Можно ли записать факт прямо в состояние RWKV-7?</title>
+      <link>https://habr.com/ru/articles/1127468/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127468</link>
+      <description>RWKV-7 — рекуррентная модель: всё, что она помнит о прочитанном, лежит в состоянии фиксированного размера. Отсюда вопрос: можно ли вписать факт прямо в это состояние — вычислить k и v проекциями слоя, добавить v·kᵀ — и достанет ли его модель? Я проверяю это на квантованной RWKV-7 G1m 7.2B и фактах вида «секретное слово Анны — tiger». Один факт записывается легко: разность состояний, перенесённая в чужое состояние, даёт 12 ответов из 12, а хватает и одной пары k , v от токена самого слова. С неск</description>
+      <pubDate>Fri, 01 Jan 2027 16:37:44 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127468/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127468</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
     <item>
-      <title>Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android</title>
-      <link>https://habr.com/ru/articles/1127350/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127350</link>
-      <description>В прошлой статье я разобрал базовую настройку llama.cpp на трёх устройствах с чипами Qualcomm: отключение OpenCL на Adreno, отказ от mmap при перепаковке весов и привязку потоков к быстрым ядрам. После этого 4B-модели заработали на Android стабильно, но в реальной работе с речью и текстом остались две задержки. Разобрал три приёма на C++ в JNI: восстановление системного промпта из файла (8-13 мс из кэша ОС или 53 мс на Qwen3.5-4B после вытеснения страниц кэша ОС на vivo вместо 2,5-5,6 с пересчёт</description>
-      <pubDate>Thu, 31 Dec 2026 21:45:08 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127350/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127350</guid>
+      <title>Банальнейшие ошибки в приложениях заказа продуктов</title>
+      <link>https://habr.com/ru/articles/1127466/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127466</link>
+      <description>Уверен, что все неоднократно применяли промокоды на сайтах или в приложениях магазинов. И почти все сталкивались с сообщением: условия промокода не выполнены. Какие, блин, условия?? Недавно позвонил в поддержку Купера, так даже там не смогли выяснить, какие условия не были выполнены! Уже смахивает на бред. Я понимаю, что в сервисе, наверное, есть некая функция, которой передаётся строка с промокодом и объект/id корзины, и которая возвращает boolen - true, если всё ок, и false, если нет. В этой ф</description>
+      <pubDate>Fri, 01 Jan 2027 16:22:59 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127466/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127466</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Гимн велосипедостроителя</title>
+      <link>https://habr.com/ru/articles/1127460/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127460</link>
+      <description>Нашёл у себя стих, который родился как воплощение крика души после многодневной борьбы с одним популярным фреймворком. Пытался заставить его работать в нестандартном для него, но очень нужном мне сценарии — и в какой-то момент накипело настолько, что я написал это, чтобы вернуть себе душевное равновесие. Подумал, что многие здесь узнают себя. Делюсь. Не судите строго — писалось в состоянии праведного гнева. Читать далее</description>
+      <pubDate>Fri, 01 Jan 2027 16:13:47 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127460/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127460</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>C/C++ Support получил обновление тестов: doctest и Catch2 теперь в OpenIDE. Поддержка Conan и отладка тестов</title>
+      <link>https://habr.com/ru/articles/1127458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127458</link>
+      <description>C/C++ Support для OpenIDE получил обновление. В нем появилась поддержка тестов на doctest и Catch2, а также интеграция с менеджером пакетов Conan. Расскажем как попробовать эти нововведения и немного расскажем как оно работает изнутри. Напомню что плагин доступен в обеих редакциях OpenIDE. Напомню, что OpenIDE — бесплатная среда разработки с открытым исходным кодом. Java, Kotlin и Python поддерживаются полностью: автодополнение, рефакторинг, тесты и отладчик. Для Go, PHP, C/C++ и C# есть базовая</description>
+      <pubDate>Fri, 01 Jan 2027 16:05:38 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127458</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Dvij: монохромный игровой движок для микроконтроллеров</title>
+      <link>https://habr.com/ru/articles/1127456/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127456</link>
+      <description>Dvij — лёгкий игровой движок для микроконтроллеров. Внутри: тайловая карта, спрайты, коллизии и пример игры. Читать далее</description>
+      <pubDate>Fri, 01 Jan 2027 15:51:23 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127456/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127456</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
