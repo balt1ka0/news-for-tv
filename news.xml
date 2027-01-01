@@ -5,9 +5,73 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:59:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:17:44 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Новости и курьёзы ИИ, поиска и маркетинга, 1 января 2027</title>
+      <link>https://habr.com/ru/articles/1127502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127502</link>
+      <description>Новости и курьёзы ИИ, поиска и маркетинга: 1 января 2027 Как убрать с сайта 100 тысяч ИИ-страниц, Grok 5, цены Gemini, продажи через Алису, реклама в MAX и GEO-инструменты с ценами. Выпуск 1 января 2027. Читать далее</description>
+      <pubDate>Fri, 01 Jan 2027 21:40:05 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127502</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+      <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+      <description>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]</description>
+      <pubDate>Fri, 01 Jan 2027 21:08:31 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Велосипедостроение: Игрушечная Физика: несколько слов о терминологии</title>
+      <link>https://habr.com/ru/articles/1127496/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127496</link>
+      <description>После первой статьи я собирался заняться частицами. Но, вникая в материал, понял, что с существующей сегодня терминологией далеко не уедешь. Часть терминологии несет в себе ненужные антропоморфные ассоциации, часть - тяжелый груз устаревших представлений. Пожалуй, придется определить некоторые базовые термины самому, о чем-то договориться, а от чего-то отказаться. Итак, приступим. Читать далее</description>
+      <pubDate>Fri, 01 Jan 2027 20:57:58 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127496/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127496</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата</title>
+      <link>https://habr.com/ru/articles/1127498/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127498</link>
+      <description>Открываем список товаров. Телефон и наушники в наличии, ноутбук распродан. Включаем «Только в наличии» — ноутбук исчезает. Нажимаем Home и открываем браузер. Когда возвращаемся в приложение через недавние, переключатель выключен и ноутбук снова в списке. При обычном повороте экрана такого не было. Читать далее</description>
+      <pubDate>Fri, 01 Jan 2027 20:48:46 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127498/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127498</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>KaraAj 1.0.0: как я написал язык программирования на карачаево‑балкарском с лексером, парсером Пратта и горутинами</title>
+      <link>https://habr.com/ru/articles/1127484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127484</link>
+      <description>KaraAj 1.0.0: как я написал язык программирования на карачаево-балкарском с лексером, парсером Пратта и горутинами Но при этом это не игрушечный калькулятор на 100 строк. Движок умеет поднимать HTTP-серверы, работать с Telegram Bot API, парсить HTML регулярными выражениями, запускать функции в параллельных потоках и собираться в один нативный бинарник под macOS, Linux, Windows и Android. Читать далее</description>
+      <pubDate>Fri, 01 Jan 2027 19:00:23 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127484</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI</title>
+      <link>https://habr.com/ru/articles/1127480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127480</link>
+      <description>Первого января 2027 года в 02:37 по Москве меня поздравил Plaud. Компания сообщила, что посторонний получил доступ к её облачному хранилищу в AWS. Среди пострадавших оказались и мои файлы. Мне предложили 90 дней бесплатной подписки. Хе Хе. Стиснув зубы после отборного мата, я начал считать импакт… Стиснуть зубы</description>
+      <pubDate>Fri, 01 Jan 2027 18:15:49 +0000</pubDate>
+      <guid>https://habr.com/ru/articles/1127480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127480</guid>
+      <category>Все публикации подряд на Хабре</category>
+    </item>
+    <item>
+      <title>Google raises Pixel 11 prices by up to $350</title>
+      <link>https://www.theverge.com/tech/1063999/google-pixel-11-price-hike</link>
+      <description>Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]</description>
+      <pubDate>Fri, 01 Jan 2027 18:03:32 +0000</pubDate>
+      <guid>https://www.theverge.com/tech/1063999/google-pixel-11-price-hike</guid>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>How to regain control of your feed if you’re sticking with social media</title>
+      <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
+      <description>Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.</description>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+      <guid>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</guid>
+      <category>TechCrunch</category>
+    </item>
     <item>
       <title>Codex отправлял в OpenAI исходный код пользователей даже при отключённой аналитике</title>
       <link>https://habr.com/ru/articles/1127476/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127476</link>
@@ -22,70 +86,6 @@
       <description>Третья часть цикла о бэкпортировании эмулятора DOS на старые версии Windows (начало — в первой и второй частях). В самой статье я сознательно опустил детали общения с нейросетью и сосредоточился на чистой инженерии, но весь процесс переноса модулей, отладки и расширения командного процессора велся в связке с браузерным чатом DeepSeek под строгим контролем автора - Сеньора 1С. Читать далее</description>
       <pubDate>Fri, 01 Jan 2027 17:45:33 +0000</pubDate>
       <guid>https://habr.com/ru/articles/1127474/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127474</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Повесил три нейросети на один движок в Android и поймал трёхкратное замедление от «правильной» настройки потоков</title>
-      <link>https://habr.com/ru/articles/1127436/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127436</link>
-      <description>Когда я добавлял в своё офлайн-приложение для Android русскую пунктуацию, разделение спикеров и детектор конца фразы, рядом с распознаванием уже лежала готовая библиотека libonnxruntime.so внутри sherpa-onnx . Тащить ради трёх небольших моделей второй рантайм не хотелось, поэтому я подключил их через dlopen к той же самой библиотеке и пошёл мерить поведение на своих устройствах Qualcomm. Результаты разошлись с моими ожиданиями в трёх местах. Отключение allow_spinning (казалось бы, очевидный ход </description>
-      <pubDate>Fri, 01 Jan 2027 17:08:06 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127436/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127436</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>SPACs are back, and robot makers are lining up to use them</title>
-      <link>https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/</link>
-      <description>Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.</description>
-      <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/</guid>
-      <category>TechCrunch</category>
-    </item>
-    <item>
-      <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
-      <description>Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by Axios and Business Insider. Sift's website says it […]</description>
-      <pubDate>Fri, 01 Jan 2027 16:56:47 +0000</pubDate>
-      <guid>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
-      <category>The Verge</category>
-    </item>
-    <item>
-      <title>Можно ли записать факт прямо в состояние RWKV-7?</title>
-      <link>https://habr.com/ru/articles/1127468/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127468</link>
-      <description>RWKV-7 — рекуррентная модель: всё, что она помнит о прочитанном, лежит в состоянии фиксированного размера. Отсюда вопрос: можно ли вписать факт прямо в это состояние — вычислить k и v проекциями слоя, добавить v·kᵀ — и достанет ли его модель? Я проверяю это на квантованной RWKV-7 G1m 7.2B и фактах вида «секретное слово Анны — tiger». Один факт записывается легко: разность состояний, перенесённая в чужое состояние, даёт 12 ответов из 12, а хватает и одной пары k , v от токена самого слова. С неск</description>
-      <pubDate>Fri, 01 Jan 2027 16:37:44 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127468/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127468</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Банальнейшие ошибки в приложениях заказа продуктов</title>
-      <link>https://habr.com/ru/articles/1127466/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127466</link>
-      <description>Уверен, что все неоднократно применяли промокоды на сайтах или в приложениях магазинов. И почти все сталкивались с сообщением: условия промокода не выполнены. Какие, блин, условия?? Недавно позвонил в поддержку Купера, так даже там не смогли выяснить, какие условия не были выполнены! Уже смахивает на бред. Я понимаю, что в сервисе, наверное, есть некая функция, которой передаётся строка с промокодом и объект/id корзины, и которая возвращает boolen - true, если всё ок, и false, если нет. В этой ф</description>
-      <pubDate>Fri, 01 Jan 2027 16:22:59 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127466/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127466</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Гимн велосипедостроителя</title>
-      <link>https://habr.com/ru/articles/1127460/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127460</link>
-      <description>Нашёл у себя стих, который родился как воплощение крика души после многодневной борьбы с одним популярным фреймворком. Пытался заставить его работать в нестандартном для него, но очень нужном мне сценарии — и в какой-то момент накипело настолько, что я написал это, чтобы вернуть себе душевное равновесие. Подумал, что многие здесь узнают себя. Делюсь. Не судите строго — писалось в состоянии праведного гнева. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 16:13:47 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127460/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127460</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>C/C++ Support получил обновление тестов: doctest и Catch2 теперь в OpenIDE. Поддержка Conan и отладка тестов</title>
-      <link>https://habr.com/ru/articles/1127458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127458</link>
-      <description>C/C++ Support для OpenIDE получил обновление. В нем появилась поддержка тестов на doctest и Catch2, а также интеграция с менеджером пакетов Conan. Расскажем как попробовать эти нововведения и немного расскажем как оно работает изнутри. Напомню что плагин доступен в обеих редакциях OpenIDE. Напомню, что OpenIDE — бесплатная среда разработки с открытым исходным кодом. Java, Kotlin и Python поддерживаются полностью: автодополнение, рефакторинг, тесты и отладчик. Для Go, PHP, C/C++ и C# есть базовая</description>
-      <pubDate>Fri, 01 Jan 2027 16:05:38 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127458/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127458</guid>
-      <category>Все публикации подряд на Хабре</category>
-    </item>
-    <item>
-      <title>Dvij: монохромный игровой движок для микроконтроллеров</title>
-      <link>https://habr.com/ru/articles/1127456/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127456</link>
-      <description>Dvij — лёгкий игровой движок для микроконтроллеров. Внутри: тайловая карта, спрайты, коллизии и пример игры. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 15:51:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127456/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127456</guid>
       <category>Все публикации подряд на Хабре</category>
     </item>
   </channel>
