@@ -5,88 +5,88 @@
     <link>https://tv.example.com</link>
     <description>Автоматическая лента: хайтек, умное садоводство, наука, технологии</description>
     <language>ru-ru</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:17:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:02:38 +0000</lastBuildDate>
     <generator>corp-tv-feed-generator</generator>
     <atom:link href="https://tv.example.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Новости и курьёзы ИИ, поиска и маркетинга, 1 января 2027</title>
-      <link>https://habr.com/ru/articles/1127502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127502</link>
-      <description>Новости и курьёзы ИИ, поиска и маркетинга: 1 января 2027 Как убрать с сайта 100 тысяч ИИ-страниц, Grok 5, цены Gemini, продажи через Алису, реклама в MAX и GEO-инструменты с ценами. Выпуск 1 января 2027. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 21:40:05 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127502/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127502</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference</title>
+      <link>https://arxiv.org/abs/2612.49216</link>
+      <description>arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the </description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49216</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>Plaud says a hacker may have accessed your private recordings and conversations</title>
-      <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
-      <description>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]</description>
-      <pubDate>Fri, 01 Jan 2027 21:08:31 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</guid>
-      <category>The Verge</category>
+      <title>An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR</title>
+      <link>https://arxiv.org/abs/2612.49247</link>
+      <description>arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experimen</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49247</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>Велосипедостроение: Игрушечная Физика: несколько слов о терминологии</title>
-      <link>https://habr.com/ru/articles/1127496/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127496</link>
-      <description>После первой статьи я собирался заняться частицами. Но, вникая в материал, понял, что с существующей сегодня терминологией далеко не уедешь. Часть терминологии несет в себе ненужные антропоморфные ассоциации, часть - тяжелый груз устаревших представлений. Пожалуй, придется определить некоторые базовые термины самому, о чем-то договориться, а от чего-то отказаться. Итак, приступим. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 20:57:58 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127496/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127496</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Akili: Recognition of Prior Exposure Under Bounded Language Model Memory</title>
+      <link>https://arxiv.org/abs/2612.49257</link>
+      <description>arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished suppl</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49257</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата</title>
-      <link>https://habr.com/ru/articles/1127498/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127498</link>
-      <description>Открываем список товаров. Телефон и наушники в наличии, ноутбук распродан. Включаем «Только в наличии» — ноутбук исчезает. Нажимаем Home и открываем браузер. Когда возвращаемся в приложение через недавние, переключатель выключен и ноутбук снова в списке. При обычном повороте экрана такого не было. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 20:48:46 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127498/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127498</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns</title>
+      <link>https://arxiv.org/abs/2612.49295</link>
+      <description>arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language </description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49295</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>KaraAj 1.0.0: как я написал язык программирования на карачаево‑балкарском с лексером, парсером Пратта и горутинами</title>
-      <link>https://habr.com/ru/articles/1127484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127484</link>
-      <description>KaraAj 1.0.0: как я написал язык программирования на карачаево-балкарском с лексером, парсером Пратта и горутинами Но при этом это не игрушечный калькулятор на 100 строк. Движок умеет поднимать HTTP-серверы, работать с Telegram Bot API, парсить HTML регулярными выражениями, запускать функции в параллельных потоках и собираться в один нативный бинарник под macOS, Linux, Windows и Android. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 19:00:23 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127484</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>On the reliability of introspective self-reports in language models</title>
+      <link>https://arxiv.org/abs/2612.49305</link>
+      <description>arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factor</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49305</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI</title>
-      <link>https://habr.com/ru/articles/1127480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127480</link>
-      <description>Первого января 2027 года в 02:37 по Москве меня поздравил Plaud. Компания сообщила, что посторонний получил доступ к её облачному хранилищу в AWS. Среди пострадавших оказались и мои файлы. Мне предложили 90 дней бесплатной подписки. Хе Хе. Стиснув зубы после отборного мата, я начал считать импакт… Стиснуть зубы</description>
-      <pubDate>Fri, 01 Jan 2027 18:15:49 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127480</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs</title>
+      <link>https://arxiv.org/abs/2612.49306</link>
+      <description>arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that de</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49306</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>Google raises Pixel 11 prices by up to $350</title>
-      <link>https://www.theverge.com/tech/1063999/google-pixel-11-price-hike</link>
-      <description>Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]</description>
-      <pubDate>Fri, 01 Jan 2027 18:03:32 +0000</pubDate>
-      <guid>https://www.theverge.com/tech/1063999/google-pixel-11-price-hike</guid>
-      <category>The Verge</category>
+      <title>Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)</title>
+      <link>https://arxiv.org/abs/2612.49312</link>
+      <description>arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz Henglein, Anil Nerode, and Moshe Vardi.</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49312</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>How to regain control of your feed if you’re sticking with social media</title>
-      <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
-      <description>Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.</description>
-      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
-      <guid>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</guid>
-      <category>TechCrunch</category>
+      <title>Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices</title>
+      <link>https://arxiv.org/abs/2612.49335</link>
+      <description>arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49335</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>Codex отправлял в OpenAI исходный код пользователей даже при отключённой аналитике</title>
-      <link>https://habr.com/ru/articles/1127476/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127476</link>
-      <description>OpenAI признали , что с июня десктопное приложение Codex отправляло на серверы компании незакоммиченные изменения из локальных Git-репозиториев. Вместе с исходным кодом туда могли попадать пароли, API-ключи и другие секреты. Для этого разработчику даже не нужно было просить агента поработать с кодом. Достаточно было открыть проект и написать в чат любое сообщение. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 17:56:02 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127476/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127476</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss</title>
+      <link>https://arxiv.org/abs/2612.49351</link>
+      <description>arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scale. On a development corpus of 33 environments with 54 planted defects it lowers expected loss from 47</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49351</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
     <item>
-      <title>MicroDOS-box, или создание своей ветки эмулятора на основе DOSBox 0.50 для Windows NT 3.1, Win32s и всего, что новее</title>
-      <link>https://habr.com/ru/articles/1127474/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127474</link>
-      <description>Третья часть цикла о бэкпортировании эмулятора DOS на старые версии Windows (начало — в первой и второй частях). В самой статье я сознательно опустил детали общения с нейросетью и сосредоточился на чистой инженерии, но весь процесс переноса модулей, отладки и расширения командного процессора велся в связке с браузерным чатом DeepSeek под строгим контролем автора - Сеньора 1С. Читать далее</description>
-      <pubDate>Fri, 01 Jan 2027 17:45:33 +0000</pubDate>
-      <guid>https://habr.com/ru/articles/1127474/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127474</guid>
-      <category>Все публикации подряд на Хабре</category>
+      <title>Discovering Covert Group-Conditional Behavior in LLMs</title>
+      <link>https://arxiv.org/abs/2612.49353</link>
+      <description>arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLM</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+      <guid>https://arxiv.org/abs/2612.49353</guid>
+      <category>cs.AI updates on arXiv.org</category>
     </item>
   </channel>
 </rss>
